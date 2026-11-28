@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T22:00:03.068841+00:00",
+  "generated_at": "2026-11-28T22:10:02.508312+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -29921,7 +29921,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Cherry Maui Wowie",
       "strainType": null,
@@ -29955,7 +29955,7 @@
         {
           "id": 9131065,
           "label": "1A40303000003EA000253106",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-10-14",
           "expirationDate": "2027-08-31"
         }
@@ -33499,7 +33499,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Mango Dragon Juicy Stickz",
       "strainType": null,
@@ -33534,7 +33534,7 @@
         {
           "id": 9044914,
           "label": "1A403030000012E000196208",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-09-24",
           "expirationDate": "2027-04-27"
         }
@@ -34980,64 +34980,6 @@
       "medSalePrice": 33.75,
       "deal": "Saturdaze Delights! 25% off Concentrates",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4741776",
-      "posCategory": "Infused Pre-Roll/Concentrate"
-    },
-    {
-      "id": 9044759,
-      "packageCount": 1,
-      "name": "Peach Cobbler Hellavated Juicy Stickz - Infused Pre-roll - 0.75 g",
-      "brand": "Hellavated",
-      "producer": "Holistic Industries",
-      "category": "Pre-Roll",
-      "metrcCategory": "Concentrate (Each)",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Peach Cobbler Juicy Stickz",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 34.42,
-        "totalCBD": 0.08,
-        "CBC": 0.17,
-        "CBDA": 0.03,
-        "CBDV": 0.0,
-        "CBG": 0.95,
-        "CBGA": 0.69,
-        "CBN": 0.48,
-        "THCA": 15.37,
-        "THCV": 0.18
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.07,
-        "myrcene": 0.03,
-        "alpha-pinene": 0.05,
-        "caryophyllene": 0.28,
-        "beta-pinene": 0.02,
-        "caryophyllene-oxide": 0.02,
-        "limonene": 0.09,
-        "linalool": 0.44
-      },
-      "totalTerps": 1.06,
-      "dominantTerpene": "linalool",
-      "packages": [
-        {
-          "id": 9044759,
-          "label": "1A403030000012E000196209",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-24",
-          "expirationDate": "2027-04-27"
-        }
-      ],
-      "price": 15.0,
-      "medPrice": 15.0,
-      "salePrice": 10.5,
-      "medSalePrice": 10.5,
-      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4555632",
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
@@ -36692,6 +36634,64 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4175031",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9304971,
+      "packageCount": 1,
+      "name": "SMG - Golden Pineapple - 0.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 33.0,
+      "unit": "Each",
+      "strainName": "Golden Pineapple",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 26.83,
+        "totalCBD": 0.3,
+        "CBDA": 0.05,
+        "CBG": 0.27,
+        "CBN": 0.01,
+        "THCA": 29.84
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.01,
+        "humulene": 0.06,
+        "myrcene": 0.4,
+        "alpha-pinene": 0.09,
+        "caryophyllene": 0.17,
+        "eudesmol": 0.03,
+        "beta-pinene": 0.14,
+        "ocimene": 0.37,
+        "limonene": 0.26,
+        "linalool": 0.02,
+        "terpinolene": 1.25,
+        "nerolidol": 0.01
+      },
+      "totalTerps": 3.1,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9304971,
+          "label": "1A40303000001F5000480365",
+          "quantity": 33.0,
+          "packagedDate": "2026-11-18",
+          "expirationDate": "2027-10-09"
+        }
+      ],
+      "price": 5.0,
+      "medPrice": 5.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": "5 for $20 SunMed .5g prerolls",
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4744963",
       "posCategory": "Pre-Rolls"
     },
     {
@@ -46207,7 +46207,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": "Flavor Series Berry Gelato",
       "strainType": null,
@@ -46240,7 +46240,7 @@
         {
           "id": 8596802,
           "label": "1A4030300000193000098460",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-06-15",
           "expirationDate": "2027-05-18"
         }
