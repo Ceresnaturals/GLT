@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:50:02.977008+00:00",
+  "generated_at": "2026-11-30T22:00:04.498729+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -1448,7 +1448,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Gas Money",
       "strainType": null,
@@ -1482,7 +1482,7 @@
         {
           "id": 9292861,
           "label": "1A403030000283D000062530",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-17",
           "expirationDate": "2027-11-13"
         }
@@ -28636,7 +28636,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.5,
+      "quantity": 9.75,
       "unit": "Grams",
       "strainName": "Animal Face",
       "strainType": null,
@@ -28669,7 +28669,7 @@
         {
           "id": 9164145,
           "label": "1A40303000003EA000255097",
-          "quantity": 10.5,
+          "quantity": 9.75,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-08-12"
         }
@@ -28799,6 +28799,61 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9337580,
+      "packageCount": 1,
+      "name": "BTY OG Garcia Hand Picked - Pre-rolls - 1 g",
+      "brand": "Garcia Hand Picked",
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Grams",
+      "strainName": "BTY OG",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 22.86,
+        "totalCBD": 0.05,
+        "CBC": 0.0,
+        "CBDA": 0.06,
+        "CBDV": 0.0,
+        "CBG": 0.11,
+        "CBGA": 0.83,
+        "CBN": 0.0,
+        "THCA": 23.69,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.12,
+        "myrcene": 0.07,
+        "caryophyllene": 0.38,
+        "limonene": 0.06,
+        "linalool": 0.13
+      },
+      "totalTerps": 0.84,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9337580,
+          "label": "1A403030000012E000215233",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-08-28"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 8946665,
       "packageCount": 1,
       "name": "Baby Turtle Preroll 1g",
@@ -28853,6 +28908,65 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4605549",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9337585,
+      "packageCount": 1,
+      "name": "Banana Cream Pop Strane - Pre-rolls - 1 g",
+      "brand": "Strane",
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Grams",
+      "strainName": "Banana Cream Pop",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 23.82,
+        "totalCBD": 0.06,
+        "CBC": 0.0,
+        "CBDA": 0.07,
+        "CBDV": 0.0,
+        "CBG": 0.15,
+        "CBGA": 0.8,
+        "CBN": 0.0,
+        "THCA": 26.61,
+        "THCV": 0.13
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.02,
+        "myrcene": 0.15,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.08,
+        "beta-pinene": 0.06,
+        "ocimene": 0.04,
+        "limonene": 0.34,
+        "linalool": 0.17,
+        "terpinolene": 0.01
+      },
+      "totalTerps": 1.05,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9337585,
+          "label": "1A403030000012E000215237",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-09-18"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Rolls"
     },
     {
@@ -29396,7 +29510,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.75,
+      "quantity": 15.0,
       "unit": "Grams",
       "strainName": "Cheddar Cheeze",
       "strainType": null,
@@ -29429,7 +29543,7 @@
         {
           "id": 9075705,
           "label": "1A40303000003EA000260957",
-          "quantity": 15.75,
+          "quantity": 15.0,
           "packagedDate": "2026-10-01",
           "expirationDate": "2027-08-05"
         }
@@ -29669,6 +29783,65 @@
       "deal": "Maryland Monday! 25% OFF ALL GTI Products",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4720078",
       "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9337583,
+      "packageCount": 1,
+      "name": "Clementine Hellavated Juicy Stickz - Infused Pre-roll - 0.75 g",
+      "brand": "Hellavated",
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Each",
+      "strainName": "Clementine Juicy Stickz",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 31.64,
+        "totalCBD": 0.07,
+        "CBC": 0.14,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.51,
+        "CBGA": 0.47,
+        "CBN": 0.69,
+        "THCA": 12.16,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.11,
+        "myrcene": 0.11,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.56,
+        "beta-pinene": 0.02,
+        "caryophyllene-oxide": 0.02,
+        "limonene": 0.23,
+        "linalool": 0.25,
+        "terpinolene": 0.05
+      },
+      "totalTerps": 1.57,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9337583,
+          "label": "1A403030000012E000215235",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-09-07"
+        }
+      ],
+      "price": 15.0,
+      "medPrice": 15.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
       "id": 9073208,
@@ -30067,64 +30240,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4745363",
-      "posCategory": "Pre-Rolls"
-    },
-    {
-      "id": 9236732,
-      "packageCount": 1,
-      "name": "Curio Wellness CW Cherry Cheesecake Pre-rolls-Usable-2x0.5g",
-      "brand": "Curio Wellness",
-      "producer": "Curio Manufacturing",
-      "category": "Pre-Roll",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Grams",
-      "strainName": "Cherry Cheesecake",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 25.52,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 1.93,
-        "CBN": 0.0,
-        "THCA": 28.94,
-        "THCV": 0.11
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.07,
-        "humulene": 0.13,
-        "myrcene": 0.15,
-        "alpha-pinene": 0.06,
-        "caryophyllene": 0.61,
-        "beta-pinene": 0.08,
-        "limonene": 0.56,
-        "linalool": 0.15,
-        "terpinolene": 0.02
-      },
-      "totalTerps": 1.96,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9236732,
-          "label": "1A403030000012D000278755",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-05",
-          "expirationDate": "2027-09-17"
-        }
-      ],
-      "price": 10.0,
-      "medPrice": 10.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4741920",
       "posCategory": "Pre-Rolls"
     },
     {
@@ -31005,6 +31120,64 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9337582,
+      "packageCount": 1,
+      "name": "Florida Kush Garcia Hand Picked - Pre-rolls - 1 g",
+      "brand": "Garcia Hand Picked",
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Grams",
+      "strainName": "Florida Kush",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 23.1,
+        "totalCBD": 0.06,
+        "CBC": 0.0,
+        "CBDA": 0.07,
+        "CBDV": 0.0,
+        "CBG": 0.09,
+        "CBGA": 0.58,
+        "CBN": 0.0,
+        "THCA": 23.24,
+        "THCV": 0.09
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.12,
+        "myrcene": 0.09,
+        "alpha-pinene": 0.01,
+        "caryophyllene": 0.38,
+        "beta-pinene": 0.02,
+        "limonene": 0.14,
+        "linalool": 0.53,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 1.47,
+      "dominantTerpene": "linalool",
+      "packages": [
+        {
+          "id": 9337582,
+          "label": "1A403030000012E000215234",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-09-03"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9330530,
       "packageCount": 1,
       "name": "Fruit Loot 5 Isolate Infused Joint- Concentrate (.5g Joints) 2 Pack 1.0g",
@@ -31061,6 +31234,67 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747524",
       "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9338218,
+      "packageCount": 1,
+      "name": "GHP Moonraker - 1 g",
+      "brand": null,
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Each",
+      "strainName": "Moonraker",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 22.55,
+        "totalCBD": 0.06,
+        "CBC": 0.0,
+        "CBDA": 0.07,
+        "CBDV": 0.0,
+        "CBG": 0.16,
+        "CBGA": 0.63,
+        "CBN": 0.0,
+        "THCA": 24.61,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.12,
+        "myrcene": 0.08,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.41,
+        "eudesmol": 0.02,
+        "beta-pinene": 0.03,
+        "fenchol": 0.05,
+        "guaiol": 0.03,
+        "limonene": 0.26,
+        "linalool": 0.18,
+        "terpineol": 0.04
+      },
+      "totalTerps": 1.28,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9338218,
+          "label": "1A403030000012E000215231",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-30"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
     },
     {
       "id": 8891365,
@@ -31179,6 +31413,64 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9337578,
+      "packageCount": 1,
+      "name": "HLV Snowbody Knowz Juicy Stickz - 1 g",
+      "brand": null,
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Each",
+      "strainName": "Snowbody Knowz",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 32.45,
+        "totalCBD": 0.08,
+        "CBC": 0.06,
+        "CBDA": 0.04,
+        "CBDV": 0.0,
+        "CBG": 0.61,
+        "CBGA": 0.64,
+        "CBN": 0.07,
+        "THCA": 18.54,
+        "THCV": 0.09
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.08,
+        "myrcene": 0.05,
+        "alpha-pinene": 0.01,
+        "caryophyllene": 0.28,
+        "fenchol": 0.03,
+        "limonene": 0.14,
+        "linalool": 0.35,
+        "terpineol": 0.02
+      },
+      "totalTerps": 0.97,
+      "dominantTerpene": "linalool",
+      "packages": [
+        {
+          "id": 9337578,
+          "label": "1A403030000012E000215123",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-08"
+        }
+      ],
+      "price": 15.0,
+      "medPrice": 15.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 8919840,
       "packageCount": 1,
       "name": "Hash Burger #7 5 Pack - Dogwalkers (Sit) - Usable - 1.75g",
@@ -31291,6 +31583,67 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4709947",
       "posCategory": "Infused Flower/Concentrate"
+    },
+    {
+      "id": 9338224,
+      "packageCount": 1,
+      "name": "Highaleah Strane - Pre-rolls - 1 g",
+      "brand": "Strane",
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Grams",
+      "strainName": "Highaleah",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.79,
+        "totalCBD": 0.06,
+        "CBC": 0.0,
+        "CBDA": 0.07,
+        "CBDV": 0.0,
+        "CBG": 0.17,
+        "CBGA": 0.92,
+        "CBN": 0.0,
+        "THCA": 23.7,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.03,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.11,
+        "beta-pinene": 0.03,
+        "ocimene": 0.05,
+        "fenchol": 0.04,
+        "limonene": 0.08,
+        "linalool": 0.06,
+        "terpineol": 0.04,
+        "terpinolene": 0.35
+      },
+      "totalTerps": 0.93,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9338224,
+          "label": "1A403030000012E000215236",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-02"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
     },
     {
       "id": 9263919,
@@ -32499,6 +32852,67 @@
       "deal": "40% Off",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4511774",
       "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9338217,
+      "packageCount": 1,
+      "name": "LA Baker Garcia Hand Picked - Pre-rolls - 1 g",
+      "brand": "Garcia Hand Picked",
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Grams",
+      "strainName": "LA Baker",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 26.71,
+        "totalCBD": 0.07,
+        "CBC": 0.0,
+        "CBDA": 0.08,
+        "CBDV": 0.0,
+        "CBG": 0.19,
+        "CBGA": 1.68,
+        "CBN": 0.0,
+        "THCA": 29.51,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.08,
+        "myrcene": 0.11,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.3,
+        "beta-pinene": 0.03,
+        "borneol": 0.02,
+        "fenchol": 0.04,
+        "guaiol": 0.02,
+        "limonene": 0.27,
+        "linalool": 0.48,
+        "terpineol": 0.07
+      },
+      "totalTerps": 1.44,
+      "dominantTerpene": "linalool",
+      "packages": [
+        {
+          "id": 9338217,
+          "label": "1A403030000012E000215230",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-29"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
     },
     {
       "id": 9030313,
@@ -37211,6 +37625,60 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9338219,
+      "packageCount": 1,
+      "name": "Swampwater Fumez Garcia Hand Picked - Pre-rolls - 1 g",
+      "brand": "Garcia Hand Picked",
+      "producer": "Holistic Industries",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Grams",
+      "strainName": "Swampwater Fumez",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.08,
+        "totalCBD": 0.04,
+        "CBC": 0.0,
+        "CBDA": 0.04,
+        "CBDV": 0.0,
+        "CBG": 0.32,
+        "CBGA": 1.11,
+        "CBN": 0.0,
+        "THCA": 23.45,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.15,
+        "caryophyllene": 0.41,
+        "limonene": 0.05,
+        "linalool": 0.39
+      },
+      "totalTerps": 1.06,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9338219,
+          "label": "1A403030000012E000215232",
+          "quantity": 16.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-05-24"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9330535,
       "packageCount": 1,
       "name": "Swampwater Fumez Pre-Roll 7 Pack 3.5g Multi Pack",
@@ -38392,7 +38860,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 433.0,
+      "quantity": 412.0,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -38425,7 +38893,7 @@
         {
           "id": 8998534,
           "label": "1A40303000001F5000431289",
-          "quantity": 433.0,
+          "quantity": 412.0,
           "packagedDate": "2026-09-15",
           "expirationDate": null
         }
