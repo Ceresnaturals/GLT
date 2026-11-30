@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T16:10:02.673002+00:00",
+  "generated_at": "2026-11-30T16:20:05.113182+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2679,17 +2679,18 @@
       "posCategory": "Concentrate"
     },
     {
-      "id": 8919304,
-      "packageCount": 1,
+      "id": 9188399,
+      "packageCount": 2,
       "name": "Hazy Cake Live Resin Batter 2.0g/2000mg",
       "brand": null,
       "producer": "SunMed Growers",
       "category": "Concentrate",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 5.0,
+      "quantity": 25.0,
       "unit": "Each",
       "strainName": "Hazy Cake",
       "strainType": null,
@@ -2700,7 +2701,7 @@
         "CBC": 0.0,
         "CBDA": 0.2,
         "CBDV": 0.0,
-        "CBG": 0.54,
+        "CBG": 0.44,
         "CBGA": 3.28,
         "CBN": 0.0,
         "THCA": 73.69,
@@ -2712,7 +2713,7 @@
         "myrcene": 1.56,
         "alpha-pinene": 0.32,
         "caryophyllene": 0.42,
-        "beta-pinene": 0.07,
+        "beta-pinene": 0.03,
         "caryophyllene-oxide": 0.02,
         "ocimene": 0.21,
         "limonene": 1.63,
@@ -2722,6 +2723,13 @@
       "totalTerps": 6.34,
       "dominantTerpene": "limonene",
       "packages": [
+        {
+          "id": 9188399,
+          "label": "1A40303000001F5000463343",
+          "quantity": 20.0,
+          "packagedDate": "2026-10-27",
+          "expirationDate": "2027-06-22"
+        },
         {
           "id": 8919304,
           "label": "1A40303000001F5000423345",
@@ -14291,7 +14299,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14332,7 +14340,7 @@
         {
           "id": 8966199,
           "label": "1A403030000012E000192655",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-09-08",
           "expirationDate": "2027-04-02"
         }
@@ -15374,29 +15382,30 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9144877,
-      "packageCount": 1,
+      "id": 9245228,
+      "packageCount": 2,
       "name": "Encore Gummies - Watermelon - 10mg - 10pc*",
       "brand": null,
       "producer": "FGM Processing",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 4.0,
+      "quantity": 28.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.282,
+        "totalTHC": 0.29,
         "CBC": 0.002,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.019,
+        "CBG": 0.016,
         "CBGA": 0.0,
-        "CBN": 0.004,
+        "CBN": 0.002,
         "THCA": 0.0,
         "THCV": 0.0
       },
@@ -15408,9 +15417,9 @@
           "CBC": 0.07,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 0.665,
+          "CBG": 0.56,
           "CBGA": 0.0,
-          "CBN": 0.14,
+          "CBN": 0.07,
           "THCA": 0.0,
           "THCV": 0.0
         },
@@ -15420,6 +15429,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9245228,
+          "label": "1A40303000017D5000112740",
+          "quantity": 24.0,
+          "packagedDate": "2026-09-21",
+          "expirationDate": "2027-09-21"
+        },
         {
           "id": 9144877,
           "label": "1A40303000017D5000110715",
@@ -16931,28 +16947,29 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9124524,
-      "packageCount": 1,
+      "id": 9329854,
+      "packageCount": 2,
       "name": "In House Cherry Lemonade Fast Acting V2 Gummies-40mg-10",
       "brand": "In House",
       "producer": "Kind Therapeutics USA",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 7.0,
+      "quantity": 32.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.78,
+        "totalTHC": 0.81,
         "totalCBD": 0.0,
         "CBC": 0.0,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.03,
+        "CBG": 0.04,
         "CBGA": 0.0,
         "CBN": 0.0,
         "THCA": 0.0,
@@ -16967,7 +16984,7 @@
           "CBC": 0.0,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 1.5,
+          "CBG": 2.0,
           "CBGA": 0.0,
           "CBN": 0.0,
           "THCA": 0.0,
@@ -16979,6 +16996,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9329854,
+          "label": "1A4030300003522000222634",
+          "quantity": 25.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-10-16"
+        },
         {
           "id": 9124524,
           "label": "1A4030300003522000219681",
@@ -18467,47 +18491,48 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9191545,
-      "packageCount": 1,
+      "id": 9308586,
+      "packageCount": 2,
       "name": "Incredibles Gummy 100mg - Lemon Lime Boost (1:2 THCv:THC) - 10mg - 10 Pieces",
       "brand": "Incredibles",
       "producer": "Chesapeake Alternatives",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 4.0,
+      "quantity": 29.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.318,
-        "totalCBD": 0.005,
-        "CBC": 0.013,
+        "totalTHC": 0.35,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.019,
+        "CBG": 0.0,
         "CBGA": 0.0,
-        "CBN": 0.001,
+        "CBN": 0.0,
         "THCA": 0.0,
-        "THCV": 0.162
+        "THCV": 0.18
       },
       "dose": {
         "servingSize": "1 piece",
         "totalThcMg": 100.0,
         "thcMgPerServing": 10.0,
         "minorsMgPerServing": {
-          "totalCBD": 0.15,
-          "CBC": 0.39,
+          "totalCBD": 0.0,
+          "CBC": 0.0,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 0.57,
+          "CBG": 0.0,
           "CBGA": 0.0,
-          "CBN": 0.03,
+          "CBN": 0.0,
           "THCA": 0.0,
-          "THCV": 4.86
+          "THCV": 5.4
         },
         "minorsEstimated": true
       },
@@ -18515,6 +18540,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9308586,
+          "label": "1A40303000003EA000296763",
+          "quantity": 25.0,
+          "packagedDate": "2026-11-19",
+          "expirationDate": "2027-09-22"
+        },
         {
           "id": 9191545,
           "label": "1A40303000003EA000183209",
@@ -18672,7 +18704,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -18713,7 +18745,7 @@
         {
           "id": 9271371,
           "label": "1A40303000003EA000294812",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-09-17"
         }
@@ -25243,7 +25275,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 92.5,
+      "quantity": 89.0,
       "unit": "Grams",
       "strainName": "Banana Acai Mints",
       "strainType": null,
@@ -25277,7 +25309,7 @@
         {
           "id": 8518879,
           "label": "1A40303000007D1000064417",
-          "quantity": 92.5,
+          "quantity": 89.0,
           "packagedDate": "2026-05-28",
           "expirationDate": "2027-05-28"
         }
@@ -26405,7 +26437,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 150.5,
+      "quantity": 147.0,
       "unit": "Grams",
       "strainName": "Berried Alive",
       "strainType": null,
@@ -26439,7 +26471,7 @@
         {
           "id": 8796890,
           "label": "1A40303000000CA000069412",
-          "quantity": 150.5,
+          "quantity": 147.0,
           "packagedDate": "2026-07-29",
           "expirationDate": "2027-07-29"
         }
@@ -29737,6 +29769,63 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9310852,
+      "packageCount": 1,
+      "name": "Curio Wellness CW Blue Odder Popz 1 Pre-rolls-usable-2x0.5",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 9.0,
+      "unit": "Grams",
+      "strainName": "Blue Odder Popz 1",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 30.93,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.11,
+        "CBGA": 0.4,
+        "CBN": 0.0,
+        "THCA": 34.86,
+        "THCV": 0.13
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.06,
+        "myrcene": 0.77,
+        "alpha-pinene": 0.99,
+        "caryophyllene": 0.25,
+        "beta-pinene": 0.33,
+        "ocimene": 0.05,
+        "limonene": 0.23,
+        "linalool": 0.11
+      },
+      "totalTerps": 2.84,
+      "dominantTerpene": "alpha-pinene",
+      "packages": [
+        {
+          "id": 9310852,
+          "label": "1A403030000012D000285713",
+          "quantity": 9.0,
+          "packagedDate": "2026-11-19",
+          "expirationDate": "2027-09-08"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9236732,
       "packageCount": 1,
       "name": "Curio Wellness CW Cherry Cheesecake Pre-rolls-Usable-2x0.5g",
@@ -31187,6 +31276,63 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4364289",
       "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9310672,
+      "packageCount": 1,
+      "name": "Kaviar Hybrid Infused Pre-Roll - 1.5g",
+      "brand": "Kaviar",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 37.9,
+        "CBC": 0.42,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.88,
+        "CBGA": 0.75,
+        "CBN": 0.22,
+        "THCA": 15.74,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.09,
+        "humulene": 0.08,
+        "myrcene": 0.14,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.25,
+        "beta-pinene": 0.03,
+        "limonene": 0.29,
+        "linalool": 0.11
+      },
+      "totalTerps": 1.22,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9310672,
+          "label": "1A403030000012D000285725",
+          "quantity": 30.0,
+          "packagedDate": "2026-11-19",
+          "expirationDate": "2027-08-26"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
       "id": 9310861,
@@ -37541,7 +37687,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 448.0,
+      "quantity": 444.5,
       "unit": "Grams",
       "strainName": "Han Solo HashBurger",
       "strainType": null,
@@ -37573,7 +37719,7 @@
         {
           "id": 9187072,
           "label": "1A40303000040D9000006713",
-          "quantity": 448.0,
+          "quantity": 444.5,
           "packagedDate": "2026-10-26",
           "expirationDate": null
         }
@@ -38113,7 +38259,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 47.48,
+      "quantity": 43.98,
       "unit": "Grams",
       "strainName": "Super Lemon Haze",
       "strainType": null,
@@ -38146,7 +38292,7 @@
         {
           "id": 9099007,
           "label": "1A40303000040D9000006408",
-          "quantity": 47.48,
+          "quantity": 43.98,
           "packagedDate": "2026-10-06",
           "expirationDate": null
         }
@@ -46119,7 +46265,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "Gummiez Slyde Rechargeable",
       "strainType": null,
@@ -46148,7 +46294,7 @@
         {
           "id": 8371303,
           "label": "1A4030300000C83000068624",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-04-23",
           "expirationDate": "2027-01-13"
         }
@@ -49306,7 +49452,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Sales Floor"
+        "40% Off"
       ],
       "quantity": 27.0,
       "unit": "Each",
@@ -51366,58 +51512,6 @@
       "posCategory": "Disposables"
     },
     {
-      "id": 8966479,
-      "packageCount": 1,
-      "name": "Pineapple Krush Cloud Bar Hellavated - 1 g",
-      "brand": "Hellavated",
-      "producer": "Holistic Industries",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Pineapple Krush",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 86.64,
-        "CBC": 0.6,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 3.87,
-        "CBGA": 0.0,
-        "CBN": 0.27,
-        "THCA": 0.0,
-        "THCV": 1.59
-      },
-      "dose": null,
-      "terpenes": {
-        "alpha-pinene": 2.22,
-        "caryophyllene": 0.1,
-        "beta-pinene": 0.25
-      },
-      "totalTerps": 2.64,
-      "dominantTerpene": "alpha-pinene",
-      "packages": [
-        {
-          "id": 8966479,
-          "label": "1A403030000012E000192635",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-08",
-          "expirationDate": "2027-06-20"
-        }
-      ],
-      "price": 50.0,
-      "medPrice": 50.0,
-      "salePrice": 30.0,
-      "medSalePrice": 30.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4605849",
-      "posCategory": "Disposables"
-    },
-    {
       "id": 8971340,
       "packageCount": 1,
       "name": "Prism Break FSE - Brik AIO - 2g",
@@ -52581,6 +52675,67 @@
       "posCategory": "Cartridges"
     },
     {
+      "id": 9324422,
+      "packageCount": 1,
+      "name": "Rove Reload Orange Crush Live Resin Diamonds - S - 1.0 g",
+      "brand": null,
+      "producer": "Holistic Industries",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Rove Reload Orange Crush",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 90.32,
+        "totalCBD": 0.182,
+        "CBC": 0.492,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.979,
+        "CBGA": 0.0,
+        "CBN": 0.452,
+        "THCA": 0.0,
+        "THCV": 0.417
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.052,
+        "humulene": 0.044,
+        "myrcene": 0.075,
+        "alpha-pinene": 0.036,
+        "caryophyllene": 0.072,
+        "beta-pinene": 0.033,
+        "caryophyllene-oxide": 0.083,
+        "limonene": 0.718,
+        "linalool": 0.037,
+        "terpinolene": 0.025,
+        "nerolidol": 0.048
+      },
+      "totalTerps": 1.492,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9324422,
+          "label": "1A403030000012E000220102",
+          "quantity": 10.0,
+          "packagedDate": "2026-11-23",
+          "expirationDate": "2027-10-29"
+        }
+      ],
+      "price": 65.0,
+      "medPrice": 65.0,
+      "salePrice": 48.75,
+      "medSalePrice": 48.75,
+      "deal": "25% off Rove",
+      "orderUrl": null,
+      "posCategory": "Cartridges"
+    },
+    {
       "id": 9324069,
       "packageCount": 1,
       "name": "Rove Reload Slush Pop Live Resin Diamonds - S - 1.0 g",
@@ -52876,6 +53031,66 @@
       "deal": "25% off Rove",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4688674",
       "posCategory": "Cartridges"
+    },
+    {
+      "id": 9324073,
+      "packageCount": 1,
+      "name": "Rove | Ready-To-Use Live Resin Diamond Vaporizer | Fruit Punch - S | 1.0g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Ready To Use Vaporizer",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 90.579,
+        "totalCBD": 0.209,
+        "CBC": 0.502,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.993,
+        "CBGA": 0.0,
+        "CBN": 0.67,
+        "THCA": 0.0,
+        "THCV": 0.554
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.041,
+        "humulene": 0.036,
+        "myrcene": 0.035,
+        "alpha-pinene": 0.035,
+        "caryophyllene": 0.05,
+        "beta-pinene": 0.025,
+        "caryophyllene-oxide": 0.048,
+        "limonene": 0.121,
+        "linalool": 0.067,
+        "nerolidol": 0.033
+      },
+      "totalTerps": 0.723,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9324073,
+          "label": "1A403030000012E000220107",
+          "quantity": 10.0,
+          "packagedDate": "2026-11-23",
+          "expirationDate": "2027-09-21"
+        }
+      ],
+      "price": 70.0,
+      "medPrice": 70.0,
+      "salePrice": 52.5,
+      "medSalePrice": 52.5,
+      "deal": "25% off Rove",
+      "orderUrl": null,
+      "posCategory": "Disposables"
     },
     {
       "id": 9124637,
