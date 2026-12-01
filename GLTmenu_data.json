@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:00:03.589592+00:00",
+  "generated_at": "2026-12-01T16:10:02.674307+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -11044,47 +11044,48 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9236736,
-      "packageCount": 1,
+      "id": 9339883,
+      "packageCount": 2,
       "name": "Curio Wellness Black Cherry Vanilla 40mg Chews-40mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 10.0,
+      "quantity": 34.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 1.068,
-        "totalCBD": 0.003,
-        "CBC": 0.016,
+        "totalTHC": 1.015,
+        "totalCBD": 0.008,
+        "CBC": 0.009,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.033,
+        "CBG": 0.046,
         "CBGA": 0.0,
-        "CBN": 0.027,
+        "CBN": 0.044,
         "THCA": 0.0,
-        "THCV": 0.007
+        "THCV": 0.005
       },
       "dose": {
         "servingSize": "1 piece",
         "totalThcMg": 400.0,
         "thcMgPerServing": 40.0,
         "minorsMgPerServing": {
-          "totalCBD": 0.12,
-          "CBC": 0.64,
+          "totalCBD": 0.32,
+          "CBC": 0.36,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 1.32,
+          "CBG": 1.84,
           "CBGA": 0.0,
-          "CBN": 1.08,
+          "CBN": 1.76,
           "THCA": 0.0,
-          "THCV": 0.28
+          "THCV": 0.2
         },
         "minorsEstimated": true
       },
@@ -11092,6 +11093,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9339883,
+          "label": "1A403030000012D000286614",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-27"
+        },
         {
           "id": 9236736,
           "label": "1A403030000012D000278761",
@@ -24843,7 +24851,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 84.0,
+      "quantity": 70.0,
       "unit": "Grams",
       "strainName": "66 INTERGALACTIC",
       "strainType": null,
@@ -24877,7 +24885,7 @@
         {
           "id": 9121387,
           "label": "1A40303000039D1000086416",
-          "quantity": 84.0,
+          "quantity": 70.0,
           "packagedDate": "2026-10-12",
           "expirationDate": "2027-09-04"
         }
@@ -51006,7 +51014,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 10.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "MD DP KINGLOUISXIII 1PEN",
       "strainType": null,
@@ -51040,7 +51048,7 @@
         {
           "id": 9283605,
           "label": "1A40303000007D1000111702",
-          "quantity": 10.0,
+          "quantity": 8.0,
           "packagedDate": "2026-11-16",
           "expirationDate": "2027-08-30"
         }
