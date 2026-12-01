@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:10:02.757749+00:00",
+  "generated_at": "2026-12-01T15:20:02.674564+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -5283,7 +5283,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Strawberry Jelly",
       "strainType": null,
@@ -5319,7 +5319,7 @@
         {
           "id": 9262574,
           "label": "1A4030300003522000224801",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-06-20"
         }
@@ -6566,7 +6566,7 @@
       "locations": [
         "40% Off"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Triple Stack",
       "strainType": null,
@@ -6600,7 +6600,7 @@
         {
           "id": 8026080,
           "label": "1A4030300000193000083142",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-02-03",
           "expirationDate": "2026-12-08"
         }
@@ -9011,7 +9011,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9052,7 +9052,7 @@
         {
           "id": 9329816,
           "label": "1A4030300003522000222628",
-          "quantity": 24.0,
+          "quantity": 23.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-20"
         }
@@ -9253,7 +9253,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 41.0,
+      "quantity": 40.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9294,7 +9294,7 @@
         {
           "id": 9329599,
           "label": "1A4030300003522000222620",
-          "quantity": 41.0,
+          "quantity": 40.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-17"
         }
@@ -10974,31 +10974,32 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9236734,
-      "packageCount": 1,
+      "id": 9339882,
+      "packageCount": 2,
       "name": "Curio Wellness Black Cherry Vanilla 10mg Chews-10mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 6.0,
+      "quantity": 30.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.261,
+        "totalTHC": 0.263,
         "CBC": 0.004,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.009,
+        "CBG": 0.007,
         "CBGA": 0.0,
-        "CBN": 0.011,
+        "CBN": 0.008,
         "THCA": 0.0,
-        "THCV": 0.003
+        "THCV": 0.002
       },
       "dose": {
         "servingSize": "1 piece",
@@ -11008,11 +11009,11 @@
           "CBC": 0.16,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 0.36,
+          "CBG": 0.28,
           "CBGA": 0.0,
-          "CBN": 0.44,
+          "CBN": 0.32,
           "THCA": 0.0,
-          "THCV": 0.12
+          "THCV": 0.08
         },
         "minorsEstimated": true
       },
@@ -11020,6 +11021,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9339882,
+          "label": "1A403030000012D000286613",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-27"
+        },
         {
           "id": 9236734,
           "label": "1A403030000012D000278759",
@@ -11546,29 +11554,30 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9236739,
-      "packageCount": 1,
+      "id": 9339878,
+      "packageCount": 2,
       "name": "Curio Wellness Juicy Watermelon 10mg Chews-10mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 7.0,
+      "quantity": 31.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.249,
+        "totalTHC": 0.242,
         "CBC": 0.003,
         "CBDA": 0.0,
         "CBDV": 0.0,
         "CBG": 0.008,
         "CBGA": 0.0,
-        "CBN": 0.009,
+        "CBN": 0.006,
         "THCA": 0.0,
         "THCV": 0.0
       },
@@ -11582,7 +11591,7 @@
           "CBDV": 0.0,
           "CBG": 0.32,
           "CBGA": 0.0,
-          "CBN": 0.36,
+          "CBN": 0.24,
           "THCA": 0.0,
           "THCV": 0.0
         },
@@ -11592,6 +11601,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9339878,
+          "label": "1A403030000012D000286609",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-21"
+        },
         {
           "id": 9236739,
           "label": "1A403030000012D000278765",
@@ -23184,7 +23200,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.5,
+      "quantity": 7.0,
       "unit": "Grams",
       "strainName": "Cadillac Rainbows",
       "strainType": null,
@@ -23218,7 +23234,7 @@
         {
           "id": 9117290,
           "label": "1A4030300004845000048445",
-          "quantity": 10.5,
+          "quantity": 7.0,
           "packagedDate": "2026-08-06",
           "expirationDate": "2027-08-06"
         }
@@ -23479,7 +23495,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 213.5,
+      "quantity": 210.0,
       "unit": "Grams",
       "strainName": "Funky Guava",
       "strainType": null,
@@ -23512,7 +23528,7 @@
         {
           "id": 9330510,
           "label": "1A40303000000CB000059635",
-          "quantity": 213.5,
+          "quantity": 210.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-30"
         }
@@ -30490,7 +30506,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Thrive",
       "strainType": null,
@@ -30527,7 +30543,7 @@
         {
           "id": 9236737,
           "label": "1A403030000012D000278762",
-          "quantity": 17.0,
+          "quantity": 15.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-08-12"
         }
@@ -35224,7 +35240,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 43.0,
+      "quantity": 40.0,
       "unit": "Each",
       "strainName": "Rainbow Push Pop #4",
       "strainType": null,
@@ -35257,7 +35273,7 @@
         {
           "id": 9330533,
           "label": "1A40303000000CB000059638",
-          "quantity": 43.0,
+          "quantity": 40.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-30"
         }
@@ -38746,7 +38762,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 359.5,
+      "quantity": 352.5,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -38779,7 +38795,7 @@
         {
           "id": 8998534,
           "label": "1A40303000001F5000431289",
-          "quantity": 359.5,
+          "quantity": 352.5,
           "packagedDate": "2026-09-15",
           "expirationDate": null
         }
@@ -41424,7 +41440,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "AiroX Vaporizer",
       "strainType": null,
@@ -41462,7 +41478,7 @@
         {
           "id": 9304977,
           "label": "1A40303000001F5000480371",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-15"
         }
@@ -53380,7 +53396,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Gastro Pop",
       "strainType": null,
@@ -53413,7 +53429,7 @@
         {
           "id": 8959011,
           "label": "1A40303000017D5000105513",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-08-19",
           "expirationDate": "2027-08-19"
         }
