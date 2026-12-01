@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:20:02.674564+00:00",
+  "generated_at": "2026-12-01T15:30:02.989693+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -11120,7 +11120,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11161,7 +11161,7 @@
         {
           "id": 9079344,
           "label": "1A403030000012D000272427",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-10-01",
           "expirationDate": "2027-08-06"
         }
@@ -12082,6 +12082,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664239",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9339880,
+      "packageCount": 1,
+      "name": "Curio Wellness Snickerdoodle 10mg Chews-10mg-10",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.264,
+        "CBC": 0.004,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.013,
+        "CBGA": 0.0,
+        "CBN": 0.005,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.16,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.52,
+          "CBGA": 0.0,
+          "CBN": 0.2,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9339880,
+          "label": "1A403030000012D000286611",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-09-29"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -13995,17 +14058,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9236826,
-      "packageCount": 1,
+      "id": 9339885,
+      "packageCount": 2,
       "name": "Dixie Chocolate 25mg Straight Up Dark-25mg-10",
       "brand": "Dixie",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 4.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14041,6 +14105,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9339885,
+          "label": "1A403030000012D000286616",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-08-05"
+        },
         {
           "id": 9236826,
           "label": "1A403030000012D000278768",
@@ -15407,7 +15478,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15446,7 +15517,7 @@
         {
           "id": 9306938,
           "label": "1A40303000017D5000114674",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-09-18",
           "expirationDate": "2027-09-18"
         }
@@ -16067,7 +16138,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16106,7 +16177,7 @@
         {
           "id": 9117291,
           "label": "1A4030300004845000048448",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-10-07",
           "expirationDate": "2027-10-07"
         }
@@ -19994,7 +20065,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -20033,7 +20104,7 @@
         {
           "id": 9274618,
           "label": "1A403030000012D000279621",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-26"
         }
@@ -20173,6 +20244,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664606",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9339881,
+      "packageCount": 1,
+      "name": "Smokiez Watermelon Hybrid 10mg Medicated Chews-10mg-10",
+      "brand": "Smokiez",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.157,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.006,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.12,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.42,
+          "CBGA": 0.0,
+          "CBN": 0.36,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9339881,
+          "label": "1A403030000012D000286612",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-08-24"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -23896,7 +24030,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 24.5,
+      "quantity": 17.5,
       "unit": "Grams",
       "strainName": "Graham Cracker",
       "strainType": "Indica",
@@ -23932,7 +24066,7 @@
         {
           "id": 9271373,
           "label": "1A40303000003EA000294816",
-          "quantity": 24.5,
+          "quantity": 17.5,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-10-19"
         }
@@ -25001,7 +25135,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.5,
+      "quantity": 14.0,
       "unit": "Grams",
       "strainName": "Grape Sitter",
       "strainType": null,
@@ -25034,7 +25168,7 @@
         {
           "id": 8603908,
           "label": "1A403030000025B000078274",
-          "quantity": 17.5,
+          "quantity": 14.0,
           "packagedDate": "2026-04-27",
           "expirationDate": "2027-04-18"
         }
@@ -30506,7 +30640,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 14.0,
       "unit": "Each",
       "strainName": "Thrive",
       "strainType": null,
@@ -30543,7 +30677,7 @@
         {
           "id": 9236737,
           "label": "1A403030000012D000278762",
-          "quantity": 15.0,
+          "quantity": 14.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-08-12"
         }
@@ -46640,7 +46774,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Grape Stomper",
       "strainType": null,
@@ -46673,7 +46807,7 @@
         {
           "id": 9270500,
           "label": "1A403030000012E000214925",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-09-18"
         }
