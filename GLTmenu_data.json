@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:00:03.048492+00:00",
+  "generated_at": "2026-12-01T15:10:02.757749+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -12266,45 +12266,46 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9236740,
-      "packageCount": 1,
+      "id": 9339879,
+      "packageCount": 2,
       "name": "Curio Wellness White Peach 40mg Chews-40mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 9.0,
+      "quantity": 33.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 1.054,
-        "CBC": 0.011,
+        "totalTHC": 1.024,
+        "CBC": 0.015,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.051,
+        "CBG": 0.035,
         "CBGA": 0.0,
-        "CBN": 0.04,
+        "CBN": 0.043,
         "THCA": 0.0,
-        "THCV": 0.005
+        "THCV": 0.01
       },
       "dose": {
         "servingSize": "1 piece",
         "totalThcMg": 400.0,
         "thcMgPerServing": 40.0,
         "minorsMgPerServing": {
-          "CBC": 0.44,
+          "CBC": 0.6,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 2.04,
+          "CBG": 1.4,
           "CBGA": 0.0,
-          "CBN": 1.6,
+          "CBN": 1.72,
           "THCA": 0.0,
-          "THCV": 0.2
+          "THCV": 0.4
         },
         "minorsEstimated": true
       },
@@ -12312,6 +12313,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9339879,
+          "label": "1A403030000012D000286610",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-25",
+          "expirationDate": "2027-10-15"
+        },
         {
           "id": 9236740,
           "label": "1A403030000012D000278766",
@@ -36527,7 +36535,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "Golden Pineapple",
       "strainType": null,
@@ -36561,7 +36569,7 @@
         {
           "id": 9304971,
           "label": "1A40303000001F5000480365",
-          "quantity": 16.0,
+          "quantity": 13.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-09"
         }
