@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T16:30:02.353888+00:00",
+  "generated_at": "2026-12-01T16:40:03.198154+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -231,8 +231,7 @@
       "category": "Capsule",
       "metrcCategory": "Infused Edible (Capsule Only)",
       "locations": [
-        "Sales Floor",
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 11.0,
       "unit": "Each",
@@ -368,45 +367,46 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9170927,
-      "packageCount": 1,
+      "id": 9329088,
+      "packageCount": 3,
       "name": "RSO Capsule - 10mg - 10",
       "brand": null,
       "producer": "Maryland Compassionate Care & Wellness",
       "category": "Capsule",
       "metrcCategory": "Infused Edible (Capsule Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 12.0,
+      "quantity": 52.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 3.251,
-        "CBC": 0.031,
+        "totalTHC": 3.506,
+        "CBC": 0.029,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.098,
+        "CBG": 0.081,
         "CBGA": 0.0,
-        "CBN": 0.01,
+        "CBN": 0.009,
         "THCA": 0.0,
-        "THCV": 0.022
+        "THCV": 0.014
       },
       "dose": {
         "servingSize": "One Capsule",
         "totalThcMg": 100.0,
         "thcMgPerServing": 10.0,
         "minorsMgPerServing": {
-          "CBC": 0.074,
+          "CBC": 0.07,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 0.235,
+          "CBG": 0.194,
           "CBGA": 0.0,
-          "CBN": 0.024,
+          "CBN": 0.022,
           "THCA": 0.0,
-          "THCV": 0.053
+          "THCV": 0.034
         },
         "minorsEstimated": true
       },
@@ -414,6 +414,20 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9329088,
+          "label": "1A4030300000193000117032",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-10-13"
+        },
+        {
+          "id": 9329089,
+          "label": "1A4030300000193000117034",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-11-03"
+        },
         {
           "id": 9170927,
           "label": "1A4030300000193000113048",
@@ -431,45 +445,46 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 8786923,
-      "packageCount": 1,
+      "id": 9328875,
+      "packageCount": 2,
       "name": "RSO Capsules - 100mg - 10",
       "brand": null,
       "producer": "Maryland Compassionate Care & Wellness",
       "category": "Capsule",
       "metrcCategory": "Infused Edible (Capsule Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 36.629,
-        "CBC": 0.427,
+        "totalTHC": 36.195,
+        "CBC": 0.21,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.837,
+        "CBG": 1.026,
         "CBGA": 0.0,
-        "CBN": 0.095,
+        "CBN": 0.054,
         "THCA": 0.0,
-        "THCV": 0.232
+        "THCV": 0.212
       },
       "dose": {
         "servingSize": "One Capsule",
         "totalThcMg": 1000.0,
         "thcMgPerServing": 100.0,
         "minorsMgPerServing": {
-          "CBC": 1.366,
+          "CBC": 0.672,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 2.678,
+          "CBG": 3.283,
           "CBGA": 0.0,
-          "CBN": 0.304,
+          "CBN": 0.173,
           "THCA": 0.0,
-          "THCV": 0.742
+          "THCV": 0.678
         },
         "minorsEstimated": true
       },
@@ -477,6 +492,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9328875,
+          "label": "1A4030300000193000117033",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-09-01"
+        },
         {
           "id": 8786923,
           "label": "1A4030300000193000102922",
@@ -4822,7 +4844,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Lemon Margy",
       "strainType": null,
@@ -4856,7 +4878,7 @@
         {
           "id": 9330003,
           "label": "1A4030300003522000222645",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-09-08"
         }
@@ -24620,7 +24642,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 224.0,
+      "quantity": 210.0,
       "unit": "Grams",
       "strainName": "Guava IX",
       "strainType": null,
@@ -24653,7 +24675,7 @@
         {
           "id": 9329541,
           "label": "1A4030300003521000061832",
-          "quantity": 224.0,
+          "quantity": 210.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-24"
         }
@@ -26307,7 +26329,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 224.0,
+      "quantity": 210.0,
       "unit": "Grams",
       "strainName": "Double Krush",
       "strainType": null,
@@ -26341,7 +26363,7 @@
         {
           "id": 9329450,
           "label": "1A4030300003521000061834",
-          "quantity": 224.0,
+          "quantity": 210.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-31"
         }
@@ -27179,7 +27201,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 220.0,
+      "quantity": 210.0,
       "unit": "Grams",
       "strainName": "Golden Pineapple",
       "strainType": null,
@@ -27213,7 +27235,7 @@
         {
           "id": 9304963,
           "label": "1A40303000001F5000480357",
-          "quantity": 220.0,
+          "quantity": 210.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-27"
         }
@@ -30296,7 +30318,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Grams",
       "strainName": "Blue Odder Popz 1",
       "strainType": null,
@@ -30329,7 +30351,7 @@
         {
           "id": 9310852,
           "label": "1A403030000012D000285713",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-09-08"
         }
@@ -30412,7 +30434,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 30.0,
+      "quantity": 29.0,
       "unit": "Grams",
       "strainName": "Lush Mintz",
       "strainType": null,
@@ -30445,7 +30467,7 @@
         {
           "id": 9339874,
           "label": "1A403030000012D000286605",
-          "quantity": 30.0,
+          "quantity": 29.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-05"
         }
@@ -35785,7 +35807,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 34.0,
+      "quantity": 33.0,
       "unit": "Each",
       "strainName": "Rainbow Push Pop #4",
       "strainType": null,
@@ -35818,7 +35840,7 @@
         {
           "id": 9330534,
           "label": "1A40303000000CB000059639",
-          "quantity": 34.0,
+          "quantity": 33.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-30"
         }
@@ -37155,7 +37177,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Slurricane",
       "strainType": null,
@@ -37188,7 +37210,7 @@
         {
           "id": 9304966,
           "label": "1A40303000001F5000480361",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-11-03"
         }
@@ -38429,7 +38451,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 28.0,
+      "quantity": 27.0,
       "unit": "Grams",
       "strainName": "Voyager",
       "strainType": null,
@@ -38462,7 +38484,7 @@
         {
           "id": 9188465,
           "label": "1A40303000001F5000463337",
-          "quantity": 28.0,
+          "quantity": 27.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-08-18"
         }
@@ -43390,7 +43412,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Bloom Guava Belts Classic Surf AIO",
       "strainType": null,
@@ -43423,7 +43445,7 @@
         {
           "id": 9093395,
           "label": "1A40303000007D1000098348",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-10-06",
           "expirationDate": "2027-09-22"
         }
@@ -48724,64 +48746,6 @@
       "medPrice": 25.0,
       "salePrice": 15.0,
       "medSalePrice": 15.0,
-      "deal": "Tokin Tuesday! 40% OFF Nature's Heritage Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4480906",
-      "posCategory": "Cartridges"
-    },
-    {
-      "id": 8996187,
-      "packageCount": 1,
-      "name": "In House Northern Lights-1g",
-      "brand": "In House",
-      "producer": "Kind Therapeutics USA",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Northern Lights",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 88.54,
-        "CBC": 0.65,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 3.78,
-        "CBGA": 0.0,
-        "CBN": 0.4,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.37,
-        "myrcene": 0.47,
-        "alpha-pinene": 0.23,
-        "caryophyllene": 1.05,
-        "beta-pinene": 0.16,
-        "ocimene": 0.3,
-        "limonene": 1.38,
-        "linalool": 0.38,
-        "terpinolene": 0.19
-      },
-      "totalTerps": 4.64,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8996187,
-          "label": "1A4030300003522000211306",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-15",
-          "expirationDate": "2027-08-18"
-        }
-      ],
-      "price": 40.0,
-      "medPrice": 40.0,
-      "salePrice": 24.0,
-      "medSalePrice": 24.0,
       "deal": "Tokin Tuesday! 40% OFF Nature's Heritage Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4480906",
       "posCategory": "Cartridges"
