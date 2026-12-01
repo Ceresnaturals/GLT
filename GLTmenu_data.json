@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T17:10:02.809401+00:00",
+  "generated_at": "2026-12-01T17:20:03.473101+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -224,7 +224,7 @@
     },
     {
       "id": 9329865,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "NH RSO V1-10mg-10",
       "brand": "NH",
       "producer": "Kind Therapeutics USA",
@@ -233,7 +233,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -274,16 +274,9 @@
         {
           "id": 9329865,
           "label": "1A4030300003522000222639",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-07-29"
-        },
-        {
-          "id": 9124581,
-          "label": "1A4030300003522000219695",
-          "quantity": 1.0,
-          "packagedDate": "2026-10-13",
-          "expirationDate": "2027-06-10"
         }
       ],
       "price": 20.0,
@@ -29216,7 +29209,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Lemon Splash",
       "strainType": null,
@@ -29250,7 +29243,7 @@
         {
           "id": 8911265,
           "label": "1A403030000283D000060421",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-08-25",
           "expirationDate": "2027-08-05"
         }
@@ -32647,7 +32640,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Sativa",
@@ -32681,7 +32674,7 @@
         {
           "id": 9111207,
           "label": "1A403030000012D000275065",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-08",
           "expirationDate": "2027-07-30"
         }
@@ -47559,7 +47552,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Grow West DogWalker LR",
       "strainType": null,
@@ -47595,7 +47588,7 @@
         {
           "id": 9121695,
           "label": "1A40303000039D1000086269",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-12",
           "expirationDate": "2027-09-05"
         }
@@ -47891,62 +47884,6 @@
       "medSalePrice": 30.0,
       "deal": "40% Off",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4697382",
-      "posCategory": "Disposables"
-    },
-    {
-      "id": 8607007,
-      "packageCount": 1,
-      "name": "HiAF|Disposable|Boysenberry|Vape Cart|1000mg",
-      "brand": "HiAF",
-      "producer": "Marymed",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Boysenberry",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 89.75,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.47,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.09,
-        "myrcene": 0.68,
-        "alpha-pinene": 0.12,
-        "caryophyllene": 0.94,
-        "beta-pinene": 0.15,
-        "limonene": 1.1,
-        "linalool": 0.34
-      },
-      "totalTerps": 3.77,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8607007,
-          "label": "1A4030300002009000105206",
-          "quantity": 1.0,
-          "packagedDate": "2026-06-17",
-          "expirationDate": "2027-03-04"
-        }
-      ],
-      "price": 50.0,
-      "medPrice": 50.0,
-      "salePrice": 37.5,
-      "medSalePrice": 37.5,
-      "deal": "Tokin Tuesday! 25% OFF Disposables",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4664386",
       "posCategory": "Disposables"
     },
     {
