@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T14:50:02.584883+00:00",
+  "generated_at": "2026-12-02T15:00:03.418020+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -31351,7 +31351,7 @@
       "category": "Flower",
       "metrcCategory": "Buds",
       "locations": [
-        "Sales Floor"
+        "Vault"
       ],
       "quantity": 445.71,
       "unit": "Grams",
@@ -43850,6 +43850,64 @@
       ],
       "price": null,
       "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Bulk Flower"
+    },
+    {
+      "id": 8998459,
+      "packageCount": 1,
+      "name": "Shake&Trim - Permenant Marker",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Shake/Trim",
+      "metrcCategory": "Shake/Trim (by strain)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 454.0,
+      "unit": "Grams",
+      "strainName": "Permanent Marker",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.54,
+        "totalCBD": 0.13,
+        "CBDA": 0.02,
+        "CBG": 0.79,
+        "CBN": 0.07,
+        "THCA": 27.56
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.07,
+        "humulene": 0.16,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.11,
+        "caryophyllene": 0.52,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.1,
+        "ocimene": 0.06,
+        "limonene": 0.5,
+        "linalool": 0.27,
+        "terpinolene": 0.01,
+        "nerolidol": 0.04
+      },
+      "totalTerps": 2.16,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 8998459,
+          "label": "1A40303000001F5000431288",
+          "quantity": 454.0,
+          "packagedDate": "2026-09-15",
+          "expirationDate": null
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
