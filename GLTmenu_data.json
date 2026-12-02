@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T22:00:02.819999+00:00",
+  "generated_at": "2026-12-02T22:10:04.375724+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -1670,7 +1670,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": "Cherry Velvet",
       "strainType": null,
@@ -1707,7 +1707,7 @@
         {
           "id": 9331499,
           "label": "1A40303000001F5000482505",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-07-02"
         }
@@ -12631,7 +12631,7 @@
         "Sales Floor",
         "Vault"
       ],
-      "quantity": 37.0,
+      "quantity": 36.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12684,7 +12684,7 @@
         {
           "id": 8370768,
           "label": "1A403030000012D000228804",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-04-23",
           "expirationDate": "2027-03-18"
         }
@@ -17298,7 +17298,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -17337,7 +17337,7 @@
         {
           "id": 8163926,
           "label": "1A4030300002009000093000",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-03-06",
           "expirationDate": "2027-02-05"
         }
@@ -17412,69 +17412,6 @@
       "deal": null,
       "orderUrl": null,
       "posCategory": "Edibles"
-    },
-    {
-      "id": 8163770,
-      "packageCount": 1,
-      "name": "HiColor RSO Hybrid Gummies Pineberry|Edible Product|10mg|2ct",
-      "brand": "HiColor",
-      "producer": "Marymed",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": "Hybrid",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.213,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.002,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1pc",
-        "totalThcMg": 20.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.085,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 8163770,
-          "label": "1A4030300002009000093001",
-          "quantity": 1.0,
-          "packagedDate": "2026-03-06",
-          "expirationDate": "2027-02-05"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 8606613,
@@ -22848,6 +22785,134 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9312497,
+      "packageCount": 1,
+      "name": "WYLD BSN Gummies-10mg-10",
+      "brand": "WYLD",
+      "producer": "Bouquet Labs",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.281,
+        "totalCBD": 0.262,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.27,
+        "THCA": 0.0,
+        "THCV": 0.003
+      },
+      "dose": {
+        "servingSize": "1 gummy",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 10.48,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.28,
+          "CBGA": 0.0,
+          "CBN": 10.8,
+          "THCA": 0.0,
+          "THCV": 0.12
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9312497,
+          "label": "1A403030000390D000075637",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-19",
+          "expirationDate": "2027-11-03"
+        }
+      ],
+      "price": 26.0,
+      "medPrice": 26.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9285535,
+      "packageCount": 1,
+      "name": "WYLD EB Gummies-10mg-10",
+      "brand": "WYLD",
+      "producer": "Bouquet Labs",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.255,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.009,
+        "CBGA": 0.0,
+        "CBN": 0.129,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 gummy",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.36,
+          "CBGA": 0.0,
+          "CBN": 5.16,
+          "THCA": 0.0,
+          "THCV": 0.08
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9285535,
+          "label": "1A403030000390D000075495",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-16",
+          "expirationDate": "2027-10-12"
+        }
+      ],
+      "price": 26.0,
+      "medPrice": 26.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9116399,
       "packageCount": 2,
       "name": "WYLD GF Gummies-10mg-10",
@@ -22856,6 +22921,7 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
+        "Sales Floor",
         "Vault"
       ],
       "quantity": 31.0,
@@ -22915,6 +22981,195 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4439556",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9351316,
+      "packageCount": 1,
+      "name": "WYLD HB Gummies-10mg-10",
+      "brand": "WYLD",
+      "producer": "Bouquet Labs",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.263,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.001,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 gummy",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.28,
+          "CBGA": 0.0,
+          "CBN": 0.04,
+          "THCA": 0.0,
+          "THCV": 0.08
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9351316,
+          "label": "1A403030000390D000076087",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-30",
+          "expirationDate": "2027-11-18"
+        }
+      ],
+      "price": 22.0,
+      "medPrice": 22.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9284656,
+      "packageCount": 1,
+      "name": "WYLD PR Gummies-10mg-10",
+      "brand": "WYLD",
+      "producer": "Bouquet Labs",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.246,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.237,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 gummy",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 9.48,
+          "CBGA": 0.0,
+          "CBN": 0.08,
+          "THCA": 0.0,
+          "THCV": 0.08
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9284656,
+          "label": "1A403030000390D000075459",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-16",
+          "expirationDate": "2027-11-02"
+        }
+      ],
+      "price": 26.0,
+      "medPrice": 26.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9296114,
+      "packageCount": 1,
+      "name": "WYLD RB Gummies-10mg-10",
+      "brand": "WYLD",
+      "producer": "Bouquet Labs",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.263,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.006,
+        "CBGA": 0.0,
+        "CBN": 0.001,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 gummy",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.24,
+          "CBGA": 0.0,
+          "CBN": 0.04,
+          "THCA": 0.0,
+          "THCV": 0.08
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9296114,
+          "label": "1A403030000390D000075542",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-17",
+          "expirationDate": "2027-10-25"
+        }
+      ],
+      "price": 22.0,
+      "medPrice": 22.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -23059,6 +23314,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4175197",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9318247,
+      "packageCount": 1,
+      "name": "WYLD SC Gummies-10mg-10",
+      "brand": "WYLD",
+      "producer": "Bouquet Labs",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.255,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 gummy",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.28,
+          "CBGA": 0.0,
+          "CBN": 0.08,
+          "THCA": 0.0,
+          "THCV": 0.08
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9318247,
+          "label": "1A403030000390D000075681",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-20",
+          "expirationDate": "2027-10-18"
+        }
+      ],
+      "price": 22.0,
+      "medPrice": 22.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -24112,7 +24430,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 101.5,
+      "quantity": 87.5,
       "unit": "Grams",
       "strainName": "Blue zangria 2",
       "strainType": null,
@@ -24147,14 +24465,14 @@
         {
           "id": 9263917,
           "label": "1A40303000000CB000058595",
-          "quantity": 59.5,
+          "quantity": 52.5,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-08-07"
         },
         {
           "id": 9197340,
           "label": "1A40303000000CB000057460",
-          "quantity": 38.5,
+          "quantity": 31.5,
           "packagedDate": "2026-10-28",
           "expirationDate": "2027-08-07"
         },
@@ -25349,7 +25667,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 73.5,
+      "quantity": 63.0,
       "unit": "Grams",
       "strainName": "Fruit Loot 3",
       "strainType": null,
@@ -25382,14 +25700,14 @@
         {
           "id": 9164814,
           "label": "1A40303000000CB000056633",
-          "quantity": 49.0,
+          "quantity": 45.5,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-08-07"
         },
         {
           "id": 9095841,
           "label": "1A40303000000CB000055180",
-          "quantity": 24.5,
+          "quantity": 17.5,
           "packagedDate": "2026-10-06",
           "expirationDate": "2027-08-07"
         }
@@ -25470,7 +25788,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 175.0,
+      "quantity": 171.5,
       "unit": "Grams",
       "strainName": "Funky Guava",
       "strainType": null,
@@ -25510,7 +25828,7 @@
         {
           "id": 9226754,
           "label": "1A40303000000CB000057873",
-          "quantity": 10.5,
+          "quantity": 7.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-10-30"
         }
@@ -29440,7 +29758,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 10.5,
       "unit": "Grams",
       "strainName": "Rainbow Push Pop #4",
       "strainType": null,
@@ -29473,7 +29791,7 @@
         {
           "id": 8911107,
           "label": "1A40303000000CB000050584",
-          "quantity": 14.0,
+          "quantity": 10.5,
           "packagedDate": "2026-08-25",
           "expirationDate": "2027-08-14"
         }
@@ -30880,7 +31198,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 427.21,
+      "quantity": 423.71,
       "unit": "Grams",
       "strainName": "Durban Poison",
       "strainType": null,
@@ -30914,7 +31232,7 @@
         {
           "id": 8894791,
           "label": "1A403030000025B000084965",
-          "quantity": 427.21,
+          "quantity": 423.71,
           "packagedDate": "2026-08-19",
           "expirationDate": "2027-07-24"
         }
@@ -32902,7 +33220,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Chem de la Chem Duster",
       "strainType": null,
@@ -32934,7 +33252,7 @@
         {
           "id": 9265939,
           "label": "1A40303000001F5000476097",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-09-01"
         }
@@ -34005,7 +34323,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 21.0,
+      "quantity": 18.0,
       "unit": "Grams",
       "strainName": "Opals and Banonoze",
       "strainType": null,
@@ -34039,7 +34357,7 @@
         {
           "id": 8863976,
           "label": "1A403030000012D000260508",
-          "quantity": 21.0,
+          "quantity": 18.0,
           "packagedDate": "2026-08-13",
           "expirationDate": "2027-04-14"
         }
@@ -35468,7 +35786,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Grape Mochi",
       "strainType": null,
@@ -35498,7 +35816,7 @@
         {
           "id": 8386220,
           "label": "1A4030300002009000099185",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-04-28",
           "expirationDate": "2027-01-20"
         }
@@ -36741,7 +37059,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Grams",
       "strainName": "Georgia Mintz",
       "strainType": null,
@@ -36774,7 +37092,7 @@
         {
           "id": 8820133,
           "label": "1A403030000025B000083297",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-07-08",
           "expirationDate": "2027-06-25"
         }
@@ -36912,7 +37230,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "Super Gremlin",
       "strainType": null,
@@ -36946,7 +37264,7 @@
         {
           "id": 9097466,
           "label": "1A403030000025B000092029",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-10-02",
           "expirationDate": "2027-09-13"
         }
@@ -39866,7 +40184,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Grams",
       "strainName": "Red Zushi 1",
       "strainType": null,
@@ -39900,7 +40218,7 @@
         {
           "id": 8695965,
           "label": "1A40303000000CB000046444",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-07-08",
           "expirationDate": "2027-03-28"
         }
@@ -42457,7 +42775,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": "White OG",
       "strainType": null,
@@ -42490,7 +42808,7 @@
         {
           "id": 8826357,
           "label": "1A40303000003EA000195254",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-08-06",
           "expirationDate": "2027-07-02"
         }
@@ -44406,7 +44724,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Bombsicle",
       "strainType": null,
@@ -44438,7 +44756,7 @@
         {
           "id": 9245212,
           "label": "1A40303000017D5000112731",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-10-22"
         }
@@ -47135,7 +47453,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Berry Scary DV",
       "strainType": null,
@@ -47169,7 +47487,7 @@
         {
           "id": 9229961,
           "label": "1A40303000001F5000467391",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-08-24"
         }
@@ -48345,7 +48663,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Cherry Pineapple Zlushie DV",
       "strainType": null,
@@ -48381,7 +48699,7 @@
         {
           "id": 9168812,
           "label": "1A40303000001F5000462137",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-08-24"
         }
@@ -50936,7 +51254,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 21.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": "Frosted Passionfruit DV",
       "strainType": null,
@@ -50976,7 +51294,7 @@
         {
           "id": 9304981,
           "label": "1A40303000001F5000480378",
-          "quantity": 21.0,
+          "quantity": 20.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-22"
         }
@@ -52170,7 +52488,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Sour Patch Watermelon",
       "strainType": null,
@@ -52203,7 +52521,7 @@
         {
           "id": 8490804,
           "label": "1A4030300002009000102675",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-05-21",
           "expirationDate": "2027-03-29"
         }
@@ -53957,63 +54275,6 @@
       "deal": null,
       "orderUrl": null,
       "posCategory": "Cartridges"
-    },
-    {
-      "id": 8689171,
-      "packageCount": 1,
-      "name": "LORE 1g Vape - Super Lemon Haze",
-      "brand": "LORE",
-      "producer": "CERES NATURALS",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Super Lemon Haze",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 81.0,
-        "CBC": 0.53,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 2.83,
-        "CBGA": 0.0,
-        "CBN": 1.41,
-        "THCA": 0.0,
-        "THCV": 0.59
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.14,
-        "humulene": 0.42,
-        "myrcene": 0.43,
-        "alpha-pinene": 0.4,
-        "caryophyllene": 2.73,
-        "beta-pinene": 0.32,
-        "limonene": 0.09,
-        "terpinolene": 1.04
-      },
-      "totalTerps": 5.65,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 8689171,
-          "label": "1A4030300003201000001358",
-          "quantity": 1.0,
-          "packagedDate": "2026-07-07",
-          "expirationDate": "2027-03-17"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 8689172,
@@ -60783,7 +61044,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Hawaiian Pineapple",
       "strainType": null,
@@ -60817,7 +61078,7 @@
         {
           "id": 9113939,
           "label": "1A40303000017D5000110059",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-09-23",
           "expirationDate": "2027-09-23"
         }
@@ -62880,7 +63141,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "AK47",
       "strainType": null,
@@ -62913,7 +63174,7 @@
         {
           "id": 8578981,
           "label": "1A4030300003D55000006174",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-06-11",
           "expirationDate": "2027-02-23"
         }
