@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:50:02.163426+00:00",
+  "generated_at": "2026-12-03T15:00:02.505252+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -3282,7 +3282,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Purple Kush",
       "strainType": null,
@@ -3317,7 +3317,7 @@
         {
           "id": 8884689,
           "label": "1A4030300003D55000006746",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-08-19",
           "expirationDate": "2027-04-26"
         }
@@ -3328,6 +3328,63 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4721842",
+      "posCategory": "Concentrate"
+    },
+    {
+      "id": 8700556,
+      "packageCount": 1,
+      "name": "Live Diamonds: Royal Banana -1g",
+      "brand": null,
+      "producer": "AHI Group",
+      "category": "Concentrate",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 1.0,
+      "unit": "Each",
+      "strainName": "Royal Banana",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 79.44,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 90.58,
+        "THCV": 0.6
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.22,
+        "myrcene": 2.31,
+        "alpha-pinene": 0.38,
+        "caryophyllene": 1.08,
+        "beta-pinene": 0.39,
+        "limonene": 3.5,
+        "linalool": 0.42,
+        "terpinolene": 0.08
+      },
+      "totalTerps": 8.79,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 8700556,
+          "label": "1A4030300003D55000006474",
+          "quantity": 1.0,
+          "packagedDate": "2026-07-08",
+          "expirationDate": "2027-03-22"
+        }
+      ],
+      "price": 70.0,
+      "medPrice": 70.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4715199",
       "posCategory": "Concentrate"
     },
     {
@@ -6261,13 +6318,13 @@
           "expirationDate": "2027-03-04"
         }
       ],
-      "price": 85.0,
-      "medPrice": 85.0,
-      "salePrice": 51.0,
-      "medSalePrice": 51.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4691094",
-      "posCategory": "Concentrate"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 8026080,
@@ -22989,7 +23046,7 @@
       "salePrice": 31.5,
       "medSalePrice": 31.5,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664264",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -23047,7 +23104,7 @@
       "salePrice": 70.0,
       "medSalePrice": 70.0,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747309",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -23221,7 +23278,7 @@
       "salePrice": 31.5,
       "medSalePrice": 31.5,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4293454",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -23338,7 +23395,7 @@
       "salePrice": 31.5,
       "medSalePrice": 31.5,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4722144",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -57278,5 +57335,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-03T11:00:28.486735+00:00"
+  "pricesUpdatedAt": "2026-12-03T15:00:02.510864+00:00"
 }
