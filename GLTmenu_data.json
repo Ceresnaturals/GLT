@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T18:40:03.008978+00:00",
+  "generated_at": "2026-12-03T18:50:02.665050+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -6858,7 +6858,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6899,7 +6899,7 @@
         {
           "id": 9233073,
           "label": "1A40303000001F5000467764",
-          "quantity": 9.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-10-16"
         }
@@ -6923,7 +6923,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6964,7 +6964,7 @@
         {
           "id": 9105101,
           "label": "1A40303000001F5000456193",
-          "quantity": 11.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-07",
           "expirationDate": "2027-06-09"
         }
@@ -7118,7 +7118,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 18.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7159,7 +7159,7 @@
         {
           "id": 9331057,
           "label": "1A40303000001F5000482487",
-          "quantity": 18.0,
+          "quantity": 13.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-09-29"
         }
@@ -7170,71 +7170,6 @@
       "medSalePrice": 6.0,
       "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4500794",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 9304705,
-      "packageCount": 1,
-      "name": "Keef - Purple Passion - 10mg - 1",
-      "brand": null,
-      "producer": "SunMed Growers",
-      "category": "Drink",
-      "metrcCategory": "Infused Liquid Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.003,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 Can",
-        "totalThcMg": 10.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9304705,
-          "label": "1A40303000001F5000318350",
-          "quantity": 2.0,
-          "packagedDate": "2026-11-18",
-          "expirationDate": "2027-09-29"
-        }
-      ],
-      "price": 8.0,
-      "medPrice": 8.0,
-      "salePrice": 6.0,
-      "medSalePrice": 6.0,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4348383",
       "posCategory": "Edibles"
     },
     {
@@ -7695,7 +7630,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7736,7 +7671,7 @@
         {
           "id": 9335256,
           "label": "1A4030300000C83000084838",
-          "quantity": 24.0,
+          "quantity": 23.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-07"
         }
@@ -11950,71 +11885,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9165431,
-      "packageCount": 1,
-      "name": "Disco - Dark Chocolate (Fel) - 10mg - 10",
-      "brand": "Disco",
-      "producer": "Evermore Cannabis",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.22,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 each, 10 servings per package",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9165431,
-          "label": "1A4030300000C83000083242",
-          "quantity": 1.0,
-          "packagedDate": "2026-10-21",
-          "expirationDate": "2027-07-30"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 15.0,
-      "medSalePrice": 15.0,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3685598",
-      "posCategory": "Edibles"
-    },
-    {
       "id": 9101258,
       "packageCount": 1,
       "name": "Disco Dark Chocolate (Fel) - 40mg - 10",
@@ -12873,7 +12743,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12914,7 +12784,7 @@
         {
           "id": 9122476,
           "label": "1A4030300000C83000082963",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-10-12",
           "expirationDate": "2027-09-02"
         }
@@ -13068,7 +12938,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13109,7 +12979,7 @@
         {
           "id": 8793070,
           "label": "1A4030300000C83000080432",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-07-29",
           "expirationDate": "2027-05-26"
         }
@@ -16177,7 +16047,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16218,7 +16088,7 @@
         {
           "id": 9262547,
           "label": "1A4030300003522000224774",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-09-29"
         }
@@ -22292,7 +22162,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 28.0,
+      "quantity": 24.5,
       "unit": "Grams",
       "strainName": "Animal Scout",
       "strainType": "Indica",
@@ -22326,7 +22196,7 @@
         {
           "id": 9191628,
           "label": "1A40303000003EA000183203",
-          "quantity": 28.0,
+          "quantity": 24.5,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-09-21"
         }
@@ -22408,7 +22278,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 90.0,
+      "quantity": 86.5,
       "unit": "Grams",
       "strainName": "BLVCK Gelatti",
       "strainType": null,
@@ -22441,7 +22311,7 @@
         {
           "id": 8407107,
           "label": "1A40303000040D9000004497",
-          "quantity": 90.0,
+          "quantity": 86.5,
           "packagedDate": "2026-05-04",
           "expirationDate": "2027-05-04"
         }
@@ -24732,7 +24602,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 56.0,
+      "quantity": 52.0,
       "unit": "Grams",
       "strainName": "Gelatti Pancakes",
       "strainType": null,
@@ -24766,7 +24636,7 @@
         {
           "id": 9117353,
           "label": "1A4030300004845000048446",
-          "quantity": 56.0,
+          "quantity": 52.0,
           "packagedDate": "2026-09-15",
           "expirationDate": "2027-09-15"
         }
@@ -30175,7 +30045,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Grams",
       "strainName": "Lush Mintz",
       "strainType": null,
@@ -30208,7 +30078,7 @@
         {
           "id": 9339874,
           "label": "1A403030000012D000286605",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-05"
         }
@@ -30232,7 +30102,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 28.0,
+      "quantity": 27.0,
       "unit": "Grams",
       "strainName": "Menage",
       "strainType": null,
@@ -30267,7 +30137,7 @@
         {
           "id": 9339875,
           "label": "1A403030000012D000286606",
-          "quantity": 28.0,
+          "quantity": 27.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-09-21"
         }
@@ -35551,7 +35421,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": "Rainbow Push Pop #4",
       "strainType": null,
@@ -35584,7 +35454,7 @@
         {
           "id": 9330534,
           "label": "1A40303000000CB000059639",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-30"
         }
@@ -38736,7 +38606,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 380.5,
+      "quantity": 373.5,
       "unit": "Grams",
       "strainName": "Permanent Marker",
       "strainType": null,
@@ -38770,7 +38640,7 @@
         {
           "id": 8998459,
           "label": "1A40303000001F5000431288",
-          "quantity": 380.5,
+          "quantity": 373.5,
           "packagedDate": "2026-09-15",
           "expirationDate": null
         }
@@ -38794,7 +38664,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 58.5,
+      "quantity": 55.0,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -38827,7 +38697,7 @@
         {
           "id": 8998534,
           "label": "1A40303000001F5000431289",
-          "quantity": 58.5,
+          "quantity": 55.0,
           "packagedDate": "2026-09-15",
           "expirationDate": null
         }
@@ -53914,7 +53784,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Ready To Use Vaporizer",
       "strainType": null,
@@ -53951,7 +53821,7 @@
         {
           "id": 9249084,
           "label": "1A403030000012E000212508",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-09",
           "expirationDate": "2027-08-24"
         }
