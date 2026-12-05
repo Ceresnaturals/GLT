@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:50:02.433321+00:00",
+  "generated_at": "2026-12-05T18:00:03.623853+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -1613,7 +1613,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Chimera Cake",
       "strainType": null,
@@ -1646,7 +1646,7 @@
         {
           "id": 8814006,
           "label": "1A4030300000C83000079112",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-08-04",
           "expirationDate": "2027-07-07"
         }
@@ -1774,13 +1774,13 @@
           "expirationDate": "2027-05-04"
         }
       ],
-      "price": 55.0,
-      "medPrice": 55.0,
-      "salePrice": 41.25,
-      "medSalePrice": 41.25,
-      "deal": "Saturdaze Delights! 25% off Concentrates",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4702468",
-      "posCategory": "Concentrate"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 8725275,
@@ -4499,13 +4499,13 @@
         }
       ],
       "pick": 97,
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 15.0,
-      "medSalePrice": 15.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4721668",
-      "posCategory": "Kief"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9262613,
@@ -8818,16 +8818,17 @@
     },
     {
       "id": 9329808,
-      "packageCount": 1,
+      "packageCount": 2,
       "name": "Betty's Eddies Cherry Fruit Chews-10mg-2",
       "brand": "Betty's Eddies",
       "producer": "Kind Therapeutics USA",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
+        "Sales Floor",
         "Vault"
       ],
-      "quantity": 22.0,
+      "quantity": 72.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8869,6 +8870,13 @@
           "id": 9329808,
           "label": "1A4030300003522000222623",
           "quantity": 22.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-11-05"
+        },
+        {
+          "id": 9329882,
+          "label": "1A4030300003522000222643",
+          "quantity": 50.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-05"
         }
@@ -10414,7 +10422,7 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 5.0,
       "unit": "Each",
@@ -19422,7 +19430,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -19463,7 +19471,7 @@
         {
           "id": 9305041,
           "label": "1A40303000001F5000480372",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-08-10"
         }
@@ -19487,7 +19495,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -19528,7 +19536,7 @@
         {
           "id": 9304978,
           "label": "1A40303000001F5000480373",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-08-10"
         }
@@ -19615,7 +19623,7 @@
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 5.0,
       "unit": "Each",
@@ -20970,7 +20978,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -21011,7 +21019,7 @@
         {
           "id": 9188601,
           "label": "1A40303000001F5000463346",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-09-08"
         }
@@ -23457,7 +23465,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 69.0,
+      "quantity": 65.5,
       "unit": "Grams",
       "strainName": "BLVCK Gelatti",
       "strainType": null,
@@ -23490,7 +23498,7 @@
         {
           "id": 8407107,
           "label": "1A40303000040D9000004497",
-          "quantity": 69.0,
+          "quantity": 65.5,
           "packagedDate": "2026-05-04",
           "expirationDate": "2027-05-04"
         }
@@ -24667,9 +24675,9 @@
       ],
       "price": 45.0,
       "medPrice": 45.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
+      "salePrice": 31.5,
+      "medSalePrice": 31.5,
+      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747260",
       "posCategory": "Pre-Packed Flower"
     },
@@ -29615,7 +29623,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 274.71,
+      "quantity": 264.21,
       "unit": "Grams",
       "strainName": "Durban Poison",
       "strainType": null,
@@ -29649,7 +29657,7 @@
         {
           "id": 8894791,
           "label": "1A403030000025B000084965",
-          "quantity": 274.71,
+          "quantity": 264.21,
           "packagedDate": "2026-08-19",
           "expirationDate": "2027-07-24"
         }
@@ -30689,13 +30697,13 @@
           "expirationDate": "2027-08-24"
         }
       ],
-      "price": 10.0,
-      "medPrice": 10.0,
-      "salePrice": 7.0,
-      "medSalePrice": 7.0,
-      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4727026",
-      "posCategory": "Pre-Rolls"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9337580,
@@ -30763,7 +30771,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 33.0,
+      "quantity": 32.0,
       "unit": "Grams",
       "strainName": "Baby Turtle",
       "strainType": null,
@@ -30796,7 +30804,7 @@
         {
           "id": 8946665,
           "label": "1A40303000000C9000168881",
-          "quantity": 33.0,
+          "quantity": 32.0,
           "packagedDate": "2026-09-02",
           "expirationDate": "2027-07-12"
         }
@@ -32326,7 +32334,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Grams",
       "strainName": "Project 4516",
       "strainType": null,
@@ -32361,7 +32369,7 @@
         {
           "id": 9173942,
           "label": "1A403030000012D000277060",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-08-10"
         }
@@ -35176,7 +35184,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Grams",
       "strainName": "Skywalker 11",
       "strainType": null,
@@ -35209,7 +35217,7 @@
         {
           "id": 8270984,
           "label": "1A403030000025B000072033",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-02-25",
           "expirationDate": "2027-02-12"
         }
@@ -38358,7 +38366,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Blueberry Kush",
       "strainType": "Indica",
@@ -38392,7 +38400,7 @@
         {
           "id": 9271587,
           "label": "1A40303000003EA000294819",
-          "quantity": 3.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-19"
         }
@@ -41436,7 +41444,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 261.5,
+      "quantity": 258.0,
       "unit": "Grams",
       "strainName": "Permanent Marker",
       "strainType": null,
@@ -41470,7 +41478,7 @@
         {
           "id": 8998459,
           "label": "1A40303000001F5000431288",
-          "quantity": 261.5,
+          "quantity": 258.0,
           "packagedDate": "2026-09-15",
           "expirationDate": null
         }
@@ -49380,7 +49388,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "GPOG",
       "strainType": null,
@@ -49417,7 +49425,7 @@
         {
           "id": 9268329,
           "label": "1A4030300000C83000044368",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-11-30"
         }
@@ -57282,13 +57290,13 @@
           "expirationDate": "2027-10-29"
         }
       ],
-      "price": 65.0,
-      "medPrice": 65.0,
-      "salePrice": 45.5,
-      "medSalePrice": 45.5,
-      "deal": "Saturdaze Delights! 30% OFF Carts",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4666913",
-      "posCategory": "Cartridges"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9040173,
@@ -60912,5 +60920,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-05T11:00:23.552422+00:00"
+  "pricesUpdatedAt": "2026-12-05T18:00:03.624678+00:00"
 }
