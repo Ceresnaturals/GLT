@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T19:40:02.502089+00:00",
+  "generated_at": "2026-12-05T19:50:03.033718+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2088,7 +2088,7 @@
       "category": "Concentrate",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 15.0,
       "unit": "Each",
@@ -14890,7 +14890,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14929,7 +14929,7 @@
         {
           "id": 9245305,
           "label": "1A40303000017D5000112737",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-08-27",
           "expirationDate": "2027-08-27"
         }
@@ -17686,7 +17686,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -17727,7 +17727,7 @@
         {
           "id": 9262611,
           "label": "1A4030300003522000224791",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-09-09"
         }
@@ -19826,7 +19826,7 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 8.0,
       "unit": "Each",
@@ -24633,7 +24633,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 206.5,
+      "quantity": 203.0,
       "unit": "Grams",
       "strainName": "GMO Lato",
       "strainType": null,
@@ -24667,7 +24667,7 @@
         {
           "id": 9206156,
           "label": "1A40303000000C9000178355",
-          "quantity": 206.5,
+          "quantity": 203.0,
           "packagedDate": "2026-10-29",
           "expirationDate": "2027-10-08"
         }
@@ -26020,7 +26020,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 66.5,
+      "quantity": 63.0,
       "unit": "Grams",
       "strainName": "Dino Bites",
       "strainType": null,
@@ -26052,7 +26052,7 @@
         {
           "id": 9311632,
           "label": "1A403030000025B000096740",
-          "quantity": 66.5,
+          "quantity": 63.0,
           "packagedDate": "2026-11-10",
           "expirationDate": "2027-11-10"
         }
@@ -28523,7 +28523,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 73.5,
+      "quantity": 70.0,
       "unit": "Grams",
       "strainName": "Puro Loco",
       "strainType": null,
@@ -28557,7 +28557,7 @@
         {
           "id": 9361652,
           "label": "1A40303000001F5000485216",
-          "quantity": 73.5,
+          "quantity": 70.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-09-29"
         }
@@ -32731,63 +32731,6 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
-      "id": 9164587,
-      "packageCount": 1,
-      "name": "Dirty Chimera Pre-Roll 2 Pack 1.0g",
-      "brand": null,
-      "producer": "Evermore Cannabis",
-      "category": "Pre-Roll",
-      "metrcCategory": "Raw Prerolls",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Dirty Chimera",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 24.81,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.23,
-        "CBGA": 1.11,
-        "CBN": 0.0,
-        "THCA": 28.29,
-        "THCV": 0.19
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.07,
-        "humulene": 0.1,
-        "myrcene": 0.18,
-        "alpha-pinene": 0.05,
-        "caryophyllene": 0.38,
-        "beta-pinene": 0.07,
-        "limonene": 0.59,
-        "linalool": 0.24
-      },
-      "totalTerps": 1.82,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9164587,
-          "label": "1A40303000000CB000056636",
-          "quantity": 1.0,
-          "packagedDate": "2026-10-21",
-          "expirationDate": "2027-09-26"
-        }
-      ],
-      "price": 10.0,
-      "medPrice": 10.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4738545",
-      "posCategory": "Pre-Rolls"
-    },
-    {
       "id": 9062269,
       "packageCount": 1,
       "name": "Fade Co Pre-Roll Pack (Grape Do-Si) - Usable - 2.5g",
@@ -33953,62 +33896,6 @@
       "medSalePrice": 7.0,
       "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4521920",
-      "posCategory": "Pre-Rolls"
-    },
-    {
-      "id": 9263919,
-      "packageCount": 1,
-      "name": "Ice Cream Cake Pre-Roll 2 Pack 1.0g Multi Pack",
-      "brand": null,
-      "producer": "Evermore Cannabis",
-      "category": "Pre-Roll",
-      "metrcCategory": "Raw Prerolls",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Ice Cream Cake",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 22.97,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.66,
-        "CBN": 0.0,
-        "THCA": 25.92,
-        "THCV": 0.1
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.19,
-        "myrcene": 0.08,
-        "alpha-pinene": 0.13,
-        "caryophyllene": 0.54,
-        "beta-pinene": 0.13,
-        "limonene": 0.91,
-        "linalool": 0.26
-      },
-      "totalTerps": 2.53,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9263919,
-          "label": "1A40303000000CB000058598",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-11",
-          "expirationDate": "2027-10-23"
-        }
-      ],
-      "price": 10.0,
-      "medPrice": 10.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4383212",
       "posCategory": "Pre-Rolls"
     },
     {
@@ -44059,7 +43946,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Animal Face",
       "strainType": "Indica",
@@ -44093,7 +43980,7 @@
         {
           "id": 9233704,
           "label": "1A40303000003EA000176074",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-09-21"
         }
@@ -48798,7 +48685,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 16.0,
       "unit": "Each",
@@ -48914,7 +48801,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 20.0,
       "unit": "Each",
@@ -52484,64 +52371,6 @@
       "posCategory": "Cartridges"
     },
     {
-      "id": 9044922,
-      "packageCount": 1,
-      "name": "Lemon Maraschino Distillate Cartridge Strane - 1 g",
-      "brand": "Strane",
-      "producer": "Holistic Industries",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Lemon Maraschino",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 76.53,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 3.03,
-        "CBGA": 0.0,
-        "CBN": 0.36,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.51,
-        "myrcene": 0.97,
-        "alpha-pinene": 0.46,
-        "caryophyllene": 1.39,
-        "beta-pinene": 0.21,
-        "ocimene": 0.25,
-        "limonene": 1.83,
-        "linalool": 0.28,
-        "terpinolene": 0.11
-      },
-      "totalTerps": 6.12,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9044922,
-          "label": "1A403030000012E000196231",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-24",
-          "expirationDate": "2027-05-31"
-        }
-      ],
-      "price": 45.0,
-      "medPrice": 45.0,
-      "salePrice": 31.5,
-      "medSalePrice": 31.5,
-      "deal": "Saturdaze Delights! 30% OFF Carts",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4339145",
-      "posCategory": "Cartridges"
-    },
-    {
       "id": 9029753,
       "packageCount": 1,
       "name": "Lemonade Kush - Spirits Distillate Cart - 1g",
@@ -54099,7 +53928,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 25.0,
       "unit": "Each",
@@ -54264,64 +54093,6 @@
       "medSalePrice": 24.5,
       "deal": "Saturdaze Delights! 30% OFF Disposables",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4665799",
-      "posCategory": "Disposables"
-    },
-    {
-      "id": 9233964,
-      "packageCount": 1,
-      "name": "Mellow Fellow - Disposable Vape - White Widow - 1g",
-      "brand": "Mellow Fellow",
-      "producer": "Pro Green Medical",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "White Widow",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 83.31,
-        "CBC": 0.91,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 2.82,
-        "CBGA": 0.0,
-        "CBN": 0.39,
-        "THCA": 0.0,
-        "THCV": 0.93
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.35,
-        "humulene": 0.12,
-        "myrcene": 0.58,
-        "alpha-pinene": 0.22,
-        "caryophyllene": 1.09,
-        "beta-pinene": 0.25,
-        "limonene": 0.74,
-        "linalool": 0.47,
-        "terpinolene": 1.19
-      },
-      "totalTerps": 5.39,
-      "dominantTerpene": "terpinolene",
-      "packages": [
-        {
-          "id": 9233964,
-          "label": "1A403030000283D000063181",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-05",
-          "expirationDate": "2027-08-01"
-        }
-      ],
-      "price": 35.0,
-      "medPrice": 35.0,
-      "salePrice": 24.5,
-      "medSalePrice": 24.5,
-      "deal": "Saturdaze Delights! 30% OFF Disposables",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4682190",
       "posCategory": "Disposables"
     },
     {
@@ -57488,7 +57259,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Ready To Use Vaporizer",
       "strainType": null,
@@ -57525,7 +57296,7 @@
         {
           "id": 9324078,
           "label": "1A403030000012E000220109",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-23",
           "expirationDate": "2027-09-11"
         }
