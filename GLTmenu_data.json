@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T18:10:02.267036+00:00",
+  "generated_at": "2026-12-05T18:20:03.113380+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -12463,17 +12463,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9122140,
-      "packageCount": 1,
+      "id": 9362597,
+      "packageCount": 2,
       "name": "Disco Milk Chocolate (Fel) - 10mg - 10",
       "brand": "Disco",
       "producer": "Evermore Cannabis",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 2.0,
+      "quantity": 27.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12511,6 +12512,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9362597,
+          "label": "1A4030300000C83000095089",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-02",
+          "expirationDate": "2027-09-24"
+        },
         {
           "id": 9122140,
           "label": "1A4030300000C83000082962",
@@ -33441,7 +33449,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 48.0,
+      "quantity": 47.0,
       "unit": "Each",
       "strainName": "Fruit Loot Isolate",
       "strainType": null,
@@ -33475,7 +33483,7 @@
         {
           "id": 9330530,
           "label": "1A4030300000C83000044856",
-          "quantity": 48.0,
+          "quantity": 47.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-12"
         }
@@ -34491,7 +34499,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -34525,7 +34533,7 @@
         {
           "id": 9310861,
           "label": "1A403030000012D000285724",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-08-21"
         }
@@ -37621,7 +37629,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Peach Runtz Isolate",
       "strainType": null,
@@ -37652,7 +37660,7 @@
         {
           "id": 9097334,
           "label": "1A4030300000C83000090223",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-06",
           "expirationDate": "2027-09-13"
         }
@@ -39806,7 +39814,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": "Sunset Octane Isolate",
       "strainType": null,
@@ -39838,7 +39846,7 @@
         {
           "id": 9226975,
           "label": "1A4030300000C83000044097",
-          "quantity": 23.0,
+          "quantity": 22.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-09-13"
         }
@@ -40973,7 +40981,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 301.0,
+      "quantity": 283.5,
       "unit": "Grams",
       "strainName": "Han Solo HashBurger",
       "strainType": null,
@@ -41005,7 +41013,7 @@
         {
           "id": 9187072,
           "label": "1A40303000040D9000006713",
-          "quantity": 301.0,
+          "quantity": 283.5,
           "packagedDate": "2026-10-26",
           "expirationDate": null
         }
@@ -41442,7 +41450,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 258.0,
+      "quantity": 240.5,
       "unit": "Grams",
       "strainName": "Permanent Marker",
       "strainType": null,
@@ -41476,7 +41484,7 @@
         {
           "id": 8998459,
           "label": "1A40303000001F5000431288",
-          "quantity": 258.0,
+          "quantity": 240.5,
           "packagedDate": "2026-09-15",
           "expirationDate": null
         }
@@ -41500,7 +41508,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 421.0,
+      "quantity": 414.0,
       "unit": "Grams",
       "strainName": "Peach Crescendo TC",
       "strainType": null,
@@ -41532,7 +41540,7 @@
         {
           "id": 9104971,
           "label": "1A40303000001F5000456191",
-          "quantity": 421.0,
+          "quantity": 414.0,
           "packagedDate": "2026-10-07",
           "expirationDate": null
         }
