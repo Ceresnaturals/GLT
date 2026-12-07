@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T21:30:02.365952+00:00",
+  "generated_at": "2026-12-07T21:40:04.590996+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -19445,17 +19445,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9168816,
-      "packageCount": 1,
+      "id": 9229963,
+      "packageCount": 2,
       "name": "Sunnies - Sugar Free White Peach Gummies - 5mg - 20Pc",
       "brand": "Sunnies",
       "producer": "SunMed Growers",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 7.0,
+      "quantity": 27.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -19493,6 +19494,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9229963,
+          "label": "1A40303000001F5000467395",
+          "quantity": 20.0,
+          "packagedDate": "2026-11-04",
+          "expirationDate": "2027-09-28"
+        },
         {
           "id": 9168816,
           "label": "1A40303000001F5000462142",
@@ -40086,7 +40094,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Banana Runtz",
       "strainType": null,
@@ -40122,7 +40130,7 @@
         {
           "id": 9338240,
           "label": "1A403030000012E000215243",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-08-07"
         }
@@ -44412,7 +44420,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": "Gas Guzzler",
       "strainType": "Hybrid",
@@ -44445,7 +44453,7 @@
         {
           "id": 9271588,
           "label": "1A40303000003EA000294821",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-10-06"
         }
