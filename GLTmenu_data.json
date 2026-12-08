@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T19:30:02.436611+00:00",
+  "generated_at": "2026-12-08T19:40:05.240694+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2898,6 +2898,57 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4745286",
       "posCategory": "Infused Flower/Concentrate"
+    },
+    {
+      "id": 8904266,
+      "packageCount": 1,
+      "name": "LORE Double Diamonds 1g - Berry Inferno",
+      "brand": "LORE",
+      "producer": "CERES NATURALS",
+      "category": "Concentrate",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 5.0,
+      "unit": "Each",
+      "strainName": "Berry Inferno",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 35.83,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.32,
+        "CBN": 0.0,
+        "THCA": 40.23,
+        "THCV": 0.2
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.05,
+        "caryophyllene": 0.13
+      },
+      "totalTerps": 0.22,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 8904266,
+          "label": "1A4030300003201000001623",
+          "quantity": 5.0,
+          "packagedDate": "2026-08-24",
+          "expirationDate": "2027-08-04"
+        }
+      ],
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
       "id": 9236760,
@@ -11399,7 +11450,7 @@
     },
     {
       "id": 9274615,
-      "packageCount": 2,
+      "packageCount": 3,
       "name": "Curio Wellness White Peach 10mg Chews-10mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
@@ -11409,7 +11460,7 @@
         "Sales Floor",
         "Vault"
       ],
-      "quantity": 25.0,
+      "quantity": 28.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11458,6 +11509,13 @@
           "quantity": 1.0,
           "packagedDate": "2026-10-15",
           "expirationDate": "2027-08-05"
+        },
+        {
+          "id": 8370768,
+          "label": "1A403030000012D000228804",
+          "quantity": 3.0,
+          "packagedDate": "2026-04-23",
+          "expirationDate": "2027-03-18"
         }
       ],
       "price": 20.0,
@@ -21292,6 +21350,70 @@
       "posCategory": null
     },
     {
+      "id": 9330508,
+      "packageCount": 2,
+      "name": "Blue Zangria 9 Buds Pre-Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 105.0,
+      "unit": "Grams",
+      "strainName": "Blue Zangria 9",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 18.56,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.73,
+        "CBN": 0.0,
+        "THCA": 20.95,
+        "THCV": 0.0
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.1,
+        "myrcene": 0.09,
+        "alpha-pinene": 0.09,
+        "caryophyllene": 0.36,
+        "beta-pinene": 0.1,
+        "ocimene": 0.04,
+        "limonene": 0.47,
+        "linalool": 0.21
+      },
+      "totalTerps": 1.7,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9330508,
+          "label": "1A40303000000CB000059634",
+          "quantity": 14.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-11-16"
+        },
+        {
+          "id": 9041064,
+          "label": "1A40303000000CB000053174",
+          "quantity": 91.0,
+          "packagedDate": "2026-09-23",
+          "expirationDate": "2027-09-16"
+        }
+      ],
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9233300,
       "packageCount": 1,
       "name": "Brownie Scout Pre-Pack (Buds) - Rythm (Indica Dominant) - Usable - 3.5g",
@@ -22221,6 +22343,63 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9164814,
+      "packageCount": 1,
+      "name": "Fruit Loot 3 Pre-Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 17.5,
+      "unit": "Grams",
+      "strainName": "Fruit Loot 3",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.38,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.25,
+        "CBGA": 0.69,
+        "CBN": 0.0,
+        "THCA": 31.96,
+        "THCV": 0.07
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.1,
+        "myrcene": 0.08,
+        "alpha-pinene": 0.14,
+        "caryophyllene": 0.31,
+        "beta-pinene": 0.14,
+        "ocimene": 0.03,
+        "limonene": 0.87,
+        "linalool": 0.35
+      },
+      "totalTerps": 2.32,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9164814,
+          "label": "1A40303000000CB000056633",
+          "quantity": 17.5,
+          "packagedDate": "2026-10-21",
+          "expirationDate": "2027-08-07"
+        }
+      ],
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9330510,
       "packageCount": 1,
       "name": "Funky Guava Buds Pre-Pack 3.5g",
@@ -23042,7 +23221,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 112.0,
+      "quantity": 98.0,
       "unit": "Grams",
       "strainName": "Guava IX",
       "strainType": null,
@@ -23075,7 +23254,7 @@
         {
           "id": 9329541,
           "label": "1A4030300003521000061832",
-          "quantity": 112.0,
+          "quantity": 98.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-24"
         }
@@ -23099,7 +23278,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 217.0,
+      "quantity": 210.0,
       "unit": "Grams",
       "strainName": "Larry Bird Mints",
       "strainType": null,
@@ -23131,7 +23310,7 @@
         {
           "id": 9190741,
           "label": "1A4030300003521000062720",
-          "quantity": 217.0,
+          "quantity": 210.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-10-14"
         }
@@ -23214,7 +23393,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 70.0,
+      "quantity": 56.0,
       "unit": "Grams",
       "strainName": "Lemon Margy",
       "strainType": null,
@@ -23248,7 +23427,7 @@
         {
           "id": 9262526,
           "label": "1A4030300003521000061246",
-          "quantity": 70.0,
+          "quantity": 56.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-11"
         }
@@ -26681,6 +26860,63 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9005738,
+      "packageCount": 1,
+      "name": "Z Cream Pre-Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 38.5,
+      "unit": "Grams",
+      "strainName": "Z Cream",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 27.79,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.2,
+        "CBGA": 1.31,
+        "CBN": 0.0,
+        "THCA": 31.43,
+        "THCV": 0.09
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.2,
+        "myrcene": 0.03,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.65,
+        "beta-pinene": 0.07,
+        "limonene": 0.53,
+        "linalool": 0.39
+      },
+      "totalTerps": 2.12,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9005738,
+          "label": "1A40303000000CB000052507",
+          "quantity": 38.5,
+          "packagedDate": "2026-09-16",
+          "expirationDate": "2027-09-08"
+        }
+      ],
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9306037,
       "packageCount": 1,
       "name": "(the) Essence Js - Nutcrackerz - 1g 2pk",
@@ -29169,6 +29405,62 @@
       "medSalePrice": 7.5,
       "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4246419",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 8489872,
+      "packageCount": 1,
+      "name": "Fruit Loot 3 J Walker (.35g Joints) 5 Pack 1.75g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 17.5,
+      "unit": "Grams",
+      "strainName": "Fruit Loot 3",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 22.32,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.23,
+        "CBGA": 0.5,
+        "CBN": 0.0,
+        "THCA": 25.21,
+        "THCV": 0.05
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.06,
+        "myrcene": 0.04,
+        "alpha-pinene": 0.08,
+        "caryophyllene": 0.14,
+        "beta-pinene": 0.09,
+        "limonene": 0.64,
+        "linalool": 0.19
+      },
+      "totalTerps": 1.39,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 8489872,
+          "label": "1A40303000000CB000042105",
+          "quantity": 17.5,
+          "packagedDate": "2026-05-21",
+          "expirationDate": "2027-04-17"
+        }
+      ],
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Rolls"
     },
     {
@@ -33218,7 +33510,7 @@
       "category": "Pre-Roll",
       "metrcCategory": "Infused Joints",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 15.0,
       "unit": "Each",
@@ -44507,7 +44799,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": "Lemon OG",
       "strainType": null,
@@ -44539,7 +44831,7 @@
         {
           "id": 9124518,
           "label": "1A4030300003522000219677",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-10-13",
           "expirationDate": "2027-09-20"
         }
@@ -46428,7 +46720,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Liquid",
       "strainType": null,
@@ -46462,7 +46754,7 @@
         {
           "id": 8582090,
           "label": "1A4030300003D55000006198",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-06-11",
           "expirationDate": "2027-02-21"
         }
@@ -46927,6 +47219,63 @@
       "posCategory": "Cartridges"
     },
     {
+      "id": 8182837,
+      "packageCount": 1,
+      "name": "MD-VP-MDFLWD-05CR",
+      "brand": null,
+      "producer": "MCP Processing",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 3.0,
+      "unit": "Each",
+      "strainName": "MD VP MDFLWD 05CR",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 69.8,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.61,
+        "CBN": 0.0,
+        "THCA": 11.84,
+        "THCV": 0.0
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.34,
+        "humulene": 1.01,
+        "myrcene": 0.11,
+        "alpha-pinene": 0.08,
+        "caryophyllene": 3.88,
+        "beta-pinene": 0.09,
+        "limonene": 0.61,
+        "linalool": 0.48
+      },
+      "totalTerps": 6.75,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 8182837,
+          "label": "1A40303000007D1000060508",
+          "quantity": 3.0,
+          "packagedDate": "2026-03-11",
+          "expirationDate": "2027-02-19"
+        }
+      ],
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Cartridges"
+    },
+    {
       "id": 9283603,
       "packageCount": 1,
       "name": "MD-VP-MDGECK-CBDTHC-1G",
@@ -47165,7 +47514,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 24.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": "Banana Berry Smoothie",
       "strainType": null,
@@ -47198,7 +47547,7 @@
         {
           "id": 9334297,
           "label": "1A403030000283D000066523",
-          "quantity": 24.0,
+          "quantity": 23.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-09-17"
         }
