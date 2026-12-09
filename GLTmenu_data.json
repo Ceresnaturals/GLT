@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T22:00:02.272583+00:00",
+  "generated_at": "2026-12-09T22:10:06.613969+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2715,6 +2715,58 @@
       "medSalePrice": 28.0,
       "deal": "Waxy Wednesday! 30% OFF Concentrates",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4738513",
+      "posCategory": "Concentrate"
+    },
+    {
+      "id": 9381961,
+      "packageCount": 1,
+      "name": "K&Q|Cured THCa Isolate|Znow Flakes|Concentrate|1.0g",
+      "brand": null,
+      "producer": "Marymed",
+      "category": "Concentrate",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 15.0,
+      "unit": "Each",
+      "strainName": "Znow Flakes",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 87.21,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.03,
+        "CBN": 0.0,
+        "THCA": 98.6,
+        "THCV": 0.3
+      },
+      "dose": null,
+      "terpenes": {
+        "fenchol": 0.02,
+        "limonene": 0.02
+      },
+      "totalTerps": 0.04,
+      "dominantTerpene": "fenchol",
+      "packages": [
+        {
+          "id": 9381961,
+          "label": "1A4030300002009000123722",
+          "quantity": 15.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-07-04"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": 28.0,
+      "medSalePrice": 28.0,
+      "deal": "Waxy Wednesday! 30% OFF Concentrates",
+      "orderUrl": null,
       "posCategory": "Concentrate"
     },
     {
@@ -12267,7 +12319,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12308,7 +12360,7 @@
         {
           "id": 9271076,
           "label": "1A4030300000C83000084276",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-09-21"
         }
@@ -14445,6 +14497,136 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9381862,
+      "packageCount": 1,
+      "name": "HiColor Dream Gummies Blackberry 1:1|Edible Product|10mg|10ct",
+      "brand": "HiColor",
+      "producer": "Marymed",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.24,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.24,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1pc",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 10.206,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9381862,
+          "label": "1A4030300002009000123723",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-04-20"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9381863,
+      "packageCount": 1,
+      "name": "HiColor Gummies Alfonso Mango 1:1|Edible Product|10mg|10ct",
+      "brand": "HiColor",
+      "producer": "Marymed",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.22,
+        "totalCBD": 0.23,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.03,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1pc",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 9.781,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 1.276,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9381863,
+          "label": "1A4030300002009000123724",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-05-04"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9167882,
       "packageCount": 1,
       "name": "HiColor Gummies Fruit Punch Power-Up 1:4|Edible Product|10mg|10ct",
@@ -14572,6 +14754,71 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664435",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9381962,
+      "packageCount": 1,
+      "name": "HiColor Gummies Oxnard Strawberry|Edible Product|10mg|10ct",
+      "brand": "HiColor",
+      "producer": "Marymed",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.24,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1pc",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9381962,
+          "label": "1A4030300002009000123725",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-05-11"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -14958,6 +15205,266 @@
       "medSalePrice": 24.0,
       "deal": "40% Off",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664425",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9381963,
+      "packageCount": 1,
+      "name": "HiColor RSO Hybrid Gummies Passionfruit|Edible Product|10mg|10ct",
+      "brand": "HiColor",
+      "producer": "Marymed",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.23,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1pc",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9381963,
+          "label": "1A4030300002009000123727",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-04-18"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9381964,
+      "packageCount": 1,
+      "name": "HiColor RSO Hybrid Gummies Pineberry|Edible Product|10mg|10ct",
+      "brand": "HiColor",
+      "producer": "Marymed",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.22,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1pc",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9381964,
+          "label": "1A4030300002009000123728",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-05-16"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9381965,
+      "packageCount": 1,
+      "name": "HiColor RSO Indica Gummies Blue Raspberry|Edible Product|10mg|10ct",
+      "brand": "HiColor",
+      "producer": "Marymed",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.23,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1pc",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9381965,
+          "label": "1A4030300002009000123729",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-06-01"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9381865,
+      "packageCount": 1,
+      "name": "HiColor RSO Sativa Gummies Cherry|Edible Product|10mg|10ct",
+      "brand": "HiColor",
+      "producer": "Marymed",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.24,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1pc",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9381865,
+          "label": "1A4030300002009000123730",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-05-30"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -17595,7 +18102,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -17634,7 +18141,7 @@
         {
           "id": 9274618,
           "label": "1A403030000012D000279621",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-26"
         }
@@ -25428,7 +25935,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 50.0,
+      "quantity": 40.0,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -25461,7 +25968,7 @@
         {
           "id": 9304964,
           "label": "1A40303000001F5000480358",
-          "quantity": 50.0,
+          "quantity": 40.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-20"
         }
@@ -29591,6 +30098,180 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4364289",
       "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9381868,
+      "packageCount": 1,
+      "name": "K&Q|Diamond Infused Blunts|GlueChee|2ct, 1.0g",
+      "brand": null,
+      "producer": "Marymed",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "GlueChee",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 37.36,
+        "totalCBD": 0.04,
+        "CBC": 0.0,
+        "CBDA": 0.04,
+        "CBDV": 0.0,
+        "CBG": 0.08,
+        "CBGA": 0.17,
+        "CBN": 0.0,
+        "THCA": 41.6,
+        "THCV": 0.13
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.19,
+        "myrcene": 0.29,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.51,
+        "beta-pinene": 0.02,
+        "fenchol": 0.02,
+        "limonene": 0.14,
+        "linalool": 0.02,
+        "terpineol": 0.02
+      },
+      "totalTerps": 1.22,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9381868,
+          "label": "1A4030300002009000123735",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-11-11"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": 28.0,
+      "medSalePrice": 28.0,
+      "deal": "Waxy Wednesday! 30% OFF Concentrates",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9381869,
+      "packageCount": 1,
+      "name": "K&Q|Diamond Infused Pre-Roll|Black Oishii|Usable|1ct, 1g",
+      "brand": null,
+      "producer": "Marymed",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Black Oishii",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 39.09,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.04,
+        "CBGA": 0.24,
+        "CBN": 0.0,
+        "THCA": 42.95,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.13,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.34,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.02,
+        "limonene": 0.19,
+        "linalool": 0.1
+      },
+      "totalTerps": 0.97,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9381869,
+          "label": "1A4030300002009000123736",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-09-30"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Waxy Wednesday! 30% OFF Concentrates",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9381968,
+      "packageCount": 1,
+      "name": "K&Q|Diamond Infused Pre-Roll|Rain Drops|Usable|1ct, 1g",
+      "brand": null,
+      "producer": "Marymed",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Rain Drops",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 38.19,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.4,
+        "CBN": 0.0,
+        "THCA": 41.25,
+        "THCV": 0.17
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.07,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.27,
+        "beta-pinene": 0.04,
+        "limonene": 0.3,
+        "linalool": 0.22
+      },
+      "totalTerps": 1.21,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9381968,
+          "label": "1A4030300002009000123737",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-03-04"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Waxy Wednesday! 30% OFF Concentrates",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
       "id": 9310672,
@@ -35840,7 +36521,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 352.36,
+      "quantity": 348.86,
       "unit": "Grams",
       "strainName": "Super Lemon Haze",
       "strainType": null,
@@ -35873,7 +36554,7 @@
         {
           "id": 9187157,
           "label": "1A40303000040D9000006714",
-          "quantity": 352.36,
+          "quantity": 348.86,
           "packagedDate": "2026-10-26",
           "expirationDate": null
         }
@@ -36667,7 +37348,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Bombsicle",
       "strainType": null,
@@ -36699,7 +37380,7 @@
         {
           "id": 9245212,
           "label": "1A40303000017D5000112731",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-10-22"
         }
@@ -40264,7 +40945,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Compound Z",
       "strainType": null,
@@ -40297,7 +40978,7 @@
         {
           "id": 9338239,
           "label": "1A403030000012E000215242",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-09-11"
         }
@@ -43012,6 +43693,179 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747253",
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9381969,
+      "packageCount": 1,
+      "name": "HiAF|Disposable|Blue Raspberry Rush|Vape Cart|1000mg",
+      "brand": "HiAF",
+      "producer": "Marymed",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Blue Raspberry Rush",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 89.37,
+        "totalCBD": 0.09,
+        "CBC": 0.1,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.28,
+        "CBGA": 0.06,
+        "CBN": 0.42,
+        "THCA": 0.83,
+        "THCV": 0.37
+      },
+      "dose": null,
+      "terpenes": {
+        "myrcene": 0.31,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.15,
+        "ocimene": 0.04,
+        "limonene": 0.67,
+        "linalool": 0.12,
+        "terpinolene": 0.07
+      },
+      "totalTerps": 1.62,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9381969,
+          "label": "1A4030300002009000123738",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-06-15"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9381870,
+      "packageCount": 1,
+      "name": "HiAF|Disposable|Boysenberry|Vape Cart|1000mg",
+      "brand": "HiAF",
+      "producer": "Marymed",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Boysenberry",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 89.33,
+        "CBC": 0.05,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.15,
+        "CBGA": 0.0,
+        "CBN": 0.25,
+        "THCA": 0.14,
+        "THCV": 0.32
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.04,
+        "myrcene": 0.85,
+        "alpha-pinene": 0.19,
+        "beta-pinene": 0.16,
+        "ocimene": 0.03,
+        "limonene": 1.21,
+        "linalool": 0.28,
+        "terpinolene": 0.04
+      },
+      "totalTerps": 3.11,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9381870,
+          "label": "1A4030300002009000123739",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-09-18"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9381871,
+      "packageCount": 1,
+      "name": "HiAF|Disposable|Cotton Candy|Vape Cart|1000mg",
+      "brand": "HiAF",
+      "producer": "Marymed",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Cotton Candy",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 84.83,
+        "totalCBD": 0.08,
+        "CBC": 0.18,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.37,
+        "CBGA": 0.0,
+        "CBN": 0.37,
+        "THCA": 0.0,
+        "THCV": 0.35
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.06,
+        "myrcene": 1.17,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.21,
+        "ocimene": 0.01,
+        "fenchol": 0.03,
+        "limonene": 1.85,
+        "linalool": 0.06,
+        "terpineol": 0.04
+      },
+      "totalTerps": 3.47,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9381871,
+          "label": "1A4030300002009000123740",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-07",
+          "expirationDate": "2027-10-28"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Disposables"
     },
     {
@@ -46374,7 +47228,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "Grandaddy Purp",
       "strainType": null,
@@ -46406,7 +47260,7 @@
         {
           "id": 9334294,
           "label": "1A403030000283D000066522",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-08-27"
         }
