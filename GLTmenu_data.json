@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T17:40:02.415643+00:00",
+  "generated_at": "2026-12-09T17:50:02.503466+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -3194,7 +3194,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "MD EXT DIAMONDDUST",
       "strainType": null,
@@ -3220,7 +3220,7 @@
         {
           "id": 9283607,
           "label": "1A40303000007D1000111704",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-16",
           "expirationDate": "2027-09-27"
         }
@@ -5126,13 +5126,13 @@
           "expirationDate": "2027-11-17"
         }
       ],
-      "price": 55.0,
-      "medPrice": 55.0,
-      "salePrice": 38.5,
-      "medSalePrice": 38.5,
-      "deal": "Waxy Wednesday! 30% OFF Concentrates",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4706865",
-      "posCategory": "Concentrate"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9270341,
@@ -10181,7 +10181,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10220,7 +10220,7 @@
         {
           "id": 8828988,
           "label": "1A403030000012D000259348",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-08-06",
           "expirationDate": "2027-07-14"
         }
@@ -10244,7 +10244,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10283,7 +10283,7 @@
         {
           "id": 9111204,
           "label": "1A403030000012D000275062",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-10-08",
           "expirationDate": "2027-05-28"
         }
@@ -10307,7 +10307,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10346,7 +10346,7 @@
         {
           "id": 9013193,
           "label": "1A403030000012D000267196",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-09-17",
           "expirationDate": "2027-08-27"
         }
@@ -10357,69 +10357,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4208026",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 8828887,
-      "packageCount": 1,
-      "name": "Curio Wellness Chill 5mg Plus Terpenes Tranquil Berry Bliss Chews-5mg-20",
-      "brand": "Curio Wellness",
-      "producer": "Curio Manufacturing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.116,
-        "CBC": 0.002,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.009,
-        "CBGA": 0.0,
-        "CBN": 0.003,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 piece",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 5.0,
-        "minorsMgPerServing": {
-          "CBC": 0.08,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.36,
-          "CBGA": 0.0,
-          "CBN": 0.12,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 8828887,
-          "label": "1A403030000012D000259347",
-          "quantity": 1.0,
-          "packagedDate": "2026-08-06",
-          "expirationDate": "2027-06-17"
-        }
-      ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664253",
       "posCategory": "Edibles"
     },
     {
@@ -21786,6 +21723,68 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9383936,
+      "packageCount": 1,
+      "name": "Fade Co Packaged Smalls (Blackberry Champagne) - 14g",
+      "brand": "Fade Co",
+      "producer": "Seven Points Agro-Therapeutics",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 224.0,
+      "unit": "Grams",
+      "strainName": "Blackberry Champagne",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.76,
+        "totalCBD": 0.07,
+        "CBC": 0.0,
+        "CBDA": 0.08,
+        "CBDV": 0.0,
+        "CBG": 0.13,
+        "CBGA": 1.09,
+        "CBN": 0.0,
+        "THCA": 32.24,
+        "THCV": 0.22
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.23,
+        "myrcene": 0.36,
+        "alpha-pinene": 0.36,
+        "caryophyllene": 0.51,
+        "beta-pinene": 0.17,
+        "camphene": 0.03,
+        "ocimene": 0.07,
+        "fenchol": 0.06,
+        "limonene": 0.78,
+        "linalool": 0.13,
+        "terpineol": 0.05,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 2.75,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9383936,
+          "label": "1A4030300004845000057345",
+          "quantity": 224.0,
+          "packagedDate": "2026-12-01",
+          "expirationDate": "2027-12-01"
+        }
+      ],
+      "price": 120.0,
+      "medPrice": 120.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4710719",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9290214,
       "packageCount": 1,
       "name": "Fade Co Packaged Smalls (Shaved Monkey) - Usable - 14g",
@@ -30175,13 +30174,13 @@
           "expirationDate": "2027-06-25"
         }
       ],
-      "price": 15.0,
-      "medPrice": 15.0,
-      "salePrice": 9.0,
-      "medSalePrice": 9.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4718238",
-      "posCategory": "Pre-Rolls"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 8954186,
@@ -31959,13 +31958,13 @@
           "expirationDate": "2027-03-05"
         }
       ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 12.0,
-      "medSalePrice": 12.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4699312",
-      "posCategory": "Infused Pre-Roll/Concentrate"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 8828691,
@@ -34391,7 +34390,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": "Sunshine Duster",
       "strainType": null,
@@ -34425,7 +34424,7 @@
         {
           "id": 9331702,
           "label": "1A40303000001F5000482508",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-09-11"
         }
@@ -35742,7 +35741,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 333.5,
+      "quantity": 330.0,
       "unit": "Grams",
       "strainName": "Peach Crescendo TC",
       "strainType": null,
@@ -35774,7 +35773,7 @@
         {
           "id": 9104971,
           "label": "1A40303000001F5000456191",
-          "quantity": 333.5,
+          "quantity": 330.0,
           "packagedDate": "2026-10-07",
           "expirationDate": null
         }
@@ -35912,7 +35911,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 373.36,
+      "quantity": 369.86,
       "unit": "Grams",
       "strainName": "Super Lemon Haze",
       "strainType": null,
@@ -35945,7 +35944,7 @@
         {
           "id": 9187157,
           "label": "1A40303000040D9000006714",
-          "quantity": 373.36,
+          "quantity": 369.86,
           "packagedDate": "2026-10-26",
           "expirationDate": null
         }
@@ -49133,7 +49132,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Maui Wowie",
       "strainType": "Sativa",
@@ -49167,7 +49166,7 @@
         {
           "id": 9233703,
           "label": "1A40303000003EA000176071",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-08-21"
         }
@@ -51457,5 +51456,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-09T11:00:22.044711+00:00"
+  "pricesUpdatedAt": "2026-12-09T17:50:02.504147+00:00"
 }
