@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T16:40:02.539981+00:00",
+  "generated_at": "2026-12-10T16:50:03.082497+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -10832,13 +10832,13 @@
           "expirationDate": "2027-10-05"
         }
       ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 14.0,
-      "medSalePrice": 14.0,
-      "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664239",
-      "posCategory": "Edibles"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9339880,
@@ -16126,13 +16126,13 @@
           "expirationDate": "2027-09-02"
         }
       ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 15.0,
-      "medSalePrice": 15.0,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174649",
-      "posCategory": "Edibles"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9190793,
@@ -20940,13 +20940,13 @@
           "expirationDate": "2027-11-20"
         }
       ],
-      "price": 140.0,
-      "medPrice": 140.0,
+      "price": null,
+      "medPrice": null,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4722245",
-      "posCategory": "Pre-Packed Flower"
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9330508,
@@ -31736,7 +31736,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Midnight Circus",
       "strainType": null,
@@ -31768,7 +31768,7 @@
         {
           "id": 9330531,
           "label": "1A40303000000CB000059637",
-          "quantity": 4.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-06"
         }
@@ -43721,7 +43721,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Durban Poison",
       "strainType": null,
@@ -43754,7 +43754,7 @@
         {
           "id": 8518540,
           "label": "1A4030300003522000192404",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-05-28",
           "expirationDate": "2027-01-11"
         }
@@ -43883,61 +43883,6 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4600848",
       "posCategory": "Cartridges"
-    },
-    {
-      "id": 8939357,
-      "packageCount": 1,
-      "name": "In House Green Crack Disposable-2g",
-      "brand": "In House",
-      "producer": "Kind Therapeutics USA",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Green Crack",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 86.34,
-        "CBC": 0.74,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 3.73,
-        "CBGA": 0.0,
-        "CBN": 0.37,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.39,
-        "myrcene": 0.33,
-        "alpha-pinene": 0.15,
-        "caryophyllene": 1.18,
-        "beta-pinene": 0.11,
-        "limonene": 1.16
-      },
-      "totalTerps": 3.4,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 8939357,
-          "label": "1A4030300003522000210575",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-01",
-          "expirationDate": "2027-07-21"
-        }
-      ],
-      "price": 75.0,
-      "medPrice": 75.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Disposables"
     },
     {
       "id": 9124518,
@@ -46610,7 +46555,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Mango Dragon",
       "strainType": null,
@@ -46641,7 +46586,7 @@
         {
           "id": 9338226,
           "label": "1A403030000012E000215238",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-11-06"
         }
@@ -47697,6 +47642,64 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4744134",
       "posCategory": "Cartridges"
+    },
+    {
+      "id": 8333329,
+      "packageCount": 1,
+      "name": "OMG Pen (Full Spectrum Live Vape) - Good Green (Hybrid) - Vape Pen - 2000mg",
+      "brand": null,
+      "producer": "Chesapeake Alternatives",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 1.0,
+      "unit": "Each",
+      "strainName": "Full Spectrum",
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 82.48,
+        "totalCBD": 0.26,
+        "CBC": 1.12,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.95,
+        "CBGA": 0.0,
+        "CBN": 0.19,
+        "THCA": 0.08,
+        "THCV": 0.5
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.21,
+        "myrcene": 1.57,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.44,
+        "beta-pinene": 0.09,
+        "limonene": 0.85,
+        "linalool": 0.23,
+        "terpinolene": 0.03
+      },
+      "totalTerps": 3.64,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 8333329,
+          "label": "1A40303000003EA000165787",
+          "quantity": 1.0,
+          "packagedDate": "2026-04-15",
+          "expirationDate": "2027-01-20"
+        }
+      ],
+      "price": 80.0,
+      "medPrice": 80.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4688106",
+      "posCategory": "Disposables"
     },
     {
       "id": 8971435,
@@ -51675,5 +51678,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-10T11:00:21.589532+00:00"
+  "pricesUpdatedAt": "2026-12-10T16:50:03.083242+00:00"
 }
