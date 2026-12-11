@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:30:02.878625+00:00",
+  "generated_at": "2026-12-11T19:40:03.432064+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2602,6 +2602,65 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4745564",
       "posCategory": "Concentrate"
+    },
+    {
+      "id": 9398873,
+      "packageCount": 1,
+      "name": "Juicee J Infused Preground Flower - Usable - 7 g",
+      "brand": null,
+      "producer": "Holistic Industries",
+      "category": "Concentrate",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 16.0,
+      "unit": "Each",
+      "strainName": "Juicee J Preground",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 36.18,
+        "totalCBD": 0.1,
+        "CBC": 0.12,
+        "CBDA": 0.05,
+        "CBDV": 0.0,
+        "CBG": 0.82,
+        "CBGA": 0.72,
+        "CBN": 0.1,
+        "THCA": 19.81,
+        "THCV": 0.19
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.13,
+        "myrcene": 0.08,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.02,
+        "beta-pinene": 0.04,
+        "ocimene": 0.03,
+        "limonene": 0.19,
+        "linalool": 0.16,
+        "terpinolene": 0.06
+      },
+      "totalTerps": 0.88,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9398873,
+          "label": "1A403030000012E000225262",
+          "quantity": 16.0,
+          "packagedDate": "2026-12-09",
+          "expirationDate": "2027-08-17"
+        }
+      ],
+      "price": 55.0,
+      "medPrice": 55.0,
+      "salePrice": 41.25,
+      "medSalePrice": 41.25,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Infused Flower/Concentrate"
     },
     {
       "id": 9167681,
@@ -12825,16 +12884,17 @@
     },
     {
       "id": 9269779,
-      "packageCount": 1,
+      "packageCount": 2,
       "name": "Do Drop 1:1 CBN:THC Slumberberry Gummies-10mg-10",
       "brand": null,
       "producer": "Holistic Industries",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12878,6 +12938,13 @@
           "quantity": 1.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-06-23"
+        },
+        {
+          "id": 9398779,
+          "label": "1A403030000012E000225258",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-09",
+          "expirationDate": "2027-07-28"
         }
       ],
       "price": 20.0,
@@ -22131,6 +22198,131 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9398796,
+      "packageCount": 1,
+      "name": "GHP Mule Fuel - 3.5 g",
+      "brand": null,
+      "producer": "Holistic Industries",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 56.0,
+      "unit": "Grams",
+      "strainName": "Mule Fuel",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.15,
+        "totalCBD": 0.08,
+        "CBC": 0.0,
+        "CBDA": 0.09,
+        "CBDV": 0.0,
+        "CBG": 0.09,
+        "CBGA": 1.16,
+        "CBN": 0.0,
+        "THCA": 32.23,
+        "THCV": 0.22
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.05,
+        "myrcene": 1.11,
+        "alpha-pinene": 0.43,
+        "caryophyllene": 0.14,
+        "beta-pinene": 0.16,
+        "camphene": 0.02,
+        "fenchol": 0.04,
+        "limonene": 0.24,
+        "terpineol": 0.02
+      },
+      "totalTerps": 2.21,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9398796,
+          "label": "1A403030000012E000225259",
+          "quantity": 56.0,
+          "packagedDate": "2026-12-09",
+          "expirationDate": "2027-11-25"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9398825,
+      "packageCount": 1,
+      "name": "GHP Permanent Jerries - 3.5 g",
+      "brand": null,
+      "producer": "Holistic Industries",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 56.0,
+      "unit": "Grams",
+      "strainName": "Permanent Jerries",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 23.12,
+        "totalCBD": 0.05,
+        "CBC": 0.0,
+        "CBDA": 0.06,
+        "CBDV": 0.0,
+        "CBG": 0.13,
+        "CBGA": 0.77,
+        "CBN": 0.0,
+        "THCA": 25.15,
+        "THCV": 0.03
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.02,
+        "humulene": 0.33,
+        "myrcene": 0.56,
+        "alpha-pinene": 0.16,
+        "caryophyllene": 0.78,
+        "eudesmol": 0.04,
+        "beta-pinene": 0.16,
+        "borneol": 0.02,
+        "camphene": 0.03,
+        "ocimene": 0.04,
+        "fenchol": 0.1,
+        "guaiol": 0.05,
+        "limonene": 1.08,
+        "linalool": 0.71,
+        "terpineol": 0.1,
+        "terpinolene": 0.03
+      },
+      "totalTerps": 4.23,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9398825,
+          "label": "1A403030000012E000225260",
+          "quantity": 56.0,
+          "packagedDate": "2026-12-09",
+          "expirationDate": "2027-11-30"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9338245,
       "packageCount": 1,
       "name": "GHP Sunday Sugar - 3.5 g",
@@ -23532,7 +23724,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 21.0,
+      "quantity": 14.0,
       "unit": "Grams",
       "strainName": "Georgia Mintz",
       "strainType": null,
@@ -23565,7 +23757,7 @@
         {
           "id": 9311586,
           "label": "1A403030000025B000096741",
-          "quantity": 21.0,
+          "quantity": 14.0,
           "packagedDate": "2026-10-14",
           "expirationDate": "2027-10-07"
         }
@@ -25780,6 +25972,66 @@
       "medSalePrice": 135.0,
       "deal": "Flower Friday! 25% OFF All Flower",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747262",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9398800,
+      "packageCount": 1,
+      "name": "STR Marmalade - 3.5 g",
+      "brand": null,
+      "producer": "Holistic Industries",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 56.0,
+      "unit": "Grams",
+      "strainName": "Marmalade",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.0,
+        "totalCBD": 0.03,
+        "CBC": 0.0,
+        "CBDA": 0.03,
+        "CBDV": 0.0,
+        "CBG": 0.15,
+        "CBGA": 1.58,
+        "CBN": 0.0,
+        "THCA": 27.07,
+        "THCV": 0.16
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.15,
+        "myrcene": 1.44,
+        "alpha-pinene": 0.39,
+        "caryophyllene": 0.44,
+        "beta-pinene": 0.13,
+        "ocimene": 0.15,
+        "fenchol": 0.02,
+        "limonene": 0.15,
+        "linalool": 0.17,
+        "terpineol": 0.02
+      },
+      "totalTerps": 3.04,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9398800,
+          "label": "1A403030000012E000225261",
+          "quantity": 56.0,
+          "packagedDate": "2026-12-09",
+          "expirationDate": "2027-11-25"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
