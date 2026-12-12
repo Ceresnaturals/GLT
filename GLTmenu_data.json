@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T17:50:02.413230+00:00",
+  "generated_at": "2026-12-12T18:00:02.639512+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -1633,13 +1633,13 @@
           "expirationDate": "2027-05-18"
         }
       ],
-      "price": 55.0,
-      "medPrice": 55.0,
-      "salePrice": 38.5,
-      "medSalePrice": 38.5,
-      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4689576",
-      "posCategory": "Infused Flower/Concentrate"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 8725275,
@@ -7859,7 +7859,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 25.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7884,7 +7884,7 @@
         {
           "id": 9396501,
           "label": "1A40303000003EA000281671",
-          "quantity": 25.0,
+          "quantity": 23.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-11-05"
         }
@@ -12461,69 +12461,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9274612,
-      "packageCount": 1,
-      "name": "Dixie Chocolate 10mg Straight Up Dark-10mg-10",
-      "brand": "Dixie",
-      "producer": "Curio Manufacturing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.097,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.003,
-        "CBGA": 0.0,
-        "CBN": 0.004,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 piece",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.3,
-          "CBGA": 0.0,
-          "CBN": 0.4,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9274612,
-          "label": "1A403030000012D000279614",
-          "quantity": 2.0,
-          "packagedDate": "2026-11-12",
-          "expirationDate": "2027-09-30"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 16.0,
-      "medSalePrice": 16.0,
-      "deal": "Saturdaze Delights! 20% OFF Edibles",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3684206",
-      "posCategory": "Edibles"
-    },
-    {
       "id": 9013194,
       "packageCount": 1,
       "name": "Dixie Chocolate 10mg Straight Up Milk Indica-10mg-10",
@@ -12734,7 +12671,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12773,7 +12710,7 @@
         {
           "id": 9173950,
           "label": "1A403030000012D000277073",
-          "quantity": 10.0,
+          "quantity": 7.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-09-30"
         }
@@ -16143,7 +16080,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16184,7 +16121,7 @@
         {
           "id": 9308583,
           "label": "1A40303000003EA000296759",
-          "quantity": 23.0,
+          "quantity": 22.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-10-28"
         }
@@ -16534,7 +16471,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16575,7 +16512,7 @@
         {
           "id": 9337487,
           "label": "1A40303000003EA000278669",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-09-16"
         }
@@ -17818,7 +17755,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -17857,7 +17794,7 @@
         {
           "id": 9274618,
           "label": "1A403030000012D000279621",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-26"
         }
@@ -20872,7 +20809,7 @@
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4741271",
       "posCategory": "Bulk Flower"
     },
     {
@@ -22213,9 +22150,9 @@
       ],
       "price": 45.0,
       "medPrice": 45.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
+      "salePrice": 31.5,
+      "medSalePrice": 31.5,
+      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750153",
       "posCategory": "Pre-Packed Flower"
     },
@@ -24963,7 +24900,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 94.5,
+      "quantity": 91.0,
       "unit": "Grams",
       "strainName": "Red Zushi 1",
       "strainType": null,
@@ -24998,7 +24935,7 @@
         {
           "id": 9330284,
           "label": "1A40303000000CB000059636",
-          "quantity": 94.5,
+          "quantity": 91.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-30"
         }
@@ -25459,13 +25396,13 @@
           "expirationDate": "2027-09-29"
         }
       ],
-      "price": 25.0,
-      "medPrice": 25.0,
+      "price": null,
+      "medPrice": null,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4596769",
-      "posCategory": "Pre-Packed Flower"
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9361653,
@@ -25693,9 +25630,9 @@
       ],
       "price": 180.0,
       "medPrice": 180.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
+      "salePrice": 126.0,
+      "medSalePrice": 126.0,
+      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747262",
       "posCategory": "Pre-Packed Flower"
     },
@@ -25753,9 +25690,9 @@
       ],
       "price": 45.0,
       "medPrice": 45.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
+      "salePrice": 31.5,
+      "medSalePrice": 31.5,
+      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750155",
       "posCategory": "Pre-Packed Flower"
     },
@@ -28180,13 +28117,13 @@
           "expirationDate": "2027-10-20"
         }
       ],
-      "price": 10.0,
-      "medPrice": 10.0,
+      "price": null,
+      "medPrice": null,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4487655",
-      "posCategory": "Pre-Rolls"
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9274616,
@@ -28999,9 +28936,9 @@
       ],
       "price": 10.0,
       "medPrice": 10.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
+      "salePrice": 7.0,
+      "medSalePrice": 7.0,
+      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747252",
       "posCategory": "Pre-Rolls"
     },
@@ -35180,12 +35117,12 @@
           "expirationDate": null
         }
       ],
-      "price": 10.0,
-      "medPrice": 10.0,
+      "price": null,
+      "medPrice": null,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4735987",
+      "orderUrl": null,
       "posCategory": "Bulk Flower"
     },
     {
@@ -35421,9 +35358,9 @@
       ],
       "price": 80.0,
       "medPrice": 80.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
+      "salePrice": 56.0,
+      "medSalePrice": 56.0,
+      "deal": "Saturdaze Delights! 30% OFF Strane/Garcia/Hellavated/Do Drops",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4747264",
       "posCategory": "Pre-Packed Flower"
     },
@@ -37575,63 +37512,6 @@
       "posCategory": "Cartridges"
     },
     {
-      "id": 9331491,
-      "packageCount": 1,
-      "name": "AiroX Disposable Vaporizer | Artisan | Midnight Moon - 2g",
-      "brand": null,
-      "producer": "SunMed Growers",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "AiroX Vaporizer",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 80.69,
-        "totalCBD": 0.17,
-        "CBC": 0.42,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 3.53,
-        "CBGA": 0.0,
-        "CBN": 0.34,
-        "THCA": 0.0,
-        "THCV": 0.22
-      },
-      "dose": null,
-      "terpenes": {
-        "myrcene": 1.25,
-        "alpha-pinene": 0.12,
-        "caryophyllene": 0.36,
-        "beta-pinene": 0.09,
-        "limonene": 3.29,
-        "linalool": 0.06,
-        "terpinolene": 0.69
-      },
-      "totalTerps": 5.94,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9331491,
-          "label": "1A40303000001F5000482497",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-24",
-          "expirationDate": "2027-11-12"
-        }
-      ],
-      "price": 85.0,
-      "medPrice": 85.0,
-      "salePrice": 59.5,
-      "medSalePrice": 59.5,
-      "deal": "Saturdaze Delights! 30% OFF Disposables",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4578553",
-      "posCategory": "Disposables"
-    },
-    {
       "id": 9304976,
       "packageCount": 1,
       "name": "AiroX Disposable Vaporizer | Liquid Diamonds | Permanent Marker - 2g",
@@ -37642,7 +37522,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Permanent Marker",
       "strainType": null,
@@ -37680,7 +37560,7 @@
         {
           "id": 9304976,
           "label": "1A40303000001F5000480370",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-15"
         }
@@ -48165,7 +48045,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 14.0,
       "unit": "Each",
       "strainName": "Rainbow Sherbert",
       "strainType": "Hybrid",
@@ -48199,7 +48079,7 @@
         {
           "id": 9233705,
           "label": "1A40303000003EA000176075",
-          "quantity": 15.0,
+          "quantity": 14.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-09-28"
         }
@@ -51956,5 +51836,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-12T11:00:28.413605+00:00"
+  "pricesUpdatedAt": "2026-12-12T18:00:02.640301+00:00"
 }
