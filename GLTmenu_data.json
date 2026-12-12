@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:30:02.882485+00:00",
+  "generated_at": "2026-12-12T18:40:04.906340+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2548,7 +2548,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Juice",
       "strainType": null,
@@ -2583,7 +2583,7 @@
         {
           "id": 9300985,
           "label": "1A4030300000C83000044758",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-11-05"
         }
@@ -5066,7 +5066,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Strawberry Jelly",
       "strainType": null,
@@ -5102,7 +5102,7 @@
         {
           "id": 9262574,
           "label": "1A4030300003522000224801",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-06-20"
         }
@@ -5993,7 +5993,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "SDG OG",
       "strainType": null,
@@ -6029,7 +6029,7 @@
         {
           "id": 9305045,
           "label": "1A40303000001F5000480382",
-          "quantity": 9.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-06-17"
         }
@@ -7659,7 +7659,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 21.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7700,7 +7700,7 @@
         {
           "id": 9335256,
           "label": "1A4030300000C83000084838",
-          "quantity": 21.0,
+          "quantity": 19.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-07"
         }
@@ -14332,7 +14332,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14373,7 +14373,7 @@
         {
           "id": 9381863,
           "label": "1A4030300002009000123724",
-          "quantity": 18.0,
+          "quantity": 17.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-05-04"
         }
@@ -15701,7 +15701,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15726,7 +15726,7 @@
         {
           "id": 9262549,
           "label": "1A4030300003522000224776",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-01"
         }
@@ -27371,6 +27371,124 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9391374,
+      "packageCount": 1,
+      "name": "Blue Zangria 2 Pre-Roll 2 Pack 1.0g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 50.0,
+      "unit": "Each",
+      "strainName": "Blue zangria 2",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 21.95,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.41,
+        "CBN": 0.0,
+        "THCA": 24.5,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.06,
+        "myrcene": 0.12,
+        "alpha-pinene": 0.12,
+        "caryophyllene": 0.18,
+        "beta-pinene": 0.17,
+        "ocimene": 0.09,
+        "limonene": 1.19,
+        "linalool": 0.45,
+        "nerolidol": 0.05
+      },
+      "totalTerps": 2.96,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391374,
+          "label": "1A40303000000CB000060550",
+          "quantity": 50.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-20"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9391621,
+      "packageCount": 1,
+      "name": "Blue Zangria 2 Pre-Roll 7 Pack 3.5g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 40.0,
+      "unit": "Each",
+      "strainName": "Blue zangria 2",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 21.95,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.41,
+        "CBN": 0.0,
+        "THCA": 24.5,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.06,
+        "myrcene": 0.12,
+        "alpha-pinene": 0.12,
+        "caryophyllene": 0.18,
+        "beta-pinene": 0.17,
+        "ocimene": 0.09,
+        "limonene": 1.19,
+        "linalool": 0.45,
+        "nerolidol": 0.05
+      },
+      "totalTerps": 2.96,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391621,
+          "label": "1A40303000000CB000060551",
+          "quantity": 40.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-20"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9270432,
       "packageCount": 1,
       "name": "Blueberry Dream Hellavated Juicy Stickz - Infused Pre-roll - 0.75 g",
@@ -28418,6 +28536,64 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9391623,
+      "packageCount": 1,
+      "name": "Deadband 12 Isolate Infused Joint- Concentrate (.5g Joints) 7 Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Deadband Isolate",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 33.49,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.02,
+        "CBN": 0.0,
+        "THCA": 37.25,
+        "THCV": 0.14
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.15,
+        "myrcene": 1.08,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.42,
+        "beta-pinene": 0.04,
+        "ocimene": 0.04,
+        "limonene": 0.27,
+        "linalool": 0.14,
+        "terpinolene": 0.04
+      },
+      "totalTerps": 2.24,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9391623,
+          "label": "1A4030300000C83000091328",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
+      "deal": "Saturdaze Delights! 25% off Concentrates",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 9062269,
       "packageCount": 1,
       "name": "Fade Co Pre-Roll Pack (Grape Do-Si) - Usable - 2.5g",
@@ -29350,6 +29526,62 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9391624,
+      "packageCount": 1,
+      "name": "Ice Cream Cake Pre-Roll 2 Pack 1.0g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 50.0,
+      "unit": "Each",
+      "strainName": "Ice Cream Cake",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 21.97,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.14,
+        "CBGA": 0.69,
+        "CBN": 0.0,
+        "THCA": 24.78,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.21,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.14,
+        "caryophyllene": 0.57,
+        "beta-pinene": 0.14,
+        "limonene": 1.06,
+        "linalool": 0.3
+      },
+      "totalTerps": 2.76,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391624,
+          "label": "1A40303000000CB000060553",
+          "quantity": 50.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-20"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9262577,
       "packageCount": 1,
       "name": "In House Kiwi Berry Drip-.75g",
@@ -29523,6 +29755,64 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4667694",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9391377,
+      "packageCount": 1,
+      "name": "Juice Pack Pre-Roll 2 Pack 1.0g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 50.0,
+      "unit": "Each",
+      "strainName": "Juice Pack 1",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.66,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.25,
+        "CBGA": 1.64,
+        "CBN": 0.0,
+        "THCA": 29.07,
+        "THCV": 0.14
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.07,
+        "humulene": 0.08,
+        "myrcene": 0.12,
+        "alpha-pinene": 0.12,
+        "caryophyllene": 0.27,
+        "beta-pinene": 0.13,
+        "ocimene": 0.04,
+        "limonene": 0.94,
+        "linalool": 0.24
+      },
+      "totalTerps": 2.26,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391377,
+          "label": "1A40303000000CB000060554",
+          "quantity": 50.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-23"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Rolls"
     },
     {
@@ -30794,6 +31084,180 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9391626,
+      "packageCount": 1,
+      "name": "Lucky Orchard Pre-Roll 2 Pack 1.0g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 50.0,
+      "unit": "Each",
+      "strainName": "Lucky Orchard",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.55,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.17,
+        "CBN": 0.0,
+        "THCA": 28.64,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.13,
+        "myrcene": 0.24,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.44,
+        "beta-pinene": 0.11,
+        "limonene": 0.87,
+        "linalool": 0.57,
+        "nerolidol": 0.08
+      },
+      "totalTerps": 2.89,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391626,
+          "label": "1A40303000000CB000060555",
+          "quantity": 50.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9391627,
+      "packageCount": 1,
+      "name": "Lucky Orchard Pre-Roll 5 Pack 1.75g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Lucky Orchard",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.39,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.16,
+        "CBN": 0.0,
+        "THCA": 27.43,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.12,
+        "myrcene": 0.25,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.41,
+        "beta-pinene": 0.11,
+        "limonene": 0.77,
+        "linalool": 0.57,
+        "nerolidol": 0.08
+      },
+      "totalTerps": 2.72,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391627,
+          "label": "1A40303000000CB000060556",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9391378,
+      "packageCount": 1,
+      "name": "Lucky Orchard Pre-Roll 7 Pack 3.5g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 40.0,
+      "unit": "Each",
+      "strainName": "Lucky Orchard",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.55,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.17,
+        "CBN": 0.0,
+        "THCA": 28.64,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.13,
+        "myrcene": 0.24,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.44,
+        "beta-pinene": 0.11,
+        "limonene": 0.87,
+        "linalool": 0.57,
+        "nerolidol": 0.08
+      },
+      "totalTerps": 2.89,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391378,
+          "label": "1A40303000000CB000060557",
+          "quantity": 40.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9283609,
       "packageCount": 1,
       "name": "MDBNAM-PR-05-6PK",
@@ -31314,6 +31778,62 @@
       "deal": "Saturdaze Delights! 25% off Concentrates",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4678342",
       "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9391379,
+      "packageCount": 1,
+      "name": "Midnight Circus Pre-Roll 2 Pack 1.0g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 50.0,
+      "unit": "Each",
+      "strainName": "Midnight Circus",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 21.8,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.5,
+        "CBN": 0.0,
+        "THCA": 23.59,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.59,
+        "myrcene": 0.08,
+        "alpha-pinene": 0.17,
+        "caryophyllene": 1.67,
+        "beta-pinene": 0.17,
+        "limonene": 1.18,
+        "linalool": 0.46
+      },
+      "totalTerps": 4.71,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9391379,
+          "label": "1A40303000000CB000060558",
+          "quantity": 50.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-21"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
     },
     {
       "id": 9124705,
@@ -32465,6 +32985,120 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4224172",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9391630,
+      "packageCount": 1,
+      "name": "Rainbow Push Pop 4 Pre-Roll (5 Pack) 1.75g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Rainbow Push Pop #4",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 30.51,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.25,
+        "CBGA": 2.06,
+        "CBN": 0.0,
+        "THCA": 34.46,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.14,
+        "humulene": 0.41,
+        "myrcene": 0.09,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 1.13,
+        "beta-pinene": 0.07,
+        "limonene": 0.5,
+        "linalool": 0.39
+      },
+      "totalTerps": 2.95,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9391630,
+          "label": "1A40303000000CB000060560",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-13"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9391633,
+      "packageCount": 1,
+      "name": "Rainbow Push Pop 4 Pre-Roll (7 Pack) 3.5g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Rainbow Push Pop #4",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 30.59,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.31,
+        "CBGA": 2.51,
+        "CBN": 0.0,
+        "THCA": 34.58,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.14,
+        "humulene": 0.37,
+        "myrcene": 0.11,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 1.03,
+        "beta-pinene": 0.07,
+        "limonene": 0.56,
+        "linalool": 0.41
+      },
+      "totalTerps": 2.92,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9391633,
+          "label": "1A40303000000CB000060580",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-13"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Rolls"
     },
     {
@@ -37819,7 +38453,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Animal Face",
       "strainType": "Indica",
@@ -37853,7 +38487,7 @@
         {
           "id": 9233704,
           "label": "1A40303000003EA000176074",
-          "quantity": 7.0,
+          "quantity": 5.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-09-21"
         }
@@ -38868,7 +39502,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Black Maple",
       "strainType": "Indica",
@@ -38904,7 +39538,7 @@
         {
           "id": 9164142,
           "label": "1A40303000003EA000255099",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-09-03"
         }
@@ -50971,7 +51605,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "London Pound Cake",
       "strainType": null,
@@ -51009,7 +51643,7 @@
         {
           "id": 9266025,
           "label": "1A40303000001F5000476094",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-05"
         }
