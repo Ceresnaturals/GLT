@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T19:40:02.913814+00:00",
+  "generated_at": "2026-12-12T19:50:03.647450+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -215,17 +215,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9329868,
-      "packageCount": 1,
+      "id": 9401984,
+      "packageCount": 2,
       "name": "NH RSO V1-50mg-20",
       "brand": "NH",
       "producer": "Kind Therapeutics USA",
       "category": "Capsule",
       "metrcCategory": "Infused Edible (Capsule Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -263,6 +264,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9401984,
+          "label": "1A4030300003522000230179",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-08-26"
+        },
         {
           "id": 9329868,
           "label": "1A4030300003522000222640",
@@ -18582,7 +18590,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -18623,7 +18631,7 @@
         {
           "id": 9188601,
           "label": "1A40303000001F5000463346",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-09-08"
         }
@@ -31889,7 +31897,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Cheese",
       "strainType": null,
@@ -31923,7 +31931,7 @@
         {
           "id": 8040613,
           "label": "1A4030300003522000169462",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-02-05",
           "expirationDate": "2027-01-24"
         }
@@ -32180,7 +32188,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Larry Bird Mints",
       "strainType": null,
@@ -32213,7 +32221,7 @@
         {
           "id": 8828691,
           "label": "1A4030300003522000195385",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-08-06",
           "expirationDate": "2027-03-12"
         }
@@ -36110,7 +36118,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 233.36,
+      "quantity": 229.86,
       "unit": "Grams",
       "strainName": "Super Lemon Haze",
       "strainType": null,
@@ -36143,7 +36151,7 @@
         {
           "id": 9187157,
           "label": "1A40303000040D9000006714",
-          "quantity": 233.36,
+          "quantity": 229.86,
           "packagedDate": "2026-10-26",
           "expirationDate": null
         }
@@ -42536,7 +42544,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Grape Stomper",
       "strainType": null,
@@ -42570,7 +42578,7 @@
         {
           "id": 9398985,
           "label": "1A403030000012E000225268",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-11-13"
         }
@@ -49195,7 +49203,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Rove Ready To Use Watermelon Burst",
       "strainType": null,
@@ -49228,7 +49236,7 @@
         {
           "id": 9404831,
           "label": "1A403030000012E000220313",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-16"
         }
