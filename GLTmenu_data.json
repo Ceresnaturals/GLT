@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T17:30:02.557459+00:00",
+  "generated_at": "2026-12-15T17:40:03.765447+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -298,7 +298,7 @@
         "Sales Floor",
         "Vault"
       ],
-      "quantity": 40.0,
+      "quantity": 36.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -344,7 +344,7 @@
         {
           "id": 9329089,
           "label": "1A4030300000193000117034",
-          "quantity": 20.0,
+          "quantity": 16.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-03"
         },
@@ -11455,7 +11455,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11496,7 +11496,7 @@
         {
           "id": 9362597,
           "label": "1A4030300000C83000095089",
-          "quantity": 19.0,
+          "quantity": 16.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-09-24"
         }
@@ -15733,7 +15733,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15758,7 +15758,7 @@
         {
           "id": 9401994,
           "label": "1A4030300003522000230189",
-          "quantity": 24.0,
+          "quantity": 20.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-17"
         }
@@ -24265,6 +24265,71 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9408651,
+      "packageCount": 1,
+      "name": "Old Pal - Yellow Mermaid Ready to Roll - Infused Buds - 7g",
+      "brand": "Old Pal",
+      "producer": "SunMed Growers",
+      "category": "Flower",
+      "metrcCategory": "Infused Buds (Each)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Yellow Mermaid Ready to Roll",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 34.21,
+        "totalCBD": 0.16,
+        "CBC": 0.04,
+        "CBDA": 0.09,
+        "CBDV": 0.01,
+        "CBG": 0.18,
+        "CBGA": 0.77,
+        "CBN": 0.0,
+        "THCA": 37.31,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.07,
+        "humulene": 0.19,
+        "myrcene": 0.17,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.55,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.05,
+        "camphene": 0.01,
+        "caryophyllene-oxide": 0.01,
+        "ocimene": 0.01,
+        "geraniol": 0.01,
+        "limonene": 0.27,
+        "linalool": 0.41,
+        "terpinolene": 0.01,
+        "nerolidol": 0.03
+      },
+      "totalTerps": 1.85,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9408651,
+          "label": "1A40303000001F5000490901",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-11-02"
+        }
+      ],
+      "price": 50.0,
+      "medPrice": 50.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Flower/Concentrate"
+    },
+    {
       "id": 9331489,
       "packageCount": 1,
       "name": "Old Pal - Zsunami - Ground Flower - 14g",
@@ -25769,63 +25834,6 @@
       "medSalePrice": 11.25,
       "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4745523",
-      "posCategory": "Pre-Rolls"
-    },
-    {
-      "id": 8678374,
-      "packageCount": 1,
-      "name": "1937|Pre-Roll|Cherry Paloma|Usable|5ct, 0.5g",
-      "brand": "1937",
-      "producer": "Marymed",
-      "category": "Pre-Roll",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.5,
-      "unit": "Grams",
-      "strainName": "Cherry Paloma",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 23.75,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.1,
-        "CBGA": 0.75,
-        "CBN": 0.0,
-        "THCA": 26.75,
-        "THCV": 0.12
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.07,
-        "myrcene": 0.03,
-        "alpha-pinene": 0.04,
-        "caryophyllene": 0.25,
-        "beta-pinene": 0.05,
-        "limonene": 0.49,
-        "linalool": 0.31,
-        "nerolidol": 0.12
-      },
-      "totalTerps": 1.47,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8678374,
-          "label": "1A4030300002009000107938",
-          "quantity": 2.5,
-          "packagedDate": "2026-07-02",
-          "expirationDate": "2027-02-24"
-        }
-      ],
-      "price": 30.0,
-      "medPrice": 30.0,
-      "salePrice": 22.5,
-      "medSalePrice": 22.5,
-      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4709951",
       "posCategory": "Pre-Rolls"
     },
     {
@@ -29828,7 +29836,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": "Lucky Orchard",
       "strainType": null,
@@ -29862,7 +29870,7 @@
         {
           "id": 9391627,
           "label": "1A40303000000CB000060556",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-16"
         }
@@ -33666,7 +33674,7 @@
       "category": "Pre-Roll",
       "metrcCategory": "Raw Prerolls",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 8.0,
       "unit": "Each",
@@ -37468,7 +37476,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Kush Mints",
       "strainType": null,
@@ -37501,7 +37509,7 @@
         {
           "id": 9292856,
           "label": "1A403030000283D000062526",
-          "quantity": 4.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-17",
           "expirationDate": "2027-07-31"
         }
@@ -40737,7 +40745,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "GPOG",
       "strainType": null,
@@ -40774,7 +40782,7 @@
         {
           "id": 9268329,
           "label": "1A4030300000C83000044368",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-11-30"
         }
@@ -43231,7 +43239,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 14.0,
       "unit": "Each",
       "strainName": "Lemonade Kush",
       "strainType": null,
@@ -43265,7 +43273,7 @@
         {
           "id": 9029753,
           "label": "1A40303000039D1000085138",
-          "quantity": 16.0,
+          "quantity": 14.0,
           "packagedDate": "2026-09-22",
           "expirationDate": "2027-06-04"
         }
