@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:10:02.463504+00:00",
+  "generated_at": "2026-12-15T18:20:06.850586+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -8706,7 +8706,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8745,7 +8745,7 @@
         {
           "id": 9190767,
           "label": "1A4030300003522000227503",
-          "quantity": 16.0,
+          "quantity": 13.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-09-13"
         }
@@ -11696,7 +11696,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11737,7 +11737,7 @@
         {
           "id": 8999082,
           "label": "1A4030300000C83000081941",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-09-15",
           "expirationDate": "2027-08-04"
         }
@@ -30054,7 +30054,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": "Lucky Orchard",
       "strainType": null,
@@ -30088,7 +30088,7 @@
         {
           "id": 9391378,
           "label": "1A40303000000CB000060557",
-          "quantity": 23.0,
+          "quantity": 22.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-16"
         }
@@ -32729,6 +32729,63 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9408753,
+      "packageCount": 1,
+      "name": "SMG - Golden Pineapple - 0.5g - 5 - multi",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Golden Pineapple",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 27.46,
+        "totalCBD": 0.22,
+        "CBDA": 0.05,
+        "CBG": 0.1,
+        "CBN": 0.0,
+        "THCA": 30.9
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.01,
+        "humulene": 0.04,
+        "myrcene": 0.19,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.13,
+        "beta-pinene": 0.06,
+        "ocimene": 0.16,
+        "limonene": 0.12,
+        "linalool": 0.02,
+        "terpinolene": 0.71,
+        "nerolidol": 0.01
+      },
+      "totalTerps": 1.65,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9408753,
+          "label": "1A40303000001F5000490887",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-10-08"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": 30.0,
+      "medSalePrice": 30.0,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9265933,
       "packageCount": 1,
       "name": "SMG - Lemon Cherry Glow Up - 0.5g - 2 - multi",
@@ -32841,6 +32898,63 @@
       "medSalePrice": 7.5,
       "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4520172",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9408754,
+      "packageCount": 1,
+      "name": "SMG - Purple Punch - 0.5g - 5 - multi",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Purple Punch",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.48,
+        "totalCBD": 0.34,
+        "CBDA": 0.06,
+        "CBG": 0.08,
+        "CBN": 0.01,
+        "THCA": 33.27
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.04,
+        "humulene": 0.36,
+        "myrcene": 0.39,
+        "alpha-pinene": 0.09,
+        "caryophyllene": 0.84,
+        "beta-pinene": 0.09,
+        "ocimene": 0.01,
+        "limonene": 0.65,
+        "linalool": 0.06,
+        "terpinolene": 0.02,
+        "nerolidol": 0.02
+      },
+      "totalTerps": 2.71,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9408754,
+          "label": "1A40303000001F5000490888",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-09-29"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": 30.0,
+      "medSalePrice": 30.0,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": null,
       "posCategory": "Pre-Rolls"
     },
     {
@@ -33384,7 +33498,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Strawberry Candy",
       "strainType": null,
@@ -33417,7 +33531,7 @@
         {
           "id": 9229893,
           "label": "1A40303000001F5000467393",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-09-28"
         }
@@ -34319,7 +34433,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 296.07,
+      "quantity": 278.57,
       "unit": "Grams",
       "strainName": "Apple Butta",
       "strainType": null,
@@ -34352,7 +34466,7 @@
         {
           "id": 9225544,
           "label": "1A40303000040D9000006806",
-          "quantity": 296.07,
+          "quantity": 278.57,
           "packagedDate": "2026-11-03",
           "expirationDate": null
         }
@@ -35159,7 +35273,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -35206,7 +35320,7 @@
         {
           "id": 9190788,
           "label": "1A4030300003522000227517",
-          "quantity": 23.0,
+          "quantity": 22.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-09-18"
         }
@@ -36621,6 +36735,66 @@
       "posCategory": "Cartridges"
     },
     {
+      "id": 9408760,
+      "packageCount": 1,
+      "name": "Airo Pod SDG OG LLR 0.5g/500mg",
+      "brand": "Airo",
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "SDG OG LLR",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 71.0,
+        "totalCBD": 0.18,
+        "CBC": 0.68,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 1.69,
+        "CBGA": 0.0,
+        "CBN": 0.09,
+        "THCA": 0.0,
+        "THCV": 0.58
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.82,
+        "myrcene": 2.39,
+        "alpha-pinene": 0.4,
+        "caryophyllene": 1.57,
+        "beta-pinene": 0.21,
+        "ocimene": 0.02,
+        "limonene": 1.91,
+        "linalool": 0.74,
+        "terpinolene": 0.07
+      },
+      "totalTerps": 8.92,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9408760,
+          "label": "1A40303000001F5000490897",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-04-08"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": 30.0,
+      "medSalePrice": 30.0,
+      "deal": "Tokin Tuesday! 25% OFF Vapes",
+      "orderUrl": null,
+      "posCategory": "Cartridges"
+    },
+    {
       "id": 9168515,
       "packageCount": 1,
       "name": "AiroPod Cartridge | Artisan | Berry Bliss - 1g",
@@ -36798,6 +36972,178 @@
       "deal": "Tokin Tuesday! 25% OFF Vapes",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174132",
       "posCategory": "Cartridges"
+    },
+    {
+      "id": 9408649,
+      "packageCount": 1,
+      "name": "AiroX Disposable Vaporizer | Artisan | Black Mamba - 2g",
+      "brand": null,
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "AiroX Vaporizer",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 85.12,
+        "totalCBD": 0.21,
+        "CBC": 0.66,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.29,
+        "CBGA": 0.0,
+        "CBN": 0.25,
+        "THCA": 0.0,
+        "THCV": 0.92
+      },
+      "dose": null,
+      "terpenes": {
+        "myrcene": 2.01,
+        "alpha-pinene": 0.08,
+        "limonene": 4.24,
+        "linalool": 0.02
+      },
+      "totalTerps": 6.4,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9408649,
+          "label": "1A40303000001F5000490894",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-11-18"
+        }
+      ],
+      "price": 85.0,
+      "medPrice": 85.0,
+      "salePrice": 63.75,
+      "medSalePrice": 63.75,
+      "deal": "Tokin Tuesday! 25% OFF Disposables",
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9408758,
+      "packageCount": 1,
+      "name": "AiroX Disposable Vaporizer | Artisan | Melon Mist - 2g",
+      "brand": null,
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "AiroX Vaporizer",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 82.93,
+        "totalCBD": 0.22,
+        "CBC": 1.3,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.65,
+        "CBGA": 0.0,
+        "CBN": 0.23,
+        "THCA": 0.0,
+        "THCV": 1.27
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.07,
+        "myrcene": 0.18,
+        "alpha-pinene": 2.85,
+        "caryophyllene": 0.38,
+        "beta-pinene": 0.87,
+        "camphene": 0.23,
+        "caryophyllene-oxide": 0.03,
+        "fenchol": 0.02,
+        "limonene": 0.54,
+        "linalool": 0.16,
+        "terpinolene": 0.42
+      },
+      "totalTerps": 5.91,
+      "dominantTerpene": "alpha-pinene",
+      "packages": [
+        {
+          "id": 9408758,
+          "label": "1A40303000001F5000490895",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-11-11"
+        }
+      ],
+      "price": 85.0,
+      "medPrice": 85.0,
+      "salePrice": 63.75,
+      "medSalePrice": 63.75,
+      "deal": "Tokin Tuesday! 25% OFF Disposables",
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9408759,
+      "packageCount": 1,
+      "name": "AiroX Disposable Vaporizer | Artisan | Midnight Moon - 1g",
+      "brand": null,
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "AiroX Vaporizer",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 83.54,
+        "totalCBD": 0.21,
+        "CBC": 0.73,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.24,
+        "CBGA": 0.0,
+        "CBN": 0.25,
+        "THCA": 0.0,
+        "THCV": 1.12
+      },
+      "dose": null,
+      "terpenes": {
+        "myrcene": 1.07,
+        "alpha-pinene": 0.11,
+        "caryophyllene": 0.28,
+        "beta-pinene": 0.08,
+        "limonene": 2.58,
+        "linalool": 0.05,
+        "terpinolene": 0.69
+      },
+      "totalTerps": 4.97,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9408759,
+          "label": "1A40303000001F5000490896",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-09-24"
+        }
+      ],
+      "price": 60.0,
+      "medPrice": 60.0,
+      "salePrice": 45.0,
+      "medSalePrice": 45.0,
+      "deal": "Tokin Tuesday! 25% OFF Disposables",
+      "orderUrl": null,
+      "posCategory": "Disposables"
     },
     {
       "id": 9304976,
