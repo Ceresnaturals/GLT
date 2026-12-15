@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:20:03.016336+00:00",
+  "generated_at": "2026-12-15T19:30:05.011265+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -10872,7 +10872,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10920,7 +10920,7 @@
         {
           "id": 8952842,
           "label": "1A403030000012D000265621",
-          "quantity": 14.0,
+          "quantity": 12.0,
           "packagedDate": "2026-09-03",
           "expirationDate": "2027-04-15"
         }
@@ -12674,6 +12674,71 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9405167,
+      "packageCount": 1,
+      "name": "Dixie Orange Awakening Tablets-5mg-20",
+      "brand": "Dixie",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 1.347,
+        "totalCBD": 0.014,
+        "CBC": 0.017,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.04,
+        "CBGA": 0.0,
+        "CBN": 0.013,
+        "THCA": 0.008,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 tablet",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.098,
+          "CBC": 0.119,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.28,
+          "CBGA": 0.0,
+          "CBN": 0.091,
+          "THCA": 0.056,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9405167,
+          "label": "1A403030000012D000292388",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-10-27"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 8863978,
       "packageCount": 1,
       "name": "Dixie Orange Awakening Tablets-5mg-60",
@@ -12737,6 +12802,69 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9405254,
+      "packageCount": 1,
+      "name": "Dixie Peppermint Relaxing Tablets-5mg-20",
+      "brand": "Dixie",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 1.41,
+        "CBC": 0.015,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.043,
+        "CBGA": 0.0,
+        "CBN": 0.028,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 tablet",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 5.0,
+        "minorsMgPerServing": {
+          "CBC": 0.052,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.15,
+          "CBGA": 0.0,
+          "CBN": 0.098,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9405254,
+          "label": "1A403030000012D000292384",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-10-20"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9173950,
       "packageCount": 1,
       "name": "Dixie Peppermint Relaxing Tablets-5mg-60",
@@ -12797,6 +12925,71 @@
       "medSalePrice": 24.0,
       "deal": "40% Off",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664307",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9405255,
+      "packageCount": 1,
+      "name": "Dixie Synergy 1:1 Berry Tablets-5mg-20",
+      "brand": "Dixie",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 1.381,
+        "totalCBD": 1.399,
+        "CBC": 0.017,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.056,
+        "CBGA": 0.0,
+        "CBN": 0.013,
+        "THCA": 0.008,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 tablet",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 5.0,
+        "minorsMgPerServing": {
+          "totalCBD": 4.897,
+          "CBC": 0.06,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.196,
+          "CBGA": 0.0,
+          "CBN": 0.045,
+          "THCA": 0.028,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9405255,
+          "label": "1A403030000012D000292385",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-11-04"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -17553,6 +17746,69 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9405174,
+      "packageCount": 1,
+      "name": "Smokiez Blackberry Indica 10mg Medicated Chews-10mg-10",
+      "brand": "Smokiez",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.157,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.008,
+        "CBGA": 0.0,
+        "CBN": 0.007,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.48,
+          "CBGA": 0.0,
+          "CBN": 0.42,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9405174,
+          "label": "1A403030000012D000292395",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-11-02"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9310674,
       "packageCount": 1,
       "name": "Smokiez Peach Sativa 10mg Medicated Chews-10mg-10",
@@ -17684,6 +17940,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174958",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9405171,
+      "packageCount": 1,
+      "name": "Smokiez Sour Peach Sativa 10mg Medicated Chews-10mg-10",
+      "brand": "Smokiez",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.155,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.005,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.42,
+          "CBGA": 0.0,
+          "CBN": 0.3,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9405171,
+          "label": "1A403030000012D000292392",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-09-29"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -27391,6 +27710,121 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9405175,
+      "packageCount": 1,
+      "name": "Curio Wellness CW Fuji Pre-rolls-usable-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Grams",
+      "strainName": "Fuji",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 23.19,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.83,
+        "CBN": 0.0,
+        "THCA": 26.1,
+        "THCV": 0.06
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.16,
+        "myrcene": 0.47,
+        "alpha-pinene": 0.11,
+        "caryophyllene": 0.46,
+        "eudesmol": 0.13,
+        "beta-pinene": 0.13,
+        "limonene": 1.08,
+        "linalool": 0.21
+      },
+      "totalTerps": 3.17,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9405175,
+          "label": "1A403030000012D000292396",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-10-22"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": 7.5,
+      "medSalePrice": 7.5,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9405168,
+      "packageCount": 1,
+      "name": "Curio Wellness CW Peach Ringz Pre-rolls-usable-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Grams",
+      "strainName": "Peach Ringz",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 23.23,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.64,
+        "CBN": 0.0,
+        "THCA": 26.32,
+        "THCV": 0.82
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.23,
+        "myrcene": 0.33,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.67,
+        "beta-pinene": 0.05,
+        "ocimene": 0.09,
+        "limonene": 0.43,
+        "linalool": 0.12
+      },
+      "totalTerps": 2.15,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9405168,
+          "label": "1A403030000012D000292389",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-10-13"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": 7.5,
+      "medSalePrice": 7.5,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9274616,
       "packageCount": 1,
       "name": "Curio Wellness Oreoz Pre-rolls-Usable-2x0.5g",
@@ -27505,6 +27939,64 @@
       "deal": null,
       "orderUrl": null,
       "posCategory": null
+    },
+    {
+      "id": 9405253,
+      "packageCount": 1,
+      "name": "Curio Wellness Sleep CBN:THC Infused Pre-rolls-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": "Sleep CBN",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 34.89,
+        "CBC": 0.28,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.75,
+        "CBGA": 0.54,
+        "CBN": 5.79,
+        "THCA": 14.07,
+        "THCV": 0.09
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.12,
+        "myrcene": 1.26,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.54,
+        "beta-pinene": 0.03,
+        "limonene": 0.44,
+        "linalool": 0.29,
+        "nerolidol": 0.15
+      },
+      "totalTerps": 3.0,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9405253,
+          "label": "1A403030000012D000292383",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-09-30"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 15.0,
+      "medSalePrice": 15.0,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
       "id": 9236737,
@@ -29130,6 +29622,124 @@
       "medSalePrice": 37.5,
       "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4562739",
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9405173,
+      "packageCount": 1,
+      "name": "Kaviar Mini Pre-rolls (Sativa)-5x0.6g",
+      "brand": "Kaviar",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 36.03,
+        "CBC": 0.38,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.77,
+        "CBGA": 0.62,
+        "CBN": 0.21,
+        "THCA": 14.24,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.07,
+        "myrcene": 0.15,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.19,
+        "eudesmol": 0.08,
+        "beta-pinene": 0.04,
+        "ocimene": 0.09,
+        "limonene": 0.12,
+        "linalool": 0.14,
+        "terpinolene": 0.27
+      },
+      "totalTerps": 1.42,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9405173,
+          "label": "1A403030000012D000292394",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-10-15"
+        }
+      ],
+      "price": 50.0,
+      "medPrice": 50.0,
+      "salePrice": 37.5,
+      "medSalePrice": 37.5,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9405165,
+      "packageCount": 1,
+      "name": "Kaviar Sativa Infused Pre-Roll - 1.5g",
+      "brand": "Kaviar",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 36.58,
+        "CBC": 0.31,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.76,
+        "CBGA": 0.86,
+        "CBN": 0.35,
+        "THCA": 16.86,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.06,
+        "myrcene": 0.14,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.18,
+        "beta-pinene": 0.03,
+        "ocimene": 0.1,
+        "limonene": 0.1,
+        "linalool": 0.12,
+        "terpinolene": 0.2
+      },
+      "totalTerps": 1.11,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9405165,
+          "label": "1A403030000012D000292387",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-09-26"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 18.75,
+      "medSalePrice": 18.75,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": null,
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
@@ -34267,7 +34877,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 264.57,
+      "quantity": 257.57,
       "unit": "Grams",
       "strainName": "Apple Butta",
       "strainType": null,
@@ -34300,7 +34910,7 @@
         {
           "id": 9225544,
           "label": "1A40303000040D9000006806",
-          "quantity": 264.57,
+          "quantity": 257.57,
           "packagedDate": "2026-11-03",
           "expirationDate": null
         }
@@ -42592,7 +43202,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "Tangie",
       "strainType": null,
@@ -42626,7 +43236,7 @@
         {
           "id": 9329595,
           "label": "1A4030300003522000222618",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-09-05"
         }
