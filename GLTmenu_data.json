@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T21:50:03.097041+00:00",
+  "generated_at": "2026-12-15T22:00:04.643668+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -9001,7 +9001,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9040,7 +9040,7 @@
         {
           "id": 8996076,
           "label": "1A4030300003522000211315",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-09-15",
           "expirationDate": "2027-07-03"
         }
@@ -9383,7 +9383,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 14.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9424,7 +9424,7 @@
         {
           "id": 9329814,
           "label": "1A4030300003522000222626",
-          "quantity": 15.0,
+          "quantity": 14.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-06"
         }
@@ -13798,6 +13798,197 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9411224,
+      "packageCount": 1,
+      "name": "Encore Dark Chocolate - 1:1 CBN:THC - 10mg - 10pc",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.168,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.005,
+        "CBGA": 0.0,
+        "CBN": 0.169,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.112,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.28,
+          "CBGA": 0.0,
+          "CBN": 9.464,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9411224,
+          "label": "1A40303000017D5000116903",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-06",
+          "expirationDate": "2027-11-06"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9411173,
+      "packageCount": 1,
+      "name": "Encore Dark Chocolate - Indica RSO - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.163,
+        "totalCBD": 0.001,
+        "CBC": 0.003,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.004,
+        "CBGA": 0.0,
+        "CBN": 0.001,
+        "THCA": 0.001,
+        "THCV": 0.001
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.056,
+          "CBC": 0.168,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.224,
+          "CBGA": 0.0,
+          "CBN": 0.056,
+          "THCA": 0.056,
+          "THCV": 0.056
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9411173,
+          "label": "1A40303000017D5000116907",
+          "quantity": 12.0,
+          "packagedDate": "2026-10-12",
+          "expirationDate": "2027-10-12"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9411231,
+      "packageCount": 1,
+      "name": "Encore Dark Chocolate - Sativa RSO - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.172,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.009,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.504,
+          "CBGA": 0.0,
+          "CBN": 0.112,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9411231,
+          "label": "1A40303000017D5000116908",
+          "quantity": 12.0,
+          "packagedDate": "2026-10-21",
+          "expirationDate": "2027-10-21"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9411171,
       "packageCount": 1,
       "name": "Encore Gummies (RSO) - Concord Grape - 10mg - 10pc*",
@@ -14492,6 +14683,132 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4175129",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9411180,
+      "packageCount": 1,
+      "name": "Encore Milk Chocolate - Indica RSO - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.17,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.005,
+        "CBGA": 0.0,
+        "CBN": 0.001,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.112,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.28,
+          "CBGA": 0.0,
+          "CBN": 0.056,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9411180,
+          "label": "1A40303000017D5000116909",
+          "quantity": 12.0,
+          "packagedDate": "2026-09-16",
+          "expirationDate": "2027-09-16"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9411234,
+      "packageCount": 1,
+      "name": "Encore Milk Chocolate - Sativa RSO - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.183,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.011,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.616,
+          "CBGA": 0.0,
+          "CBN": 0.112,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9411234,
+          "label": "1A40303000017D5000116910",
+          "quantity": 12.0,
+          "packagedDate": "2026-09-28",
+          "expirationDate": "2027-09-28"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -23685,7 +24002,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 10.5,
       "unit": "Grams",
       "strainName": "Juice Pack 1",
       "strainType": null,
@@ -23720,7 +24037,7 @@
         {
           "id": 9297369,
           "label": "1A40303000000CB000059286",
-          "quantity": 14.0,
+          "quantity": 10.5,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-11-09"
         }
@@ -26280,6 +26597,64 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9415935,
+      "packageCount": 1,
+      "name": "Savvy Flower - Honeydew - 3.5g",
+      "brand": "Savvy",
+      "producer": "Freestate Wellness",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 84.0,
+      "unit": "Grams",
+      "strainName": "Honeydew",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.89,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.17,
+        "CBN": 0.0,
+        "THCA": 29.16,
+        "THCV": 0.17
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.07,
+        "myrcene": 0.6,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.22,
+        "beta-pinene": 0.07,
+        "limonene": 0.63,
+        "linalool": 0.1,
+        "terpinolene": 0.01
+      },
+      "totalTerps": 1.93,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9415935,
+          "label": "1A4030300003A3C000097705",
+          "quantity": 84.0,
+          "packagedDate": "2026-11-04",
+          "expirationDate": "2027-11-04"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9415934,
       "packageCount": 1,
       "name": "Savvy Flower - Lemon Cherry Gelato - 14g",
@@ -26335,6 +26710,65 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4735475",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9416012,
+      "packageCount": 1,
+      "name": "Savvy Flower - Runtz Muffin - 7g",
+      "brand": "Savvy",
+      "producer": "Freestate Wellness",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 84.0,
+      "unit": "Grams",
+      "strainName": "Runtz Muffins",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.17,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.74,
+        "CBN": 0.0,
+        "THCA": 26.99,
+        "THCV": 0.16
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.17,
+        "myrcene": 0.08,
+        "alpha-pinene": 0.16,
+        "caryophyllene": 0.61,
+        "eudesmol": 0.14,
+        "beta-pinene": 0.13,
+        "ocimene": 0.07,
+        "limonene": 0.62,
+        "linalool": 0.13
+      },
+      "totalTerps": 2.55,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9416012,
+          "label": "1A4030300003A3C000097706",
+          "quantity": 84.0,
+          "packagedDate": "2026-11-03",
+          "expirationDate": "2027-11-03"
+        }
+      ],
+      "price": 65.0,
+      "medPrice": 65.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -35417,7 +35851,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 240.07,
+      "quantity": 236.57,
       "unit": "Grams",
       "strainName": "Apple Butta",
       "strainType": null,
@@ -35450,7 +35884,7 @@
         {
           "id": 9225544,
           "label": "1A40303000040D9000006806",
-          "quantity": 240.07,
+          "quantity": 236.57,
           "packagedDate": "2026-11-03",
           "expirationDate": null
         }
@@ -43164,7 +43598,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Gelato",
       "strainType": null,
@@ -43198,7 +43632,7 @@
         {
           "id": 8996186,
           "label": "1A4030300003522000211305",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-09-15",
           "expirationDate": "2027-07-21"
         }
@@ -49572,6 +50006,64 @@
       "medSalePrice": 33.75,
       "deal": "Tokin Tuesday! 25% OFF Vapes",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664575",
+      "posCategory": "Cartridges"
+    },
+    {
+      "id": 9411182,
+      "packageCount": 1,
+      "name": "Savvy Cartridge - Rainbow Sherbet - 1g",
+      "brand": "Savvy",
+      "producer": "FGM Processing",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "Rainbow Sherbet",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 84.99,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.95,
+        "CBGA": 0.0,
+        "CBN": 0.43,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.34,
+        "humulene": 0.09,
+        "myrcene": 1.73,
+        "alpha-pinene": 0.31,
+        "caryophyllene": 1.83,
+        "beta-pinene": 0.44,
+        "limonene": 3.02,
+        "linalool": 0.65,
+        "terpinolene": 0.16
+      },
+      "totalTerps": 9.37,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9411182,
+          "label": "1A40303000017D5000116911",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-16",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
+      "deal": "Tokin Tuesday! 25% OFF Vapes",
+      "orderUrl": null,
       "posCategory": "Cartridges"
     },
     {
