@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:00:02.275398+00:00",
+  "generated_at": "2026-12-15T19:10:02.359746+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2178,7 +2178,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 18.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Hazy Cake",
       "strainType": null,
@@ -2214,7 +2214,7 @@
         {
           "id": 9188399,
           "label": "1A40303000001F5000463343",
-          "quantity": 18.0,
+          "quantity": 15.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-06-22"
         }
@@ -17616,45 +17616,46 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9274613,
-      "packageCount": 1,
+      "id": 9405169,
+      "packageCount": 2,
       "name": "Smokiez Sour Blackberry Indica 10mg Medicated Chews-10mg-10",
       "brand": "Smokiez",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.162,
-        "CBC": 0.0,
+        "totalTHC": 0.161,
+        "CBC": 0.003,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.007,
+        "CBG": 0.005,
         "CBGA": 0.0,
-        "CBN": 0.006,
+        "CBN": 0.005,
         "THCA": 0.0,
-        "THCV": 0.0
+        "THCV": 0.002
       },
       "dose": {
         "servingSize": "1 piece",
         "totalThcMg": 100.0,
         "thcMgPerServing": 10.0,
         "minorsMgPerServing": {
-          "CBC": 0.0,
+          "CBC": 0.18,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 0.42,
+          "CBG": 0.3,
           "CBGA": 0.0,
-          "CBN": 0.36,
+          "CBN": 0.3,
           "THCA": 0.0,
-          "THCV": 0.0
+          "THCV": 0.12
         },
         "minorsEstimated": true
       },
@@ -17662,6 +17663,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9405169,
+          "label": "1A403030000012D000292390",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-11-04"
+        },
         {
           "id": 9274613,
           "label": "1A403030000012D000279616",
@@ -23975,7 +23983,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 196.0,
+      "quantity": 168.0,
       "unit": "Grams",
       "strainName": "Chocolatina",
       "strainType": null,
@@ -24008,7 +24016,7 @@
         {
           "id": 9262527,
           "label": "1A4030300003521000061247",
-          "quantity": 196.0,
+          "quantity": 168.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-23"
         }
@@ -38096,7 +38104,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Berry Scary DV",
       "strainType": null,
@@ -38130,7 +38138,7 @@
         {
           "id": 9229961,
           "label": "1A40303000001F5000467391",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-08-24"
         }
@@ -41952,7 +41960,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Blue Dream",
       "strainType": null,
@@ -41985,7 +41993,7 @@
         {
           "id": 9329591,
           "label": "1A4030300003522000222616",
-          "quantity": 17.0,
+          "quantity": 15.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-05"
         }
