@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T16:13:30.767397+00:00",
+  "generated_at": "2026-12-16T16:20:03.108400+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -2934,7 +2934,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Blue Sherb",
       "strainType": null,
@@ -2969,7 +2969,7 @@
         {
           "id": 8443325,
           "label": "1A4030300003D55000005792",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-05-11",
           "expirationDate": "2026-12-19"
         }
@@ -13821,7 +13821,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13860,7 +13860,7 @@
         {
           "id": 9411171,
           "label": "1A40303000017D5000116905",
-          "quantity": 24.0,
+          "quantity": 22.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-10-21"
         }
@@ -24502,7 +24502,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 77.0,
+      "quantity": 73.5,
       "unit": "Grams",
       "strainName": "76 MK ULTRA BLACK OPS",
       "strainType": null,
@@ -24535,7 +24535,7 @@
         {
           "id": 8751007,
           "label": "1A40303000039D1000084242",
-          "quantity": 77.0,
+          "quantity": 73.5,
           "packagedDate": "2026-07-21",
           "expirationDate": "2027-07-02"
         }
@@ -28218,7 +28218,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Sunset Octane x Isolate",
       "strainType": null,
@@ -28250,7 +28250,7 @@
         {
           "id": 9128278,
           "label": "1A4030300000C83000042040",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-10-13",
           "expirationDate": "2027-07-25"
         }
@@ -35664,6 +35664,64 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4729083",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9196877,
+      "packageCount": 1,
+      "name": "Pineapple Upside Down Cake Shake/Trim 14g",
+      "brand": null,
+      "producer": "Trulieve MD Cultivation",
+      "category": "Shake/Trim",
+      "metrcCategory": "Shake/Trim (by strain)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 238.0,
+      "unit": "Grams",
+      "strainName": "Pineapple Upside Down Cake",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 20.66,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.14,
+        "CBGA": 0.72,
+        "CBN": 0.0,
+        "THCA": 23.28,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.11,
+        "humulene": 0.17,
+        "myrcene": 0.49,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.65,
+        "beta-pinene": 0.03,
+        "limonene": 0.15,
+        "linalool": 0.15,
+        "terpinolene": 0.03
+      },
+      "totalTerps": 1.91,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9196877,
+          "label": "1A40303000000C9000177870",
+          "quantity": 238.0,
+          "packagedDate": "2026-10-28",
+          "expirationDate": null
+        }
+      ],
+      "price": 50.0,
+      "medPrice": 50.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
