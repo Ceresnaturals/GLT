@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:20:02.969540+00:00",
+  "generated_at": "2026-12-17T14:30:02.745177+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -4413,17 +4413,16 @@
     },
     {
       "id": 9262613,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "NH Lamb's Bread Live Sugar-1g",
       "brand": "NH",
       "producer": "Kind Therapeutics USA",
       "category": "Concentrate",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Sales Floor",
         "Vault"
       ],
-      "quantity": 9.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Lamb's Bread",
       "strainType": null,
@@ -4458,13 +4457,6 @@
           "label": "1A4030300003522000224799",
           "quantity": 5.0,
           "packagedDate": "2026-11-11",
-          "expirationDate": "2027-05-03"
-        },
-        {
-          "id": 8518172,
-          "label": "1A4030300003522000192431",
-          "quantity": 4.0,
-          "packagedDate": "2026-05-28",
           "expirationDate": "2027-05-03"
         }
       ],
@@ -10651,7 +10643,7 @@
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 13.0,
       "unit": "Each",
@@ -11429,7 +11421,7 @@
     },
     {
       "id": 9274615,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "Curio Wellness White Peach 10mg Chews-10mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
@@ -11438,7 +11430,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 25.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11480,13 +11472,6 @@
           "quantity": 23.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-26"
-        },
-        {
-          "id": 8370768,
-          "label": "1A403030000012D000228804",
-          "quantity": 2.0,
-          "packagedDate": "2026-04-23",
-          "expirationDate": "2027-03-18"
         }
       ],
       "price": 20.0,
@@ -13949,7 +13934,7 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 21.0,
       "unit": "Each",
@@ -15289,7 +15274,7 @@
     },
     {
       "id": 9381864,
-      "packageCount": 3,
+      "packageCount": 2,
       "name": "HiColor Gummies Raspberry Lemonade 1:1:1|Edible Product|10mg|10ct",
       "brand": "HiColor",
       "producer": "Marymed",
@@ -15298,7 +15283,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15342,13 +15327,6 @@
           "quantity": 13.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-06-08"
-        },
-        {
-          "id": 8914784,
-          "label": "1A4030300002009000112790",
-          "quantity": 2.0,
-          "packagedDate": "2026-08-26",
-          "expirationDate": "2027-05-13"
         },
         {
           "id": 8067140,
@@ -15837,69 +15815,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 8163926,
-      "packageCount": 1,
-      "name": "HiColor RSO Hybrid Gummies Passionfruit|Edible Product|10mg|2ct",
-      "brand": "HiColor",
-      "producer": "Marymed",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": "Hybrid",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.212,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.002,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1pc",
-        "totalThcMg": 20.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.085,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 8163926,
-          "label": "1A4030300002009000093000",
-          "quantity": 2.0,
-          "packagedDate": "2026-03-06",
-          "expirationDate": "2027-02-05"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Edibles"
-    },
-    {
       "id": 9381964,
       "packageCount": 1,
       "name": "HiColor RSO Hybrid Gummies Pineberry|Edible Product|10mg|10ct",
@@ -16034,69 +15949,6 @@
       "medSalePrice": 15.0,
       "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4591609",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 8678449,
-      "packageCount": 1,
-      "name": "HiColor RSO Indica Gummies Blueberry|Edible Product|10mg|2ct",
-      "brand": "HiColor",
-      "producer": "Marymed",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": "Indica",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.217,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.001,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1pc",
-        "totalThcMg": 20.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.043,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 8678449,
-          "label": "1A4030300002009000107926",
-          "quantity": 2.0,
-          "packagedDate": "2026-07-02",
-          "expirationDate": "2027-02-04"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -17447,7 +17299,7 @@
     },
     {
       "id": 9337487,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "Incredibles Gummy 100mg - Fast Acting Pineapple Express - 10mg - 10 Pieces",
       "brand": "Incredibles",
       "producer": "Chesapeake Alternatives",
@@ -17456,7 +17308,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -17500,13 +17352,6 @@
           "quantity": 1.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-09-16"
-        },
-        {
-          "id": 8485364,
-          "label": "1A40303000003EA000181126",
-          "quantity": 2.0,
-          "packagedDate": "2026-05-20",
-          "expirationDate": "2027-04-08"
         }
       ],
       "price": 20.0,
@@ -22097,72 +21942,6 @@
       "posCategory": "Bulk Flower"
     },
     {
-      "id": 9263917,
-      "packageCount": 2,
-      "name": "Blue Zangria 2 Pre-Pack 3.5g",
-      "brand": null,
-      "producer": "Evermore Cannabis",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 14.0,
-      "unit": "Grams",
-      "strainName": "Blue zangria 2",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 26.3,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.51,
-        "CBN": 0.0,
-        "THCA": 29.27,
-        "THCV": 0.13
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.08,
-        "humulene": 0.06,
-        "myrcene": 0.14,
-        "alpha-pinene": 0.15,
-        "caryophyllene": 0.21,
-        "beta-pinene": 0.19,
-        "ocimene": 0.14,
-        "limonene": 1.35,
-        "linalool": 0.49,
-        "terpinolene": 0.02
-      },
-      "totalTerps": 3.27,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9263917,
-          "label": "1A40303000000CB000058595",
-          "quantity": 7.0,
-          "packagedDate": "2026-11-11",
-          "expirationDate": "2027-08-07"
-        },
-        {
-          "id": 9197340,
-          "label": "1A40303000000CB000057460",
-          "quantity": 7.0,
-          "packagedDate": "2026-10-28",
-          "expirationDate": "2027-08-07"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Pre-Packed Flower"
-    },
-    {
       "id": 9330508,
       "packageCount": 2,
       "name": "Blue Zangria 9 Buds Pre-Pack 3.5g",
@@ -23786,70 +23565,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4732093",
-      "posCategory": "Pre-Packed Flower"
-    },
-    {
-      "id": 9164814,
-      "packageCount": 2,
-      "name": "Fruit Loot 3 Pre-Pack 3.5g",
-      "brand": null,
-      "producer": "Evermore Cannabis",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 21.0,
-      "unit": "Grams",
-      "strainName": "Fruit Loot 3",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 28.38,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.25,
-        "CBGA": 0.69,
-        "CBN": 0.0,
-        "THCA": 31.96,
-        "THCV": 0.07
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.1,
-        "myrcene": 0.08,
-        "alpha-pinene": 0.14,
-        "caryophyllene": 0.31,
-        "beta-pinene": 0.14,
-        "ocimene": 0.03,
-        "limonene": 0.87,
-        "linalool": 0.35
-      },
-      "totalTerps": 2.32,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9164814,
-          "label": "1A40303000000CB000056633",
-          "quantity": 14.0,
-          "packagedDate": "2026-10-21",
-          "expirationDate": "2027-08-07"
-        },
-        {
-          "id": 9095841,
-          "label": "1A40303000000CB000055180",
-          "quantity": 7.0,
-          "packagedDate": "2026-10-06",
-          "expirationDate": "2027-08-07"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -25497,7 +25212,7 @@
       "category": "Flower",
       "metrcCategory": "Buds",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 80.5,
       "unit": "Grams",
@@ -26001,63 +25716,6 @@
           "quantity": 8.0,
           "packagedDate": "2026-09-04",
           "expirationDate": "2027-08-02"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Pre-Packed Flower"
-    },
-    {
-      "id": 8599507,
-      "packageCount": 1,
-      "name": "MDSPTZ-FLR-0-1",
-      "brand": null,
-      "producer": "MCP Processing",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 7.0,
-      "unit": "Grams",
-      "strainName": "Spritzer",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 29.68,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.12,
-        "CBGA": 0.62,
-        "CBN": 0.0,
-        "THCA": 33.32,
-        "THCV": 0.06
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.09,
-        "humulene": 0.12,
-        "myrcene": 0.15,
-        "alpha-pinene": 0.03,
-        "caryophyllene": 0.49,
-        "beta-pinene": 0.04,
-        "limonene": 0.39,
-        "linalool": 0.36
-      },
-      "totalTerps": 1.76,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 8599507,
-          "label": "1A40303000007D1000080948",
-          "quantity": 7.0,
-          "packagedDate": "2026-06-16",
-          "expirationDate": "2027-04-24"
         }
       ],
       "price": null,
@@ -26652,64 +26310,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4587715",
-      "posCategory": "Pre-Packed Flower"
-    },
-    {
-      "id": 9066062,
-      "packageCount": 1,
-      "name": "NH Animal Mint Cookies Flower-Usable-3.5g",
-      "brand": "NH",
-      "producer": "Kind Therapeutics USA",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 94.5,
-      "unit": "Grams",
-      "strainName": "Animal Mint Cookies",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 26.14,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.75,
-        "CBN": 0.0,
-        "THCA": 28.45,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.05,
-        "humulene": 0.15,
-        "myrcene": 0.07,
-        "alpha-pinene": 0.1,
-        "caryophyllene": 0.65,
-        "beta-pinene": 0.1,
-        "limonene": 0.67,
-        "linalool": 0.4,
-        "terpinolene": 0.02
-      },
-      "totalTerps": 2.55,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9066062,
-          "label": "1A4030300003521000058696",
-          "quantity": 94.5,
-          "packagedDate": "2026-09-29",
-          "expirationDate": "2027-09-03"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -30945,64 +30545,6 @@
       "posCategory": "Pre-Rolls"
     },
     {
-      "id": 8863976,
-      "packageCount": 1,
-      "name": "Curio Wellness Opals and Banonoze Pre-rolls-Usable-2x0.5g",
-      "brand": "Curio Wellness",
-      "producer": "Curio Manufacturing",
-      "category": "Pre-Roll",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 8.0,
-      "unit": "Grams",
-      "strainName": "Opals and Banonoze",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 27.25,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.19,
-        "CBGA": 1.74,
-        "CBN": 0.0,
-        "THCA": 30.12,
-        "THCV": 0.15
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.05,
-        "humulene": 0.07,
-        "myrcene": 1.75,
-        "alpha-pinene": 0.37,
-        "caryophyllene": 0.26,
-        "beta-pinene": 0.08,
-        "ocimene": 0.23,
-        "limonene": 0.13,
-        "linalool": 0.14
-      },
-      "totalTerps": 3.08,
-      "dominantTerpene": "myrcene",
-      "packages": [
-        {
-          "id": 8863976,
-          "label": "1A403030000012D000260508",
-          "quantity": 8.0,
-          "packagedDate": "2026-08-13",
-          "expirationDate": "2027-04-14"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Pre-Rolls"
-    },
-    {
       "id": 9274616,
       "packageCount": 1,
       "name": "Curio Wellness Oreoz Pre-rolls-Usable-2x0.5g",
@@ -31583,69 +31125,6 @@
       "deal": "25% OFF Fade Co.",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4729078",
       "posCategory": "Infused Pre-Roll/Concentrate"
-    },
-    {
-      "id": 8545011,
-      "packageCount": 2,
-      "name": "Fruit Loot 3 J Walker (.35g Joints) 5 Pack 1.75g",
-      "brand": null,
-      "producer": "Evermore Cannabis",
-      "category": "Pre-Roll",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 12.25,
-      "unit": "Grams",
-      "strainName": "Fruit Loot 3",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 22.32,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.23,
-        "CBGA": 0.5,
-        "CBN": 0.0,
-        "THCA": 25.21,
-        "THCV": 0.05
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.06,
-        "myrcene": 0.04,
-        "alpha-pinene": 0.08,
-        "caryophyllene": 0.14,
-        "beta-pinene": 0.09,
-        "limonene": 0.64,
-        "linalool": 0.19
-      },
-      "totalTerps": 1.39,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8545011,
-          "label": "1A40303000000CB000043289",
-          "quantity": 1.75,
-          "packagedDate": "2026-06-03",
-          "expirationDate": "2027-04-17"
-        },
-        {
-          "id": 8489872,
-          "label": "1A40303000000CB000042105",
-          "quantity": 10.5,
-          "packagedDate": "2026-05-21",
-          "expirationDate": "2027-04-17"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Pre-Rolls"
     },
     {
       "id": 9330530,
@@ -48915,63 +48394,6 @@
       "posCategory": "Cartridges"
     },
     {
-      "id": 8182837,
-      "packageCount": 1,
-      "name": "MD-VP-MDFLWD-05CR",
-      "brand": null,
-      "producer": "MCP Processing",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": "MD VP MDFLWD 05CR",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 69.8,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.61,
-        "CBN": 0.0,
-        "THCA": 11.84,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.34,
-        "humulene": 1.01,
-        "myrcene": 0.11,
-        "alpha-pinene": 0.08,
-        "caryophyllene": 3.88,
-        "beta-pinene": 0.09,
-        "limonene": 0.61,
-        "linalool": 0.48
-      },
-      "totalTerps": 6.75,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 8182837,
-          "label": "1A40303000007D1000060508",
-          "quantity": 2.0,
-          "packagedDate": "2026-03-11",
-          "expirationDate": "2027-02-19"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Cartridges"
-    },
-    {
       "id": 9283603,
       "packageCount": 1,
       "name": "MD-VP-MDGECK-CBDTHC-1G",
@@ -50012,7 +49434,7 @@
     },
     {
       "id": 8689725,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "NH Lamb's Bread Live Resin-.5g",
       "brand": "NH",
       "producer": "Kind Therapeutics USA",
@@ -50021,7 +49443,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 24.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "Lamb's Bread",
       "strainType": null,
@@ -50054,13 +49476,6 @@
           "id": 8689725,
           "label": "1A4030300003522000201311",
           "quantity": 13.0,
-          "packagedDate": "2026-07-07",
-          "expirationDate": "2027-04-21"
-        },
-        {
-          "id": 8689763,
-          "label": "1A4030300003522000201315",
-          "quantity": 11.0,
           "packagedDate": "2026-07-07",
           "expirationDate": "2027-04-21"
         }
@@ -55400,121 +54815,6 @@
           "quantity": 1.0,
           "packagedDate": "2026-09-02",
           "expirationDate": "2027-06-25"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Cartridges"
-    },
-    {
-      "id": 8578981,
-      "packageCount": 1,
-      "name": "Vape Cart: AK47 -1g",
-      "brand": null,
-      "producer": "AHI Group",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": "AK47",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 68.05,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 6.72,
-        "CBGA": 0.0,
-        "CBN": 0.4,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.1,
-        "myrcene": 1.46,
-        "alpha-pinene": 0.63,
-        "caryophyllene": 0.29,
-        "beta-pinene": 0.44,
-        "ocimene": 1.59,
-        "limonene": 0.27,
-        "terpinolene": 5.67
-      },
-      "totalTerps": 10.87,
-      "dominantTerpene": "terpinolene",
-      "packages": [
-        {
-          "id": 8578981,
-          "label": "1A4030300003D55000006174",
-          "quantity": 2.0,
-          "packagedDate": "2026-06-11",
-          "expirationDate": "2027-02-23"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Cartridges"
-    },
-    {
-      "id": 8885292,
-      "packageCount": 1,
-      "name": "Vape Cart: SunKissed -1g",
-      "brand": null,
-      "producer": "AHI Group",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": "SunKissed",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 68.17,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 6.24,
-        "CBGA": 0.0,
-        "CBN": 0.4,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.23,
-        "myrcene": 2.95,
-        "alpha-pinene": 0.46,
-        "caryophyllene": 0.97,
-        "beta-pinene": 0.46,
-        "ocimene": 0.1,
-        "limonene": 3.81,
-        "linalool": 0.44,
-        "terpinolene": 0.07
-      },
-      "totalTerps": 10.19,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8885292,
-          "label": "1A4030300003D55000006752",
-          "quantity": 2.0,
-          "packagedDate": "2026-08-19",
-          "expirationDate": "2027-02-23"
         }
       ],
       "price": null,
