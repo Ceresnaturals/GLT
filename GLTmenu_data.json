@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T18:30:03.008394+00:00",
+  "generated_at": "2026-12-17T18:40:02.811127+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -26558,7 +26558,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 28.0,
+      "quantity": 24.5,
       "unit": "Grams",
       "strainName": "Red Zushi 1",
       "strainType": null,
@@ -26593,7 +26593,7 @@
         {
           "id": 9330284,
           "label": "1A40303000000CB000059636",
-          "quantity": 28.0,
+          "quantity": 24.5,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-30"
         }
@@ -27767,63 +27767,6 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4699153",
       "posCategory": "Pre-Rolls"
-    },
-    {
-      "id": 9269781,
-      "packageCount": 1,
-      "name": "Swampwater Fumez Garcia Hand Picked - Usable - 3.5 g",
-      "brand": "Garcia Hand Picked",
-      "producer": "Holistic Industries",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 3.5,
-      "unit": "Grams",
-      "strainName": "Swampwater Fumez",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 28.04,
-        "totalCBD": 0.07,
-        "CBC": 0.0,
-        "CBDA": 0.08,
-        "CBDV": 0.0,
-        "CBG": 0.17,
-        "CBGA": 2.4,
-        "CBN": 0.0,
-        "THCA": 31.57,
-        "THCV": 0.1
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.17,
-        "myrcene": 0.02,
-        "alpha-pinene": 0.05,
-        "caryophyllene": 0.48,
-        "beta-pinene": 0.06,
-        "limonene": 0.38,
-        "linalool": 0.5
-      },
-      "totalTerps": 1.79,
-      "dominantTerpene": "linalool",
-      "packages": [
-        {
-          "id": 9269781,
-          "label": "1A403030000012E000214913",
-          "quantity": 3.5,
-          "packagedDate": "2026-11-12",
-          "expirationDate": "2027-09-02"
-        }
-      ],
-      "price": 45.0,
-      "medPrice": 45.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4528593",
-      "posCategory": "Pre-Packed Flower"
     },
     {
       "id": 9121392,
@@ -48121,16 +48064,17 @@
     },
     {
       "id": 9338226,
-      "packageCount": 1,
+      "packageCount": 2,
       "name": "Mango Dragon Cloud Bar Hellavated - 1 g",
       "brand": "Hellavated",
       "producer": "Holistic Industries",
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 2.0,
+      "quantity": 14.0,
       "unit": "Each",
       "strainName": "Mango Dragon",
       "strainType": null,
@@ -48164,6 +48108,13 @@
           "quantity": 2.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-11-06"
+        },
+        {
+          "id": 9431114,
+          "label": "1A403030000012E000227280",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-11-27"
         }
       ],
       "price": 50.0,
