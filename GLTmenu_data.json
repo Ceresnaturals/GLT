@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T14:50:02.360075+00:00",
+  "generated_at": "2026-12-17T15:00:03.326201+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -38223,6 +38223,63 @@
       ],
       "price": null,
       "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Bulk Flower"
+    },
+    {
+      "id": 9229965,
+      "packageCount": 1,
+      "name": "SMG - SDG OG - 454g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Shake/Trim",
+      "metrcCategory": "Shake/Trim (by strain)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 455.56,
+      "unit": "Grams",
+      "strainName": "SDG OG",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 27.65,
+        "totalCBD": 0.24,
+        "CBDA": 0.06,
+        "CBG": 0.65,
+        "CBN": 0.02,
+        "THCA": 30.84
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.07,
+        "humulene": 0.26,
+        "myrcene": 0.45,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.84,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.07,
+        "limonene": 0.37,
+        "linalool": 0.13,
+        "terpinolene": 0.01,
+        "nerolidol": 0.03
+      },
+      "totalTerps": 2.35,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9229965,
+          "label": "1A40303000001F5000467397",
+          "quantity": 455.56,
+          "packagedDate": "2026-11-04",
+          "expirationDate": null
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
