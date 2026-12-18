@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T19:30:02.613193+00:00",
+  "generated_at": "2026-12-18T19:40:04.787675+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -3489,7 +3489,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "MPX Permanent Cherries",
       "strainType": null,
@@ -3523,7 +3523,7 @@
         {
           "id": 8991887,
           "label": "1A4030300001771000042563",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-09-14",
           "expirationDate": "2027-09-02"
         }
@@ -11562,7 +11562,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11601,7 +11601,7 @@
         {
           "id": 9274615,
           "label": "1A403030000012D000279618",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-26"
         }
@@ -17350,6 +17350,55 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9429403,
+      "packageCount": 1,
+      "name": "Incredibles Gummy 100mg - Fast Acting Pineapple Express - 10mg - 10 Pieces",
+      "brand": "Incredibles",
+      "producer": "Chesapeake Alternatives",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 98.34,
+        "totalCBD": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9429403,
+          "label": "1A40303000003EA000248803",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-12-02"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9308586,
       "packageCount": 2,
       "name": "Incredibles Gummy 100mg - Lemon Lime Boost (1:2 THCv:THC) - 10mg - 10 Pieces",
@@ -17488,6 +17537,71 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9429404,
+      "packageCount": 1,
+      "name": "Incredibles Gummy 100mg - Snoozzzierberry (2:1:1 THC:CBN:CBG)-10mg-10 Pieces",
+      "brand": "Incredibles",
+      "producer": "Chesapeake Alternatives",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.34,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.18,
+        "CBGA": 0.0,
+        "CBN": 0.18,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 5.4,
+          "CBGA": 0.0,
+          "CBN": 5.4,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9429404,
+          "label": "1A40303000003EA000248804",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-28"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9396502,
       "packageCount": 1,
       "name": "Incredibles Gummy 100mg - Summer Peach- 10mg - 10 Pieces",
@@ -17615,6 +17729,71 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664456",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9429266,
+      "packageCount": 1,
+      "name": "Incredibles Gummy 100mg-Sour Blue Razzberry (1:1 THC:CBG)-10mg-10 Pieces",
+      "brand": "Incredibles",
+      "producer": "Chesapeake Alternatives",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.32,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.32,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 10.08,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9429266,
+          "label": "1A40303000003EA000248802",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-21"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -19012,7 +19191,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -19053,7 +19232,7 @@
         {
           "id": 9126270,
           "label": "1A40303000001F5000458226",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-10-13",
           "expirationDate": "2027-08-24"
         }
@@ -19468,7 +19647,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -19509,7 +19688,7 @@
         {
           "id": 9229962,
           "label": "1A40303000001F5000467394",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-08-28"
         }
@@ -20565,7 +20744,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -20604,7 +20783,7 @@
         {
           "id": 9296114,
           "label": "1A403030000390D000075542",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-17",
           "expirationDate": "2027-10-25"
         }
@@ -23766,7 +23945,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 73.5,
+      "quantity": 70.0,
       "unit": "Grams",
       "strainName": "GMO Lato",
       "strainType": null,
@@ -23800,7 +23979,7 @@
         {
           "id": 9206156,
           "label": "1A40303000000C9000178355",
-          "quantity": 73.5,
+          "quantity": 70.0,
           "packagedDate": "2026-10-29",
           "expirationDate": "2027-10-08"
         }
@@ -25387,7 +25566,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 112.0,
+      "quantity": 108.5,
       "unit": "Grams",
       "strainName": "Lucky Orchard",
       "strainType": null,
@@ -25421,7 +25600,7 @@
         {
           "id": 9391059,
           "label": "1A40303000000CB000060548",
-          "quantity": 112.0,
+          "quantity": 108.5,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-16"
         }
@@ -35683,6 +35862,65 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9429268,
+      "packageCount": 1,
+      "name": "Rythm 5 Pack (Infused) - Durban Poison (Sativa Dominant) - 2.5g - Multi",
+      "brand": "Rythm",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Durban Poison",
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 43.08,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.66,
+        "CBN": 0.0,
+        "THCA": 47.47,
+        "THCV": 0.2
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.08,
+        "myrcene": 0.1,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.23,
+        "beta-pinene": 0.03,
+        "ocimene": 0.16,
+        "limonene": 0.2,
+        "linalool": 0.16,
+        "terpinolene": 0.17
+      },
+      "totalTerps": 1.46,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9429268,
+          "label": "1A40303000003EA000248807",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-15"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 9308677,
       "packageCount": 1,
       "name": "Rythm 5 Pack (Infused) - Mai Tai (Sativa Dominant) - 2.5g",
@@ -35852,6 +36090,63 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4578501",
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9429407,
+      "packageCount": 1,
+      "name": "Rythm 5 Pack (Infused) - Strawberry Shortcake (Indica Dominant) - 2.5g - Multi",
+      "brand": "Rythm",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Strawberry Shortcake",
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 42.62,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.44,
+        "CBN": 0.0,
+        "THCA": 46.99,
+        "THCV": 0.26
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.09,
+        "humulene": 0.07,
+        "myrcene": 0.16,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.55,
+        "beta-pinene": 0.04,
+        "limonene": 0.29,
+        "linalool": 0.22
+      },
+      "totalTerps": 1.67,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9429407,
+          "label": "1A40303000003EA000248808",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-09"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
@@ -44536,6 +44831,64 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4721580",
       "posCategory": "Cartridges"
+    },
+    {
+      "id": 9429408,
+      "packageCount": 1,
+      "name": "Fantasy Melonz x Burnt Toast Pen (Live Resin) - Rythm (Hybrid) - Vape Pen - 1000mg",
+      "brand": "Fantasy",
+      "producer": "Chesapeake Alternatives",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Melonz x Burnt Toast",
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 77.19,
+        "CBC": 0.76,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.56,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.2,
+        "humulene": 0.45,
+        "myrcene": 0.96,
+        "alpha-pinene": 0.46,
+        "caryophyllene": 1.5,
+        "beta-pinene": 0.12,
+        "limonene": 3.44,
+        "linalool": 1.79,
+        "terpinolene": 0.09
+      },
+      "totalTerps": 10.2,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9429408,
+          "label": "1A40303000003EA000248809",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-11-13"
+        }
+      ],
+      "price": 65.0,
+      "medPrice": 65.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Disposables"
     },
     {
       "id": 9271376,
