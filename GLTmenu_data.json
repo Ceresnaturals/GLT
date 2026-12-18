@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T18:10:02.801877+00:00",
+  "generated_at": "2026-12-18T18:20:04.401656+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -14441,7 +14441,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14480,7 +14480,7 @@
         {
           "id": 9306938,
           "label": "1A40303000017D5000114674",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-09-18",
           "expirationDate": "2027-09-18"
         }
@@ -17688,7 +17688,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -17729,7 +17729,7 @@
         {
           "id": 9396505,
           "label": "1A40303000003EA000281675",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-09-18"
         }
@@ -21719,6 +21719,59 @@
       "posCategory": "Bulk Flower"
     },
     {
+      "id": 9432862,
+      "packageCount": 1,
+      "name": "Banana Puddintain-Pre Pack Bud-3.5 gram-Plastic Container",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "Banana Puddintain",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 27.47,
+        "totalCBD": 0.31,
+        "CBDA": 0.04,
+        "CBG": 0.33,
+        "CBN": 0.01,
+        "THCA": 31.0
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.02,
+        "humulene": 0.13,
+        "myrcene": 0.7,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.36,
+        "beta-pinene": 0.08,
+        "limonene": 0.46
+      },
+      "totalTerps": 1.83,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9432862,
+          "label": "1A40303000001F5000493221",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-07-24"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": 26.25,
+      "medSalePrice": 26.25,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9330508,
       "packageCount": 2,
       "name": "Blue Zangria 9 Buds Pre-Pack 3.5g",
@@ -25171,7 +25224,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 224.0,
+      "quantity": 220.5,
       "unit": "Grams",
       "strainName": "La Kush Cake",
       "strainType": null,
@@ -25204,7 +25257,7 @@
         {
           "id": 9187196,
           "label": "1A40303000000C9000177644",
-          "quantity": 224.0,
+          "quantity": 220.5,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-10-10"
         }
@@ -27029,6 +27082,69 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9432861,
+      "packageCount": 1,
+      "name": "SMG - Animal Face - 3.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "Animal Face",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.97,
+        "totalCBD": 0.28,
+        "CBC": 0.02,
+        "CBDA": 0.05,
+        "CBDV": 0.01,
+        "CBG": 0.45,
+        "CBGA": 0.76,
+        "CBN": 0.01,
+        "THCA": 27.85,
+        "THCV": 0.07
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.02,
+        "humulene": 0.1,
+        "myrcene": 0.23,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.28,
+        "eudesmol": 0.06,
+        "beta-pinene": 0.08,
+        "camphene": 0.02,
+        "ocimene": 0.02,
+        "guaiol": 0.02,
+        "limonene": 0.45,
+        "linalool": 0.06,
+        "terpinolene": 0.01
+      },
+      "totalTerps": 1.43,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9432861,
+          "label": "1A40303000001F5000493220",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-12-04"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 18.75,
+      "medSalePrice": 18.75,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9331484,
       "packageCount": 1,
       "name": "SMG - Chem de la Chem - 3.5g",
@@ -27197,6 +27313,63 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9432739,
+      "packageCount": 1,
+      "name": "SMG - Permanent Marker - Pre Ground Bud - 10g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 250.0,
+      "unit": "Grams",
+      "strainName": "Permanent Marker",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.65,
+        "totalCBD": 0.16,
+        "CBDA": 0.04,
+        "CBG": 0.75,
+        "CBN": 0.02,
+        "THCA": 27.33
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.03,
+        "humulene": 0.14,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.16,
+        "caryophyllene": 0.43,
+        "beta-pinene": 0.11,
+        "ocimene": 0.08,
+        "limonene": 0.63,
+        "linalool": 0.24,
+        "terpinolene": 0.01,
+        "nerolidol": 0.02
+      },
+      "totalTerps": 2.06,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9432739,
+          "label": "1A40303000001F5000493223",
+          "quantity": 250.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-01"
+        }
+      ],
+      "price": 60.0,
+      "medPrice": 60.0,
+      "salePrice": 45.0,
+      "medSalePrice": 45.0,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9408645,
       "packageCount": 1,
       "name": "SMG - SDG OG - 28g",
@@ -27252,6 +27425,63 @@
       "medSalePrice": 150.0,
       "deal": "Flower Friday! 25% OFF All Flower",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4539583",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9432864,
+      "packageCount": 1,
+      "name": "SMG - Sour Diesel - 3.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "Sour Diesel",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.88,
+        "totalCBD": 0.27,
+        "CBDA": 0.03,
+        "CBG": 1.09,
+        "CBN": 0.05,
+        "THCA": 32.26
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.29,
+        "myrcene": 0.59,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.79,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.04,
+        "limonene": 0.28,
+        "linalool": 0.03,
+        "terpinolene": 0.01,
+        "nerolidol": 0.01
+      },
+      "totalTerps": 2.17,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9432864,
+          "label": "1A40303000001F5000493222",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-01"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": 26.25,
+      "medSalePrice": 26.25,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -46844,7 +47074,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "Super Lemon Cake",
       "strainType": null,
@@ -46877,7 +47107,7 @@
         {
           "id": 9152270,
           "label": "1A4030300003201000001802",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-10-19",
           "expirationDate": "2027-10-15"
         },
