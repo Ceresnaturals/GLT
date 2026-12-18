@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T17:20:02.303143+00:00",
+  "generated_at": "2026-12-18T17:30:04.588794+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -3315,7 +3315,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "MD EXT MDBECK 35CS",
       "strainType": null,
@@ -3349,7 +3349,7 @@
         {
           "id": 9404843,
           "label": "1A40303000007D1000116983",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-06"
         }
@@ -6944,7 +6944,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6975,7 +6975,7 @@
         {
           "id": 8970470,
           "label": "1A40303000003EA000263663",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-09-09",
           "expirationDate": "2027-04-28"
         }
@@ -7528,7 +7528,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7555,7 +7555,7 @@
         {
           "id": 9408665,
           "label": "1A40303000001F5000490907",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-12"
         }
@@ -7569,17 +7569,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9365919,
-      "packageCount": 1,
+      "id": 9435809,
+      "packageCount": 2,
       "name": "Sunnies Socials - Peach Sparkling Water -10mg -1",
       "brand": "Sunnies",
       "producer": "SunMed Growers",
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 25.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7617,6 +7618,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9435809,
+          "label": "1A40303000001F5000493923",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-17",
+          "expirationDate": "2027-10-14"
+        },
         {
           "id": 9365919,
           "label": "1A40303000001F5000334307",
@@ -10802,7 +10810,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10841,7 +10849,7 @@
         {
           "id": 9236738,
           "label": "1A403030000012D000278763",
-          "quantity": 18.0,
+          "quantity": 17.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-09-16"
         }
@@ -11128,7 +11136,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11167,7 +11175,7 @@
         {
           "id": 9405170,
           "label": "1A403030000012D000292391",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-09"
         }
@@ -13189,7 +13197,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13228,7 +13236,7 @@
         {
           "id": 9173950,
           "label": "1A403030000012D000277073",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-09-30"
         }
@@ -14083,7 +14091,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14122,7 +14130,7 @@
         {
           "id": 9245222,
           "label": "1A40303000017D5000112736",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-08-14",
           "expirationDate": "2027-08-14"
         }
@@ -20210,9 +20218,9 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -20251,7 +20259,7 @@
         {
           "id": 9285535,
           "label": "1A403030000390D000075495",
-          "quantity": 13.0,
+          "quantity": 9.0,
           "packagedDate": "2026-11-16",
           "expirationDate": "2027-10-12"
         }
@@ -25299,7 +25307,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 104.3,
+      "quantity": 100.8,
       "unit": "Grams",
       "strainName": "Beach Cake",
       "strainType": null,
@@ -25332,7 +25340,7 @@
         {
           "id": 8518878,
           "label": "1A40303000007D1000064416",
-          "quantity": 104.3,
+          "quantity": 100.8,
           "packagedDate": "2026-05-28",
           "expirationDate": "2027-05-12"
         }
