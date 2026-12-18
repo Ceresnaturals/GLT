@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T21:10:02.953288+00:00",
+  "generated_at": "2026-12-18T21:20:02.944477+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -22354,7 +22354,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 45.5,
+      "quantity": 42.0,
       "unit": "Grams",
       "strainName": "CRMP",
       "strainType": null,
@@ -22387,7 +22387,7 @@
         {
           "id": 9341236,
           "label": "1A40303000000CD000090950",
-          "quantity": 45.5,
+          "quantity": 42.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-01"
         }
@@ -25326,7 +25326,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 104.23,
+      "quantity": 100.73,
       "unit": "Grams",
       "strainName": "Lava Lamp",
       "strainType": null,
@@ -25361,7 +25361,7 @@
         {
           "id": 8382209,
           "label": "1A4030300000709000048080",
-          "quantity": 104.23,
+          "quantity": 100.73,
           "packagedDate": "2026-04-27",
           "expirationDate": "2027-04-03"
         }
@@ -25443,7 +25443,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 91.0,
+      "quantity": 87.5,
       "unit": "Grams",
       "strainName": "Lucky Orchard",
       "strainType": null,
@@ -25477,7 +25477,7 @@
         {
           "id": 9391059,
           "label": "1A40303000000CB000060548",
-          "quantity": 91.0,
+          "quantity": 87.5,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-16"
         }
@@ -25501,7 +25501,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 90.3,
+      "quantity": 86.8,
       "unit": "Grams",
       "strainName": "Beach Cake",
       "strainType": null,
@@ -25534,7 +25534,7 @@
         {
           "id": 8518878,
           "label": "1A40303000007D1000064416",
-          "quantity": 90.3,
+          "quantity": 86.8,
           "packagedDate": "2026-05-28",
           "expirationDate": "2027-05-12"
         }
@@ -27190,6 +27190,64 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9408644,
+      "packageCount": 1,
+      "name": "SMG - Golden Pineapple - 3.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "Golden Pineapple",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 27.31,
+        "totalCBD": 0.26,
+        "CBDA": 0.06,
+        "CBG": 0.24,
+        "CBN": 0.01,
+        "THCA": 30.21
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.01,
+        "humulene": 0.04,
+        "myrcene": 0.25,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.13,
+        "eudesmol": 0.03,
+        "beta-pinene": 0.09,
+        "ocimene": 0.25,
+        "limonene": 0.17,
+        "linalool": 0.01,
+        "terpinolene": 0.96,
+        "nerolidol": 0.01
+      },
+      "totalTerps": 2.18,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9408644,
+          "label": "1A40303000001F5000490883",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-11-19"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9265931,
       "packageCount": 1,
       "name": "SMG - Gush Mints - Pre Ground Bud - 10g",
@@ -27416,6 +27474,63 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9408751,
+      "packageCount": 1,
+      "name": "SMG - SDG OG - 3.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "SDG OG",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 31.85,
+        "totalCBD": 0.26,
+        "CBDA": 0.05,
+        "CBG": 0.64,
+        "CBN": 0.02,
+        "THCA": 35.45
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.36,
+        "myrcene": 0.61,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 1.06,
+        "beta-pinene": 0.07,
+        "ocimene": 0.01,
+        "limonene": 0.46,
+        "linalool": 0.19,
+        "terpinolene": 0.01,
+        "nerolidol": 0.02
+      },
+      "totalTerps": 2.99,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9408751,
+          "label": "1A40303000001F5000490884",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-09-21"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9432864,
       "packageCount": 1,
       "name": "SMG - Sour Diesel - 3.5g",
@@ -27468,6 +27583,70 @@
       "medPrice": 35.0,
       "salePrice": 26.25,
       "medSalePrice": 26.25,
+      "deal": "Flower Friday! 25% OFF All Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9408752,
+      "packageCount": 1,
+      "name": "SMG - Sunshine #4 - 3.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "Sunshine #4",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 33.14,
+        "totalCBD": 0.34,
+        "CBC": 0.04,
+        "CBDA": 0.09,
+        "CBDV": 0.01,
+        "CBG": 0.21,
+        "CBGA": 0.71,
+        "CBN": 0.0,
+        "THCA": 35.86,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.13,
+        "myrcene": 0.55,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.37,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.12,
+        "camphene": 0.02,
+        "caryophyllene-oxide": 0.01,
+        "ocimene": 0.06,
+        "limonene": 0.58,
+        "linalool": 0.12,
+        "terpinolene": 0.01,
+        "nerolidol": 0.02
+      },
+      "totalTerps": 2.19,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9408752,
+          "label": "1A40303000001F5000490885",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-11-25"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 33.75,
+      "medSalePrice": 33.75,
       "deal": "Flower Friday! 25% OFF All Flower",
       "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
@@ -32979,7 +33158,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": "Berry Fritterz",
       "strainType": null,
@@ -33008,7 +33187,7 @@
         {
           "id": 9030313,
           "label": "1A4030300003201000001689",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-09-22",
           "expirationDate": "2027-09-15"
         },
@@ -34083,7 +34262,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Midnight Circus",
       "strainType": null,
@@ -34115,7 +34294,7 @@
         {
           "id": 9391379,
           "label": "1A40303000000CB000060558",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-21"
         }
@@ -38488,7 +38667,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 270.06,
+      "quantity": 266.56,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -38521,7 +38700,7 @@
         {
           "id": 9229965,
           "label": "1A40303000001F5000467397",
-          "quantity": 270.06,
+          "quantity": 266.56,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -38724,7 +38903,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.36,
+      "quantity": 12.86,
       "unit": "Grams",
       "strainName": "Super Lemon Haze",
       "strainType": null,
@@ -38757,7 +38936,7 @@
         {
           "id": 9187157,
           "label": "1A40303000040D9000006714",
-          "quantity": 16.36,
+          "quantity": 12.86,
           "packagedDate": "2026-10-26",
           "expirationDate": null
         }
@@ -51658,7 +51837,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Raspberry Daydream DV",
       "strainType": null,
@@ -51697,7 +51876,7 @@
         {
           "id": 9361660,
           "label": "1A40303000001F5000485223",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-10-22"
         }
@@ -55094,7 +55273,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Tropical Z DV",
       "strainType": null,
@@ -55130,7 +55309,7 @@
         {
           "id": 9168519,
           "label": "1A40303000001F5000462138",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-08-24"
         }
