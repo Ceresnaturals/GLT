@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T19:20:02.823001+00:00",
+  "generated_at": "2026-12-19T19:30:05.005288+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -3029,7 +3029,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 14.0,
       "unit": "Each",
       "strainName": "Limone OG",
       "strainType": null,
@@ -3063,7 +3063,7 @@
         {
           "id": 8505502,
           "label": "ABC0303000037DD000023272",
-          "quantity": 15.0,
+          "quantity": 14.0,
           "packagedDate": "2026-05-26",
           "expirationDate": "2027-03-12"
         }
@@ -12545,7 +12545,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -12595,7 +12595,7 @@
         {
           "id": 9013194,
           "label": "1A403030000012D000267198",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-09-17",
           "expirationDate": "2027-08-18"
         }
@@ -15252,7 +15252,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15293,7 +15293,7 @@
         {
           "id": 8914791,
           "label": "1A4030300002009000112796",
-          "quantity": 5.0,
+          "quantity": 2.0,
           "packagedDate": "2026-08-26",
           "expirationDate": "2027-02-23"
         },
@@ -18118,6 +18118,71 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9430152,
+      "packageCount": 1,
+      "name": "Peach Jams - 10mg - 10",
+      "brand": null,
+      "producer": "Maryland Compassionate Care & Wellness",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.21,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "One gummy",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9430152,
+          "label": "1A4030300000193000120250",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-08-04"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 16.0,
+      "medSalePrice": 16.0,
+      "deal": "Saturdaze Delights! 20% OFF Edibles",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 8959238,
       "packageCount": 1,
       "name": "Pink Lemonade-10mg THC-10 Pack",
@@ -19155,7 +19220,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -19196,7 +19261,7 @@
         {
           "id": 9229962,
           "label": "1A40303000001F5000467394",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-08-28"
         }
@@ -23833,6 +23898,65 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9430147,
+      "packageCount": 1,
+      "name": "Icy Grapes - Usable - 3.5g",
+      "brand": null,
+      "producer": "Maryland Compassionate Care & Wellness",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 105.0,
+      "unit": "Grams",
+      "strainName": "Icy Grapes",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 31.12,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.97,
+        "CBN": 0.0,
+        "THCA": 35.04,
+        "THCV": 0.14
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.07,
+        "humulene": 0.23,
+        "myrcene": 0.57,
+        "alpha-pinene": 0.17,
+        "caryophyllene": 0.84,
+        "eudesmol": 0.13,
+        "beta-pinene": 0.13,
+        "ocimene": 0.04,
+        "limonene": 0.84,
+        "linalool": 0.09
+      },
+      "totalTerps": 3.44,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9430147,
+          "label": "1A4030300000192000050700",
+          "quantity": 105.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-11-28"
+        }
+      ],
+      "price": 55.0,
+      "medPrice": 55.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9262521,
       "packageCount": 1,
       "name": "In House Berry Citrus Slurricane Buds-Usable-3.5g",
@@ -25806,7 +25930,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 45.5,
+      "quantity": 42.0,
       "unit": "Grams",
       "strainName": "Lemon Margy",
       "strainType": null,
@@ -25840,7 +25964,7 @@
         {
           "id": 9329540,
           "label": "1A4030300003521000061831",
-          "quantity": 45.5,
+          "quantity": 42.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-21"
         }
@@ -30568,7 +30692,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 5.25,
       "unit": "Grams",
       "strainName": "GMO",
       "strainType": null,
@@ -30602,7 +30726,7 @@
         {
           "id": 8891365,
           "label": "1A40303000003EA000205086",
-          "quantity": 7.0,
+          "quantity": 5.25,
           "packagedDate": "2026-08-20",
           "expirationDate": "2027-07-06"
         }
@@ -36346,7 +36470,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Jack Herer Dusters",
       "strainType": null,
@@ -36383,7 +36507,7 @@
         {
           "id": 9265937,
           "label": "1A40303000001F5000476095",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-19"
         }
@@ -37760,7 +37884,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 140.56,
+      "quantity": 130.06,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -37793,7 +37917,7 @@
         {
           "id": 9229965,
           "label": "1A40303000001F5000467397",
-          "quantity": 140.56,
+          "quantity": 130.06,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -37940,7 +38064,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 158.5,
+      "quantity": 155.0,
       "unit": "Grams",
       "strainName": "Peach Crescendo TC",
       "strainType": null,
@@ -37972,7 +38096,7 @@
         {
           "id": 9104971,
           "label": "1A40303000001F5000456191",
-          "quantity": 158.5,
+          "quantity": 155.0,
           "packagedDate": "2026-10-07",
           "expirationDate": null
         }
@@ -40568,7 +40692,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Banana Runtz",
       "strainType": null,
@@ -40604,7 +40728,7 @@
         {
           "id": 9338240,
           "label": "1A403030000012E000215243",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-08-07"
         }
@@ -41268,7 +41392,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 6.0,
       "unit": "Each",
@@ -43820,6 +43944,64 @@
       "posCategory": "Disposables"
     },
     {
+      "id": 9429970,
+      "packageCount": 1,
+      "name": "Flavor Series Raspberry Parfait- BRIQ 2g",
+      "brand": null,
+      "producer": "Maryland Compassionate Care & Wellness",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Flavor Series Raspberry Parfait BRIQ",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 82.66,
+        "CBC": 0.59,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 4.15,
+        "CBGA": 0.0,
+        "CBN": 0.29,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.12,
+        "myrcene": 0.73,
+        "alpha-pinene": 1.71,
+        "caryophyllene": 0.36,
+        "beta-pinene": 0.33,
+        "ocimene": 0.21,
+        "limonene": 0.59,
+        "linalool": 0.2,
+        "terpinolene": 0.12
+      },
+      "totalTerps": 4.37,
+      "dominantTerpene": "alpha-pinene",
+      "packages": [
+        {
+          "id": 9429970,
+          "label": "1A4030300000193000120253",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-07-19"
+        }
+      ],
+      "price": 85.0,
+      "medPrice": 85.0,
+      "salePrice": 59.5,
+      "medSalePrice": 59.5,
+      "deal": "Saturdaze Delights! 30% OFF Disposables",
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
       "id": 9338382,
       "packageCount": 1,
       "name": "Flavor Series Watermelon Ice- BRIQ 2g",
@@ -44708,7 +44890,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Cotton Candy",
       "strainType": null,
@@ -44743,7 +44925,7 @@
         {
           "id": 9381871,
           "label": "1A4030300002009000123740",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-10-28"
         }
@@ -46292,6 +46474,63 @@
       "posCategory": "Cartridges"
     },
     {
+      "id": 9430153,
+      "packageCount": 1,
+      "name": "Legacy Series Blue Dream- BRIQ 2g",
+      "brand": null,
+      "producer": "Maryland Compassionate Care & Wellness",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Legacy Series Blue Dream BRIQ",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 84.81,
+        "CBC": 0.79,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.47,
+        "CBGA": 0.0,
+        "CBN": 0.26,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.31,
+        "humulene": 0.13,
+        "myrcene": 1.98,
+        "alpha-pinene": 1.53,
+        "caryophyllene": 0.97,
+        "beta-pinene": 0.55,
+        "limonene": 0.31,
+        "linalool": 0.23
+      },
+      "totalTerps": 6.01,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9430153,
+          "label": "1A4030300000193000120251",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-11"
+        }
+      ],
+      "price": 85.0,
+      "medPrice": 85.0,
+      "salePrice": 59.5,
+      "medSalePrice": 59.5,
+      "deal": "Saturdaze Delights! 30% OFF Disposables",
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
       "id": 8787120,
       "packageCount": 1,
       "name": "Legacy Series GMO- 1g",
@@ -46407,6 +46646,65 @@
       "posCategory": "Disposables"
     },
     {
+      "id": 9429969,
+      "packageCount": 1,
+      "name": "Legacy Series Northern Lights- BRIQ 1g",
+      "brand": null,
+      "producer": "Maryland Compassionate Care & Wellness",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Legacy Series Northern Lights BRIQ",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 84.33,
+        "CBC": 0.99,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.7,
+        "CBGA": 0.0,
+        "CBN": 0.2,
+        "THCA": 0.0,
+        "THCV": 0.51
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.17,
+        "humulene": 0.07,
+        "myrcene": 0.98,
+        "alpha-pinene": 0.28,
+        "caryophyllene": 0.19,
+        "beta-pinene": 0.27,
+        "limonene": 2.47,
+        "linalool": 0.5,
+        "terpinolene": 0.06,
+        "nerolidol": 0.14
+      },
+      "totalTerps": 5.56,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9429969,
+          "label": "1A4030300000193000120252",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-25"
+        }
+      ],
+      "price": 50.0,
+      "medPrice": 50.0,
+      "salePrice": 35.0,
+      "medSalePrice": 35.0,
+      "deal": "Saturdaze Delights! 30% OFF Disposables",
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
       "id": 9328877,
       "packageCount": 1,
       "name": "Legacy Series Ray Charles- BRIQ 2g",
@@ -46462,6 +46760,120 @@
       "medSalePrice": 59.5,
       "deal": "Saturdaze Delights! 30% OFF Disposables",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174917",
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9429971,
+      "packageCount": 1,
+      "name": "Legacy Series Super Boof- BRIQ 2g",
+      "brand": null,
+      "producer": "Maryland Compassionate Care & Wellness",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Legacy Series Super Boof BRIQ",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 83.97,
+        "CBC": 1.1,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 4.19,
+        "CBGA": 0.0,
+        "CBN": 0.17,
+        "THCA": 0.0,
+        "THCV": 0.76
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.32,
+        "humulene": 0.2,
+        "myrcene": 0.56,
+        "alpha-pinene": 0.2,
+        "caryophyllene": 1.37,
+        "beta-pinene": 0.12,
+        "limonene": 0.99,
+        "linalool": 0.48,
+        "nerolidol": 0.16
+      },
+      "totalTerps": 4.46,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9429971,
+          "label": "1A4030300000193000120254",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-04-26"
+        }
+      ],
+      "price": 85.0,
+      "medPrice": 85.0,
+      "salePrice": 59.5,
+      "medSalePrice": 59.5,
+      "deal": "Saturdaze Delights! 30% OFF Disposables",
+      "orderUrl": null,
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9429972,
+      "packageCount": 1,
+      "name": "Legacy Series Tropic Thunder- BRIQ 1g",
+      "brand": null,
+      "producer": "Maryland Compassionate Care & Wellness",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Legacy Series Tropic Thunder BRIQ",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 80.52,
+        "CBC": 0.67,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 3.64,
+        "CBGA": 0.0,
+        "CBN": 0.27,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.18,
+        "humulene": 0.13,
+        "myrcene": 2.0,
+        "alpha-pinene": 1.01,
+        "caryophyllene": 1.25,
+        "beta-pinene": 0.35,
+        "limonene": 0.34
+      },
+      "totalTerps": 5.32,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9429972,
+          "label": "1A4030300000193000120255",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-10-25"
+        }
+      ],
+      "price": 50.0,
+      "medPrice": 50.0,
+      "salePrice": 35.0,
+      "medSalePrice": 35.0,
+      "deal": "Saturdaze Delights! 30% OFF Disposables",
+      "orderUrl": null,
       "posCategory": "Disposables"
     },
     {
@@ -47877,7 +48289,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Maui Sunrise",
       "strainType": null,
@@ -47907,7 +48319,7 @@
         {
           "id": 9399253,
           "label": "1A403030000012E000225275",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-10-30"
         }
@@ -48396,7 +48808,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Melon Sherbert",
       "strainType": null,
@@ -48428,7 +48840,7 @@
         {
           "id": 9399327,
           "label": "1A403030000012E000225274",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-09-25"
         }
@@ -52353,7 +52765,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Strawberry Haze",
       "strainType": null,
@@ -52383,7 +52795,7 @@
         {
           "id": 9399309,
           "label": "1A403030000012E000225272",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-08-13"
         }
