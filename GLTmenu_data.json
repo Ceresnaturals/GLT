@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T16:20:02.415486+00:00",
+  "generated_at": "2026-12-19T16:30:02.927907+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -4915,7 +4915,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Lilac Diesel",
       "strainType": null,
@@ -4947,7 +4947,7 @@
         {
           "id": 9262575,
           "label": "1A4030300003522000224802",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-08-30"
         }
@@ -5262,7 +5262,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5293,7 +5293,7 @@
         {
           "id": 9262576,
           "label": "1A4030300003522000224803",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-05-24"
         }
@@ -8076,7 +8076,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8101,7 +8101,7 @@
         {
           "id": 9396501,
           "label": "1A40303000003EA000281671",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-11-05"
         }
@@ -8383,7 +8383,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8424,7 +8424,7 @@
         {
           "id": 9329808,
           "label": "1A4030300003522000222623",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-05"
         }
@@ -31263,7 +31263,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Grams",
       "strainName": "Highaleah",
       "strainType": null,
@@ -31300,7 +31300,7 @@
         {
           "id": 9338224,
           "label": "1A403030000012E000215236",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-02"
         }
@@ -36932,7 +36932,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Grams",
       "strainName": "Swampwater Fumez",
       "strainType": null,
@@ -36962,7 +36962,7 @@
         {
           "id": 9338219,
           "label": "1A403030000012E000215232",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-05-24"
         }
@@ -38826,7 +38826,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Bombsicle",
       "strainType": null,
@@ -38858,7 +38858,7 @@
         {
           "id": 9245212,
           "label": "1A40303000017D5000112731",
-          "quantity": 5.0,
+          "quantity": 3.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-10-22"
         }
@@ -38995,7 +38995,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 11.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Pineapple Diesel",
       "strainType": null,
@@ -39029,7 +39029,7 @@
         {
           "id": 9288662,
           "label": "1A40303000017D5000113950",
-          "quantity": 11.0,
+          "quantity": 9.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-10-22"
         }
@@ -39053,7 +39053,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Super Lemon Haze",
       "strainType": null,
@@ -39088,7 +39088,7 @@
         {
           "id": 9288570,
           "label": "1A40303000017D5000113951",
-          "quantity": 7.0,
+          "quantity": 5.0,
           "packagedDate": "2026-11-02",
           "expirationDate": "2027-11-02"
         }
@@ -41084,63 +41084,6 @@
       "posCategory": "Cartridges"
     },
     {
-      "id": 9166214,
-      "packageCount": 1,
-      "name": "Beezle - Buzz Vape - Sourene - 0.5g",
-      "brand": "Beezle",
-      "producer": "Pro Green Medical",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": "Sourene",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 83.91,
-        "CBC": 0.77,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 2.59,
-        "CBGA": 0.0,
-        "CBN": 0.87,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.16,
-        "myrcene": 0.83,
-        "alpha-pinene": 0.51,
-        "caryophyllene": 0.32,
-        "beta-pinene": 0.25,
-        "ocimene": 0.91,
-        "limonene": 2.2,
-        "terpinolene": 0.05
-      },
-      "totalTerps": 5.36,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9166214,
-          "label": "1A403030000283D000064185",
-          "quantity": 2.0,
-          "packagedDate": "2026-10-21",
-          "expirationDate": "2027-08-06"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 14.0,
-      "medSalePrice": 14.0,
-      "deal": "Saturdaze Delights! 30% OFF Carts",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4696489",
-      "posCategory": "Cartridges"
-    },
-    {
       "id": 9367714,
       "packageCount": 1,
       "name": "Beezle - Nectarz Disposable Vape - Raspberry Kush - 1g",
@@ -42278,63 +42221,6 @@
       "deal": null,
       "orderUrl": null,
       "posCategory": "Disposables"
-    },
-    {
-      "id": 8872243,
-      "packageCount": 1,
-      "name": "Cherry Chem .5g Liquid Diamonds and Sauce Vape Cart",
-      "brand": null,
-      "producer": "MCP Processing",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Cherry Chem . Liquid and",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 75.88,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.66,
-        "CBN": 0.18,
-        "THCA": 21.61,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.91,
-        "humulene": 1.31,
-        "myrcene": 0.38,
-        "alpha-pinene": 0.08,
-        "caryophyllene": 5.16,
-        "beta-pinene": 0.1,
-        "limonene": 0.83,
-        "linalool": 1.05
-      },
-      "totalTerps": 10.23,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 8872243,
-          "label": "1A40303000007D1000093658",
-          "quantity": 1.0,
-          "packagedDate": "2026-08-17",
-          "expirationDate": "2027-05-05"
-        }
-      ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 17.5,
-      "medSalePrice": 17.5,
-      "deal": "Saturdaze Delights! 30% OFF Carts",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174330",
-      "posCategory": "Cartridges"
     },
     {
       "id": 9338239,
@@ -46321,65 +46207,6 @@
       "posCategory": "Cartridges"
     },
     {
-      "id": 9188469,
-      "packageCount": 1,
-      "name": "Jack Herer Distillate Vape 0.5g/500mg",
-      "brand": null,
-      "producer": "SunMed Growers",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": "Jack Herer",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 80.64,
-        "totalCBD": 0.19,
-        "CBC": 1.07,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 1.93,
-        "CBGA": 0.0,
-        "CBN": 0.21,
-        "THCA": 0.0,
-        "THCV": 0.9
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.22,
-        "myrcene": 2.0,
-        "alpha-pinene": 0.44,
-        "caryophyllene": 0.6,
-        "beta-pinene": 0.31,
-        "caryophyllene-oxide": 0.03,
-        "ocimene": 0.02,
-        "limonene": 1.32,
-        "terpinolene": 3.95
-      },
-      "totalTerps": 10.54,
-      "dominantTerpene": "terpinolene",
-      "packages": [
-        {
-          "id": 9188469,
-          "label": "1A40303000001F5000463342",
-          "quantity": 2.0,
-          "packagedDate": "2026-10-27",
-          "expirationDate": "2027-08-24"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 14.0,
-      "medSalePrice": 14.0,
-      "deal": "Saturdaze Delights! 30% OFF Carts",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4628416",
-      "posCategory": "Cartridges"
-    },
-    {
       "id": 9431116,
       "packageCount": 1,
       "name": "Juicy Melonz Melted Diamonds AIO Helly Meltz - 1 g",
@@ -48393,7 +48220,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": "Banana Berry Smoothie",
       "strainType": null,
@@ -48426,7 +48253,7 @@
         {
           "id": 9334297,
           "label": "1A403030000283D000066523",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-09-17"
         }
@@ -50758,7 +50585,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Raspberry Daydream DV",
       "strainType": null,
@@ -50797,7 +50624,7 @@
         {
           "id": 9361660,
           "label": "1A40303000001F5000485223",
-          "quantity": 15.0,
+          "quantity": 11.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-10-22"
         }
@@ -52470,7 +52297,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Summer Melon",
       "strainType": null,
@@ -52499,7 +52326,7 @@
         {
           "id": 9145108,
           "label": "1A40303000017D5000110719",
-          "quantity": 4.0,
+          "quantity": 2.0,
           "packagedDate": "2026-10-07",
           "expirationDate": "2027-10-07"
         }
@@ -53850,7 +53677,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "Super Sour Diesel",
       "strainType": null,
@@ -53888,7 +53715,7 @@
         {
           "id": 9331498,
           "label": "1A40303000001F5000482504",
-          "quantity": 14.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-02"
         }
@@ -54080,7 +53907,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 40.0,
+      "quantity": 39.0,
       "unit": "Each",
       "strainName": "Toad Venom",
       "strainType": null,
@@ -54114,7 +53941,7 @@
         {
           "id": 9397362,
           "label": "1A4030300003D55000007604",
-          "quantity": 40.0,
+          "quantity": 39.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-08-16"
         }
