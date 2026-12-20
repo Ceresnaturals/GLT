@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T17:50:02.570483+00:00",
+  "generated_at": "2026-12-20T18:00:03.221560+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -1335,7 +1335,7 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Concentrate"
+      "posCategory": null
     },
     {
       "id": 9422572,
@@ -8585,13 +8585,13 @@
           "expirationDate": "2027-10-24"
         }
       ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 20.0,
-      "medSalePrice": 20.0,
-      "deal": "Soothing Sunday! 20% OFF Edibles",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174201",
-      "posCategory": "Edibles"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9190767,
@@ -11153,7 +11153,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11192,7 +11192,7 @@
         {
           "id": 9274615,
           "label": "1A403030000012D000279618",
-          "quantity": 15.0,
+          "quantity": 13.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-26"
         }
@@ -15462,7 +15462,7 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Edibles"
+      "posCategory": null
     },
     {
       "id": 9401992,
@@ -16628,7 +16628,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16653,7 +16653,7 @@
         {
           "id": 9429403,
           "label": "1A40303000003EA000248803",
-          "quantity": 19.0,
+          "quantity": 17.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-12-02"
         }
@@ -16945,7 +16945,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16986,7 +16986,7 @@
         {
           "id": 9396252,
           "label": "1A40303000003EA000281673",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-10-07"
         }
@@ -20067,71 +20067,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 8890280,
-      "packageCount": 1,
-      "name": "Wana | Edibles | Soft Lozenges | Classic Watermelon Hybrid - 10mg - 10pck",
-      "brand": "Wana",
-      "producer": "HMS Processing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": "Hybrid",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.2,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 8890280,
-          "label": "1A4030300002199000061271",
-          "quantity": 1.0,
-          "packagedDate": "2026-06-03",
-          "expirationDate": "2027-06-03"
-        }
-      ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 20.0,
-      "medSalePrice": 20.0,
-      "deal": "Soothing Sunday! 20% OFF Edibles",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4175165",
-      "posCategory": "Edibles"
-    },
-    {
       "id": 9097610,
       "packageCount": 1,
       "name": "Wana | Edibles | Soft Lozenges | Quick Italian Lemon Cream Hybrid - 10mg - 10pk",
@@ -21235,7 +21170,7 @@
       "salePrice": 76.5,
       "medSalePrice": 76.5,
       "deal": "Soothing Sunday! 15% OFF Flower",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174880",
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4614168",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -21744,13 +21679,13 @@
           "expirationDate": "2027-11-28"
         }
       ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 21.25,
-      "medSalePrice": 21.25,
-      "deal": "Soothing Sunday! 15% OFF Flower",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4615075",
-      "posCategory": "Pre-Packed Flower"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9051788,
@@ -33416,7 +33351,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 44.0,
+      "quantity": 42.0,
       "unit": "Each",
       "strainName": "Orange Drizzle",
       "strainType": null,
@@ -33449,7 +33384,7 @@
         {
           "id": 9423657,
           "label": "1A40303000000CB000061125",
-          "quantity": 44.0,
+          "quantity": 42.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-04"
         }
@@ -35318,7 +35253,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Grams",
       "strainName": "Strawberry Candy #4 TC",
       "strainType": null,
@@ -35351,7 +35286,7 @@
         {
           "id": 9168809,
           "label": "1A40303000001F5000462130",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-05-27"
         }
@@ -36081,7 +36016,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 11.0,
       "unit": "Grams",
       "strainName": "Voyager",
       "strainType": null,
@@ -36114,7 +36049,7 @@
         {
           "id": 9188465,
           "label": "1A40303000001F5000463337",
-          "quantity": 14.0,
+          "quantity": 11.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-08-18"
         }
@@ -36600,13 +36535,13 @@
           "expirationDate": null
         }
       ],
-      "price": 75.0,
-      "medPrice": 75.0,
-      "salePrice": 63.75,
-      "medSalePrice": 63.75,
-      "deal": "Soothing Sunday! 15% OFF Flower",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4729083",
-      "posCategory": "Pre-Packed Flower"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9073217,
@@ -36715,12 +36650,12 @@
           "expirationDate": null
         }
       ],
-      "price": 10.0,
-      "medPrice": 10.0,
+      "price": null,
+      "medPrice": null,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4555295",
+      "orderUrl": null,
       "posCategory": "Bulk Flower"
     },
     {
@@ -36838,13 +36773,13 @@
           "expirationDate": null
         }
       ],
-      "price": 90.0,
-      "medPrice": 90.0,
-      "salePrice": 76.5,
-      "medSalePrice": 76.5,
-      "deal": "Soothing Sunday! 15% OFF Flower",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4748212",
-      "posCategory": "Pre-Packed Flower"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9104971,
@@ -36970,7 +36905,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -37011,7 +36946,7 @@
         {
           "id": 9288581,
           "label": "1A40303000017D5000113952",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-10-09",
           "expirationDate": "2027-10-09"
         }
@@ -37098,7 +37033,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -37137,7 +37072,7 @@
         {
           "id": 9288665,
           "label": "1A40303000017D5000113953",
-          "quantity": 6.0,
+          "quantity": 4.0,
           "packagedDate": "2026-09-17",
           "expirationDate": "2027-09-17"
         }
@@ -38013,7 +37948,7 @@
       "salePrice": 36.0,
       "medSalePrice": 36.0,
       "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4725682",
+      "orderUrl": null,
       "posCategory": "Cartridges"
     },
     {
@@ -40242,7 +40177,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Blueberry Dream",
       "strainType": null,
@@ -40271,7 +40206,7 @@
         {
           "id": 9398986,
           "label": "1A403030000012E000225269",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-11-06"
         }
@@ -42433,13 +42368,13 @@
         }
       ],
       "pick": 50,
-      "price": 50.0,
-      "medPrice": 50.0,
-      "salePrice": 30.0,
-      "medSalePrice": 30.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4600356",
-      "posCategory": "Cartridges"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9051874,
@@ -46897,7 +46832,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Grape Ice OG",
       "strainType": null,
@@ -46932,7 +46867,7 @@
         {
           "id": 9188654,
           "label": "1A403030000283D000064499",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-06-25"
         }
@@ -46956,7 +46891,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Green Crack",
       "strainType": null,
@@ -46993,7 +46928,7 @@
         {
           "id": 9334289,
           "label": "1A403030000283D000066521",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-12"
         }
@@ -51941,7 +51876,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Purple Martian",
       "strainType": null,
@@ -51978,7 +51913,7 @@
         {
           "id": 9304982,
           "label": "1A40303000001F5000480379",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-22"
         }
@@ -52063,7 +51998,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Super Sour Diesel",
       "strainType": null,
@@ -52101,7 +52036,7 @@
         {
           "id": 9331498,
           "label": "1A40303000001F5000482504",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-02"
         }
@@ -52184,7 +52119,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": "Sunshine",
       "strainType": null,
@@ -52219,7 +52154,7 @@
         {
           "id": 9381795,
           "label": "1A40303000001F5000488004",
-          "quantity": 19.0,
+          "quantity": 16.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-03-09"
         }
@@ -52873,5 +52808,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-20T11:00:25.848311+00:00"
+  "pricesUpdatedAt": "2026-12-20T18:00:03.222265+00:00"
 }
