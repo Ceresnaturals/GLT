@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T20:30:03.000815+00:00",
+  "generated_at": "2026-12-20T20:40:04.107386+00:00",
   "license": "DA-23-00064",
   "locations": [
     "40% Off",
@@ -14230,7 +14230,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14271,7 +14271,7 @@
         {
           "id": 9167882,
           "label": "1A4030300002009000119439",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-07-14"
         }
@@ -20290,6 +20290,62 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9429406,
+      "packageCount": 1,
+      "name": "Animal Face Pre-Pack (Mixed Buds) - Rythm (Indica Dominant) - Usable - 28g",
+      "brand": "Rythm",
+      "producer": "GTI Maryland",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 280.0,
+      "unit": "Grams",
+      "strainName": "Animal Face",
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.69,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.65,
+        "CBN": 0.0,
+        "THCA": 31.98,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.2,
+        "myrcene": 0.64,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.78,
+        "beta-pinene": 0.1,
+        "limonene": 0.81,
+        "linalool": 0.5
+      },
+      "totalTerps": 3.28,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9429406,
+          "label": "1A40303000003EA000248806",
+          "quantity": 280.0,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-11-20"
+        }
+      ],
+      "price": 200.0,
+      "medPrice": 200.0,
+      "salePrice": 170.0,
+      "medSalePrice": 170.0,
+      "deal": "Soothing Sunday! 15% OFF Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9164137,
       "packageCount": 1,
       "name": "Animal Face Pre-Pack (Popcorn) - Rythm (Indica Dominant) - Usable - 7g",
@@ -20574,8 +20630,8 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
-      "id": 9330508,
-      "packageCount": 2,
+      "id": 9391048,
+      "packageCount": 3,
       "name": "Blue Zangria 9 Buds Pre-Pack 3.5g",
       "brand": null,
       "producer": "Evermore Cannabis",
@@ -20584,7 +20640,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 105.0,
+      "quantity": 217.0,
       "unit": "Grams",
       "strainName": "Blue Zangria 9",
       "strainType": null,
@@ -20615,6 +20671,13 @@
       "dominantTerpene": "limonene",
       "packages": [
         {
+          "id": 9391048,
+          "label": "1A40303000000CB000060546",
+          "quantity": 112.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-11-16"
+        },
+        {
           "id": 9330508,
           "label": "1A40303000000CB000059634",
           "quantity": 14.0,
@@ -20629,11 +20692,11 @@
           "expirationDate": "2027-09-16"
         }
       ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 21.25,
+      "medSalePrice": 21.25,
+      "deal": "Soothing Sunday! 15% OFF Flower",
       "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
@@ -20807,6 +20870,63 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4741270",
       "posCategory": "Bulk Flower"
+    },
+    {
+      "id": 9391313,
+      "packageCount": 1,
+      "name": "Blueberry Crumb Cake Buds Pre-Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 112.0,
+      "unit": "Grams",
+      "strainName": "Blueberry Crumb Cake 5",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 19.93,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.07,
+        "CBGA": 0.37,
+        "CBN": 0.0,
+        "THCA": 22.38,
+        "THCV": 0.06
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.09,
+        "myrcene": 0.1,
+        "alpha-pinene": 0.08,
+        "caryophyllene": 0.32,
+        "beta-pinene": 0.08,
+        "ocimene": 0.04,
+        "limonene": 0.45,
+        "linalool": 0.18
+      },
+      "totalTerps": 1.49,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9391313,
+          "label": "1A40303000000CB000060545",
+          "quantity": 112.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-10-13"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 21.25,
+      "medSalePrice": 21.25,
+      "deal": "Soothing Sunday! 15% OFF Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
     },
     {
       "id": 8974469,
@@ -21615,6 +21735,64 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9422588,
+      "packageCount": 1,
+      "name": "Deadband 12 Buds Pre-Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 224.0,
+      "unit": "Grams",
+      "strainName": "Deadband x GC5 #12",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.89,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.21,
+        "CBGA": 1.44,
+        "CBN": 0.0,
+        "THCA": 32.2,
+        "THCV": 0.14
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.12,
+        "myrcene": 2.01,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.37,
+        "beta-pinene": 0.05,
+        "ocimene": 0.09,
+        "limonene": 0.32,
+        "linalool": 0.16
+      },
+      "totalTerps": 3.28,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9422588,
+          "label": "1A40303000000CB000061095",
+          "quantity": 224.0,
+          "packagedDate": "2026-12-15",
+          "expirationDate": "2027-12-07"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": 29.75,
+      "medSalePrice": 29.75,
+      "deal": "Soothing Sunday! 15% OFF Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9121679,
       "packageCount": 1,
       "name": "Dogwalker | Wildflower | 3.5g",
@@ -21973,7 +22151,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 31.5,
+      "quantity": 28.0,
       "unit": "Grams",
       "strainName": "Zky Walker",
       "strainType": null,
@@ -22008,7 +22186,7 @@
         {
           "id": 9383934,
           "label": "1A4030300004845000057344",
-          "quantity": 31.5,
+          "quantity": 28.0,
           "packagedDate": "2026-09-25",
           "expirationDate": "2027-09-25"
         }
@@ -22660,6 +22838,68 @@
       "medSalePrice": 29.75,
       "deal": "Soothing Sunday! 15% OFF Flower",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4631072",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9429405,
+      "packageCount": 1,
+      "name": "Hash Burger #7 Pre-Pack (Buds) - Rythm (Indica Dominant) - Usable - 3.5g",
+      "brand": "Rythm",
+      "producer": "GTI Maryland",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "Hash Burger #7",
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.55,
+        "totalCBD": 0.09,
+        "CBC": 0.0,
+        "CBDA": 0.1,
+        "CBDV": 0.0,
+        "CBG": 0.21,
+        "CBGA": 2.57,
+        "CBN": 0.0,
+        "THCA": 33.13,
+        "THCV": 0.22
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.18,
+        "myrcene": 0.51,
+        "alpha-pinene": 0.12,
+        "caryophyllene": 0.52,
+        "beta-pinene": 0.13,
+        "borneol": 0.02,
+        "camphene": 0.03,
+        "fenchol": 0.08,
+        "limonene": 1.19,
+        "linalool": 0.19,
+        "terpineol": 0.06,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 3.05,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9429405,
+          "label": "1A40303000003EA000248805",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-16",
+          "expirationDate": "2027-11-20"
+        }
+      ],
+      "price": 55.0,
+      "medPrice": 55.0,
+      "salePrice": 46.75,
+      "medSalePrice": 46.75,
+      "deal": "Soothing Sunday! 15% OFF Flower",
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -23767,7 +24007,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 79.73,
+      "quantity": 76.23,
       "unit": "Grams",
       "strainName": "Lava Lamp",
       "strainType": null,
@@ -23802,7 +24042,7 @@
         {
           "id": 8382209,
           "label": "1A4030300000709000048080",
-          "quantity": 79.73,
+          "quantity": 76.23,
           "packagedDate": "2026-04-27",
           "expirationDate": "2027-04-03"
         }
@@ -25331,6 +25571,120 @@
       "medSalePrice": 21.25,
       "deal": "Soothing Sunday! 15% OFF Flower",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4717386",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9423626,
+      "packageCount": 1,
+      "name": "Rainbow Push Pop 4 Buds Pre-Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 224.0,
+      "unit": "Grams",
+      "strainName": "Rainbow Push Pop #4",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 32.58,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.22,
+        "CBGA": 1.96,
+        "CBN": 0.0,
+        "THCA": 36.6,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.13,
+        "humulene": 0.41,
+        "myrcene": 0.13,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 1.24,
+        "beta-pinene": 0.08,
+        "limonene": 0.64,
+        "linalool": 0.49
+      },
+      "totalTerps": 3.34,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9423626,
+          "label": "1A40303000000CB000061119",
+          "quantity": 224.0,
+          "packagedDate": "2026-12-15",
+          "expirationDate": "2027-12-04"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": 29.75,
+      "medSalePrice": 29.75,
+      "deal": "Soothing Sunday! 15% OFF Flower",
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9391352,
+      "packageCount": 1,
+      "name": "Rainbow Push Pop 4 Untrimmed Small Buds Pre-Pack 28g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 588.0,
+      "unit": "Grams",
+      "strainName": "Rainbow Push Pop #4",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 32.58,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.22,
+        "CBGA": 1.96,
+        "CBN": 0.0,
+        "THCA": 36.6,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.13,
+        "humulene": 0.41,
+        "myrcene": 0.13,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 1.24,
+        "beta-pinene": 0.08,
+        "limonene": 0.64,
+        "linalool": 0.49
+      },
+      "totalTerps": 3.34,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9391352,
+          "label": "1A40303000000CB000060549",
+          "quantity": 588.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-12-04"
+        }
+      ],
+      "price": 140.0,
+      "medPrice": 140.0,
+      "salePrice": 119.0,
+      "medSalePrice": 119.0,
+      "deal": "Soothing Sunday! 15% OFF Flower",
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -28533,7 +28887,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Grams",
       "strainName": "Fuji",
       "strainType": null,
@@ -28566,7 +28920,7 @@
         {
           "id": 9405175,
           "label": "1A403030000012D000292396",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-22"
         }
@@ -33043,7 +33397,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 38.0,
+      "quantity": 36.0,
       "unit": "Each",
       "strainName": "Orange Drizzle",
       "strainType": null,
@@ -33076,7 +33430,7 @@
         {
           "id": 9423657,
           "label": "1A40303000000CB000061125",
-          "quantity": 38.0,
+          "quantity": 36.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-04"
         }
@@ -33100,7 +33454,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 26.0,
+      "quantity": 25.0,
       "unit": "Grams",
       "strainName": "Permanent Marker",
       "strainType": null,
@@ -33133,7 +33487,7 @@
         {
           "id": 9229956,
           "label": "1A40303000001F5000467383",
-          "quantity": 26.0,
+          "quantity": 25.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-08-17"
         }
@@ -34189,7 +34543,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "Animal Face",
       "strainType": null,
@@ -34222,7 +34576,7 @@
         {
           "id": 9304967,
           "label": "1A40303000001F5000480362",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-09"
         }
@@ -46526,7 +46880,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Green Crack",
       "strainType": null,
@@ -46563,7 +46917,7 @@
         {
           "id": 9334289,
           "label": "1A403030000283D000066521",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-12"
         }
@@ -49903,7 +50257,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "Durban Poison",
       "strainType": "Sativa",
@@ -49938,7 +50292,7 @@
         {
           "id": 9164143,
           "label": "1A40303000003EA000255100",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-08-21"
         }
@@ -51694,7 +52048,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "Sunshine",
       "strainType": null,
@@ -51729,7 +52083,7 @@
         {
           "id": 9381795,
           "label": "1A40303000001F5000488004",
-          "quantity": 14.0,
+          "quantity": 12.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-03-09"
         }
