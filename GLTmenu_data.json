@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T16:00:03.451207+00:00",
+  "generated_at": "2026-12-21T16:10:04.387766+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -7173,17 +7173,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9304491,
-      "packageCount": 1,
+      "id": 9331061,
+      "packageCount": 2,
       "name": "Sunnies Socials -Watermelon Sparkling Water -10mg -1",
       "brand": "Sunnies",
       "producer": "SunMed Growers",
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 8.0,
+      "quantity": 32.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7221,6 +7222,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9331061,
+          "label": "1A40303000001F5000482490",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-10-20"
+        },
         {
           "id": 9304491,
           "label": "1A40303000001F5000475043",
@@ -23508,7 +23516,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 38.5,
+      "quantity": 35.0,
       "unit": "Grams",
       "strainName": "RS11 x Skywalker OG",
       "strainType": null,
@@ -23541,7 +23549,7 @@
         {
           "id": 9225173,
           "label": "1A40303000040D9000006808",
-          "quantity": 38.5,
+          "quantity": 35.0,
           "packagedDate": "2026-11-03",
           "expirationDate": "2027-11-02"
         }
@@ -23622,7 +23630,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 532.0,
+      "quantity": 476.0,
       "unit": "Grams",
       "strainName": "Rainbow Push Pop #4",
       "strainType": null,
@@ -23655,7 +23663,7 @@
         {
           "id": 9391352,
           "label": "1A40303000000CB000060549",
-          "quantity": 532.0,
+          "quantity": 476.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-12-04"
         }
