@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:00:02.186459+00:00",
+  "generated_at": "2026-12-21T19:10:03.040606+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -2856,7 +2856,7 @@
       "category": "Concentrate",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 5.0,
       "unit": "Each",
@@ -3031,7 +3031,7 @@
       "category": "Concentrate",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 5.0,
       "unit": "Each",
@@ -6892,7 +6892,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6917,7 +6917,7 @@
         {
           "id": 9408790,
           "label": "1A40303000001F5000490906",
-          "quantity": 13.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-18"
         }
@@ -10783,7 +10783,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10824,7 +10824,7 @@
         {
           "id": 9362597,
           "label": "1A4030300000C83000095089",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-09-24"
         }
@@ -10848,7 +10848,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10889,7 +10889,7 @@
         {
           "id": 9004507,
           "label": "1A4030300000C83000081996",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-09-16",
           "expirationDate": "2027-08-06"
         }
@@ -21423,7 +21423,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 98.0,
+      "quantity": 94.5,
       "unit": "Grams",
       "strainName": "Icy Grapes",
       "strainType": null,
@@ -21458,7 +21458,7 @@
         {
           "id": 9430147,
           "label": "1A4030300000192000050700",
-          "quantity": 98.0,
+          "quantity": 94.5,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-28"
         }
@@ -23514,7 +23514,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 217.0,
+      "quantity": 210.0,
       "unit": "Grams",
       "strainName": "Rainbow Push Pop #4",
       "strainType": null,
@@ -23547,7 +23547,7 @@
         {
           "id": 9423626,
           "label": "1A40303000000CB000061119",
-          "quantity": 217.0,
+          "quantity": 210.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-04"
         }
@@ -31135,9 +31135,9 @@
       "category": "Pre-Roll",
       "metrcCategory": "Raw Prerolls",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Golden Pineapple",
       "strainType": null,
@@ -31170,7 +31170,7 @@
         {
           "id": 9408753,
           "label": "1A40303000001F5000490887",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-10-08"
         }
@@ -31252,7 +31252,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Purple Punch",
       "strainType": null,
@@ -31285,7 +31285,7 @@
         {
           "id": 9408754,
           "label": "1A40303000001F5000490888",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-09-29"
         }
@@ -32252,7 +32252,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Yuzu Sour",
       "strainType": null,
@@ -32285,7 +32285,7 @@
         {
           "id": 9146944,
           "label": "1A4030300003A3C000092974",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-10-05",
           "expirationDate": "2027-10-05"
         }
@@ -35752,122 +35752,6 @@
       "posCategory": "Cartridges"
     },
     {
-      "id": 9107207,
-      "packageCount": 1,
-      "name": "Beezle - Buzz Vape - Grapefruit Diesel - 0.5g",
-      "brand": "Beezle",
-      "producer": "Pro Green Medical",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Grapefruit Diesel",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 80.46,
-        "CBC": 1.03,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 1.93,
-        "CBGA": 0.0,
-        "CBN": 0.41,
-        "THCA": 0.0,
-        "THCV": 0.66
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.4,
-        "humulene": 0.16,
-        "myrcene": 0.9,
-        "alpha-pinene": 0.2,
-        "caryophyllene": 1.4,
-        "beta-pinene": 0.17,
-        "limonene": 1.27,
-        "linalool": 0.46,
-        "nerolidol": 0.11
-      },
-      "totalTerps": 5.2,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9107207,
-          "label": "1A403030000283D000059758",
-          "quantity": 1.0,
-          "packagedDate": "2026-10-08",
-          "expirationDate": "2027-08-06"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4696491",
-      "posCategory": "Cartridges"
-    },
-    {
-      "id": 9107051,
-      "packageCount": 1,
-      "name": "Beezle - Buzz Vape - Jelly Donut - 0.5g",
-      "brand": "Beezle",
-      "producer": "Pro Green Medical",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Jelly Donut",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 84.81,
-        "CBC": 1.2,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 2.43,
-        "CBGA": 0.0,
-        "CBN": 0.77,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.1,
-        "myrcene": 0.45,
-        "alpha-pinene": 0.24,
-        "caryophyllene": 0.58,
-        "beta-pinene": 0.13,
-        "ocimene": 1.07,
-        "limonene": 1.13,
-        "linalool": 0.32,
-        "nerolidol": 0.11
-      },
-      "totalTerps": 4.2,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9107051,
-          "label": "1A403030000283D000059759",
-          "quantity": 1.0,
-          "packagedDate": "2026-10-08",
-          "expirationDate": "2027-07-16"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4689852",
-      "posCategory": "Cartridges"
-    },
-    {
       "id": 9107052,
       "packageCount": 1,
       "name": "Beezle - Buzz Vape - Snoop OG - 0.5g",
@@ -38434,7 +38318,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": "Frosted Passionfruit DV",
       "strainType": null,
@@ -38474,7 +38358,7 @@
         {
           "id": 9304981,
           "label": "1A40303000001F5000480378",
-          "quantity": 18.0,
+          "quantity": 17.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-22"
         }
@@ -40695,7 +40579,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 8.0,
       "unit": "Each",
@@ -41449,7 +41333,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Hawaiian Gold",
       "strainType": null,
@@ -41482,7 +41366,7 @@
         {
           "id": 8712355,
           "label": "1A4030300003D55000006509",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-07-10",
           "expirationDate": "2027-02-15"
         }
@@ -44229,7 +44113,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Raspberry Daydream DV",
       "strainType": null,
@@ -44268,7 +44152,7 @@
         {
           "id": 9361660,
           "label": "1A40303000001F5000485223",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-10-22"
         }
@@ -46265,7 +46149,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "Banana Pancakes",
       "strainType": null,
@@ -46304,7 +46188,7 @@
         {
           "id": 9331497,
           "label": "1A40303000001F5000482503",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-15"
         }
@@ -46517,7 +46401,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "London Pound Cake",
       "strainType": null,
@@ -46555,7 +46439,7 @@
         {
           "id": 9266025,
           "label": "1A40303000001F5000476094",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-05"
         }
