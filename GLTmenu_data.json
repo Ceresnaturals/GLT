@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:40:02.681922+00:00",
+  "generated_at": "2026-12-22T18:50:05.127386+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -146,71 +146,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4736735",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 9329865,
-      "packageCount": 1,
-      "name": "NH RSO V1-10mg-10",
-      "brand": "NH",
-      "producer": "Kind Therapeutics USA",
-      "category": "Capsule",
-      "metrcCategory": "Infused Edible (Capsule Only)",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 2.03,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.08,
-        "CBGA": 0.0,
-        "CBN": 0.11,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.4,
-          "CBGA": 0.0,
-          "CBN": 0.55,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9329865,
-          "label": "1A4030300003522000222639",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-24",
-          "expirationDate": "2027-07-29"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 12.0,
-      "medSalePrice": 12.0,
-      "deal": "Tokin Tuesday! 40% OFF Nature's Heritage Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4494964",
       "posCategory": "Edibles"
     },
     {
@@ -2363,7 +2298,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "Sour Dubble",
       "strainType": null,
@@ -2391,7 +2326,7 @@
         {
           "id": 9381960,
           "label": "1A4030300002009000123721",
-          "quantity": 15.0,
+          "quantity": 13.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-09-16"
         }
@@ -3503,7 +3438,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Double Krush",
       "strainType": null,
@@ -3536,7 +3471,7 @@
         {
           "id": 9402306,
           "label": "1A4030300003522000230195",
-          "quantity": 7.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-16"
         }
@@ -7161,6 +7096,71 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9447649,
+      "packageCount": 1,
+      "name": "Avexia Microdose Tablets - 1:1 CBD:THC - 2.5mg - 40pc",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.797,
+        "totalCBD": 0.761,
+        "CBC": 0.009,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.04,
+        "CBGA": 0.0,
+        "CBN": 0.005,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 2.5,
+        "minorsMgPerServing": {
+          "totalCBD": 2.283,
+          "CBC": 0.027,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.12,
+          "CBGA": 0.0,
+          "CBN": 0.015,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9447649,
+          "label": "1A40303000017D5000118829",
+          "quantity": 12.0,
+          "packagedDate": "2026-10-20",
+          "expirationDate": "2027-10-20"
+        }
+      ],
+      "price": 28.0,
+      "medPrice": 28.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9396501,
       "packageCount": 1,
       "name": "Beboe Gummy 100mg-Cloud 9 (Sparkling Pear) (1:1 THC:CBG)(Thick)-5mg-20 Pieces",
@@ -8679,9 +8679,9 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8706,7 +8706,7 @@
         {
           "id": 9402223,
           "label": "1A4030300003522000230187",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-05-18"
         }
@@ -11995,6 +11995,132 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9447650,
+      "packageCount": 1,
+      "name": "Encore Caramel - Espresso - 10mg - 10pc",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.275,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.009,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.072,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.324,
+          "CBGA": 0.0,
+          "CBN": 0.072,
+          "THCA": 0.0,
+          "THCV": 0.072
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9447650,
+          "label": "1A40303000017D5000118830",
+          "quantity": 12.0,
+          "packagedDate": "2026-10-29",
+          "expirationDate": "2027-10-29"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9447651,
+      "packageCount": 1,
+      "name": "Encore Caramel - Sea Salt - 10mg - 10pc",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.266,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.072,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.252,
+          "CBGA": 0.0,
+          "CBN": 0.072,
+          "THCA": 0.0,
+          "THCV": 0.072
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9447651,
+          "label": "1A40303000017D5000118831",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-16",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9306682,
       "packageCount": 1,
       "name": "Encore Dark Chocolate (Macro Dose) - Hybrid - 40mg - 10pc",
@@ -13006,6 +13132,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4563763",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9447652,
+      "packageCount": 1,
+      "name": "Encore RSO Gummies (Macro Dose) - Concord Grape - 40mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Exempt Edible Product (Medical Only)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.981,
+        "CBC": 0.006,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.035,
+        "CBGA": 0.0,
+        "CBN": 0.005,
+        "THCA": 0.0,
+        "THCV": 0.009
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 400.0,
+        "thcMgPerServing": 40.0,
+        "minorsMgPerServing": {
+          "CBC": 0.24,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 1.4,
+          "CBGA": 0.0,
+          "CBN": 0.2,
+          "THCA": 0.0,
+          "THCV": 0.36
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9447652,
+          "label": "1A40303000017D5000118832",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-13",
+          "expirationDate": "2027-11-13"
+        }
+      ],
+      "price": 50.0,
+      "medPrice": 50.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -20060,7 +20249,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 397.7,
+      "quantity": 394.2,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -20094,7 +20283,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 397.7,
+          "quantity": 394.2,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -22197,7 +22386,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 35.0,
+      "quantity": 28.0,
       "unit": "Grams",
       "strainName": "Lemon Margy",
       "strainType": null,
@@ -22231,7 +22420,7 @@
         {
           "id": 9329540,
           "label": "1A4030300003521000061831",
-          "quantity": 35.0,
+          "quantity": 28.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-21"
         }
@@ -22854,7 +23043,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 42.0,
+      "quantity": 35.0,
       "unit": "Grams",
       "strainName": "Golden Pineapple",
       "strainType": null,
@@ -22888,7 +23077,7 @@
         {
           "id": 9408644,
           "label": "1A40303000001F5000490883",
-          "quantity": 42.0,
+          "quantity": 35.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-19"
         }
@@ -23195,7 +23384,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.5,
+      "quantity": 3.5,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -23235,7 +23424,7 @@
         {
           "id": 9408752,
           "label": "1A40303000001F5000490885",
-          "quantity": 10.5,
+          "quantity": 3.5,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-25"
         }
@@ -23367,6 +23556,62 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750155",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9449034,
+      "packageCount": 1,
+      "name": "Savvy Flower - Charm City Kush - 7g",
+      "brand": "Savvy",
+      "producer": "Freestate Wellness",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 84.0,
+      "unit": "Grams",
+      "strainName": "Charm City Kush",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.08,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.22,
+        "CBN": 0.0,
+        "THCA": 27.04,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.14,
+        "myrcene": 0.35,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.39,
+        "beta-pinene": 0.05,
+        "limonene": 0.45,
+        "linalool": 0.07
+      },
+      "totalTerps": 1.6,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9449034,
+          "label": "1A4030300003A3C000098197",
+          "quantity": 84.0,
+          "packagedDate": "2026-10-30",
+          "expirationDate": "2027-10-30"
+        }
+      ],
+      "price": 65.0,
+      "medPrice": 65.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -23537,6 +23782,122 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4683043",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9449030,
+      "packageCount": 1,
+      "name": "Savvy Flower - Motorbreath - 14g",
+      "brand": "Savvy",
+      "producer": "Freestate Wellness",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 168.0,
+      "unit": "Grams",
+      "strainName": "Motorbreath",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.53,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.54,
+        "CBN": 0.0,
+        "THCA": 30.94,
+        "THCV": 0.18
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.09,
+        "humulene": 0.19,
+        "myrcene": 1.02,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.62,
+        "beta-pinene": 0.09,
+        "limonene": 0.75,
+        "linalool": 0.14,
+        "nerolidol": 0.06
+      },
+      "totalTerps": 3.24,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9449030,
+          "label": "1A4030300003A3C000098195",
+          "quantity": 168.0,
+          "packagedDate": "2026-12-03",
+          "expirationDate": "2027-12-03"
+        }
+      ],
+      "price": 100.0,
+      "medPrice": 100.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9449031,
+      "packageCount": 1,
+      "name": "Savvy Flower - Orange Pound Cake - 3.5g",
+      "brand": "Savvy",
+      "producer": "Freestate Wellness",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 84.0,
+      "unit": "Grams",
+      "strainName": "Orange Pound Cake",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.88,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.15,
+        "CBN": 0.0,
+        "THCA": 26.55,
+        "THCV": 0.16
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.1,
+        "humulene": 0.1,
+        "myrcene": 1.6,
+        "alpha-pinene": 0.28,
+        "caryophyllene": 0.34,
+        "beta-pinene": 0.13,
+        "ocimene": 0.04,
+        "limonene": 0.35,
+        "linalool": 0.2
+      },
+      "totalTerps": 3.35,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9449031,
+          "label": "1A4030300003A3C000098196",
+          "quantity": 84.0,
+          "packagedDate": "2026-12-03",
+          "expirationDate": "2027-12-03"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -23952,6 +24313,63 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4208182",
       "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9449027,
+      "packageCount": 1,
+      "name": "(the) Essence Js - GMO Jungle Cake - 2.5g 5pk",
+      "brand": null,
+      "producer": "Freestate Wellness",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "GMO Jungle Cake",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.09,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.18,
+        "CBGA": 0.8,
+        "CBN": 0.0,
+        "THCA": 31.03,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.13,
+        "myrcene": 1.22,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.44,
+        "beta-pinene": 0.09,
+        "limonene": 0.75,
+        "linalool": 0.2
+      },
+      "totalTerps": 3.24,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9449027,
+          "label": "1A4030300003A3C000098192",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-01",
+          "expirationDate": "2027-12-01"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": 24.5,
+      "medSalePrice": 24.5,
+      "deal": "Tokin Tuesday! 30% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
     },
     {
       "id": 8490482,
@@ -27472,6 +27890,122 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9449028,
+      "packageCount": 1,
+      "name": "Long Lifts - Banana Muffins - 1g",
+      "brand": null,
+      "producer": "Freestate Wellness",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "Banana Muffins",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 26.97,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.57,
+        "CBN": 0.0,
+        "THCA": 29.43,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.09,
+        "myrcene": 1.07,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.34,
+        "beta-pinene": 0.03,
+        "limonene": 0.16,
+        "linalool": 0.08
+      },
+      "totalTerps": 1.88,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9449028,
+          "label": "1A4030300003A3C000098193",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-13",
+          "expirationDate": "2027-11-13"
+        }
+      ],
+      "price": 15.0,
+      "medPrice": 15.0,
+      "salePrice": 10.5,
+      "medSalePrice": 10.5,
+      "deal": "Tokin Tuesday! 30% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9449149,
+      "packageCount": 1,
+      "name": "Long Lifts - Yum Yum - 1g",
+      "brand": null,
+      "producer": "Freestate Wellness",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "Yum Yum",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.37,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 2.44,
+        "CBN": 0.0,
+        "THCA": 25.26,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.05,
+        "myrcene": 0.44,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.19,
+        "beta-pinene": 0.07,
+        "ocimene": 0.39,
+        "limonene": 0.15,
+        "linalool": 0.07,
+        "terpinolene": 0.69
+      },
+      "totalTerps": 2.24,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9449149,
+          "label": "1A4030300003A3C000098194",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-18",
+          "expirationDate": "2027-11-18"
+        }
+      ],
+      "price": 15.0,
+      "medPrice": 15.0,
+      "salePrice": 10.5,
+      "medSalePrice": 10.5,
+      "deal": "Tokin Tuesday! 30% OFF all Pre-Rolls",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9245232,
       "packageCount": 1,
       "name": "Long Lifts Diamond Infused - Motorbreath - 1g",
@@ -29098,7 +29632,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Orange Drizzle",
       "strainType": null,
@@ -29131,7 +29665,7 @@
         {
           "id": 9423657,
           "label": "1A40303000000CB000061125",
-          "quantity": 16.0,
+          "quantity": 11.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-04"
         }
@@ -29603,63 +30137,6 @@
       "deal": "Tokin Tuesday! 30% OFF all Pre-Rolls",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4582120",
       "posCategory": "Infused Pre-Roll/Concentrate"
-    },
-    {
-      "id": 9396262,
-      "packageCount": 1,
-      "name": "Rythm 5 Pack (Infused) - Maui Wowie (Sativa Dominant) - 2.5g - Multi",
-      "brand": "Rythm",
-      "producer": "Chesapeake Alternatives",
-      "category": "Pre-Roll",
-      "metrcCategory": "Infused Joints",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Maui Wowie",
-      "strainType": "Sativa",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 49.76,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.48,
-        "CBN": 0.0,
-        "THCA": 55.26,
-        "THCV": 0.29
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.1,
-        "humulene": 0.12,
-        "myrcene": 0.11,
-        "alpha-pinene": 0.03,
-        "caryophyllene": 0.46,
-        "beta-pinene": 0.02,
-        "limonene": 0.07,
-        "linalool": 0.15
-      },
-      "totalTerps": 1.11,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9396262,
-          "label": "1A40303000003EA000281677",
-          "quantity": 1.0,
-          "packagedDate": "2026-12-09",
-          "expirationDate": "2027-10-08"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 9396507,
@@ -32070,7 +32547,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 397.72,
+      "quantity": 390.72,
       "unit": "Grams",
       "strainName": "Chem de la Chem TC",
       "strainType": null,
@@ -32107,7 +32584,7 @@
         {
           "id": 9229964,
           "label": "1A40303000001F5000467396",
-          "quantity": 397.72,
+          "quantity": 390.72,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -32310,7 +32787,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 88.5,
+      "quantity": 85.0,
       "unit": "Grams",
       "strainName": "Peach Crescendo TC",
       "strainType": null,
@@ -32342,7 +32819,7 @@
         {
           "id": 9104971,
           "label": "1A40303000001F5000456191",
-          "quantity": 88.5,
+          "quantity": 85.0,
           "packagedDate": "2026-10-07",
           "expirationDate": null
         }
@@ -32475,6 +32952,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664171",
+      "posCategory": "Lotions & Balms"
+    },
+    {
+      "id": 9447648,
+      "packageCount": 1,
+      "name": "Avexia Bath Soak - Lavender - Infused Product - 170g",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Topical",
+      "metrcCategory": "Infused Non-Edibles",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.062,
+        "CBC": 0.001,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.002,
+        "CBGA": 0.0,
+        "CBN": 0.001,
+        "THCA": 0.0
+      },
+      "dose": {
+        "servingSize": "",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.17,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.34,
+          "CBGA": 0.0,
+          "CBN": 0.17,
+          "THCA": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {
+        "linalool": 0.2
+      },
+      "totalTerps": 0.24,
+      "dominantTerpene": "linalool",
+      "packages": [
+        {
+          "id": 9447648,
+          "label": "1A40303000017D5000118828",
+          "quantity": 12.0,
+          "packagedDate": "2026-08-14",
+          "expirationDate": "2027-08-14"
+        }
+      ],
+      "price": 30.0,
+      "medPrice": 30.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Lotions & Balms"
     },
     {
@@ -40849,7 +41389,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Maui Sunrise",
       "strainType": null,
@@ -40879,7 +41419,7 @@
         {
           "id": 9399253,
           "label": "1A403030000012E000225275",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-10-30"
         }
@@ -42695,7 +43235,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "RO BDTCart OGKush H MD",
       "strainType": null,
@@ -42729,7 +43269,7 @@
         {
           "id": 9350736,
           "label": "1A403030000238D000114155",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-11-30",
           "expirationDate": "2027-10-10"
         }
