@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T20:10:02.932501+00:00",
+  "generated_at": "2026-12-22T20:20:02.342792+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -8362,7 +8362,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8403,7 +8403,7 @@
         {
           "id": 9329814,
           "label": "1A4030300003522000222626",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-06"
         }
@@ -14543,7 +14543,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14568,7 +14568,7 @@
         {
           "id": 9401995,
           "label": "1A4030300003522000230190",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-10"
         }
@@ -20186,7 +20186,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 390.7,
+      "quantity": 389.7,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -20220,7 +20220,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 390.7,
+          "quantity": 389.7,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -23197,63 +23197,6 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
-      "id": 9408751,
-      "packageCount": 1,
-      "name": "SMG - SDG OG - 3.5g",
-      "brand": null,
-      "producer": "Sunmed Growers",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 3.5,
-      "unit": "Grams",
-      "strainName": "SDG OG",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 31.85,
-        "totalCBD": 0.26,
-        "CBDA": 0.05,
-        "CBG": 0.64,
-        "CBN": 0.02,
-        "THCA": 35.45
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.05,
-        "humulene": 0.36,
-        "myrcene": 0.61,
-        "alpha-pinene": 0.06,
-        "caryophyllene": 1.06,
-        "beta-pinene": 0.07,
-        "ocimene": 0.01,
-        "limonene": 0.46,
-        "linalool": 0.19,
-        "terpinolene": 0.01,
-        "nerolidol": 0.02
-      },
-      "totalTerps": 2.99,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9408751,
-          "label": "1A40303000001F5000490884",
-          "quantity": 3.5,
-          "packagedDate": "2026-12-11",
-          "expirationDate": "2027-09-21"
-        }
-      ],
-      "price": 45.0,
-      "medPrice": 45.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": "2 Eighths for $50",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664636",
-      "posCategory": "Pre-Packed Flower"
-    },
-    {
       "id": 9432864,
       "packageCount": 1,
       "name": "SMG - Sour Diesel - 3.5g",
@@ -23308,70 +23251,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4516345",
-      "posCategory": "Pre-Packed Flower"
-    },
-    {
-      "id": 9408752,
-      "packageCount": 1,
-      "name": "SMG - Sunshine #4 - 3.5g",
-      "brand": null,
-      "producer": "Sunmed Growers",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 3.5,
-      "unit": "Grams",
-      "strainName": "Sunshine #4",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 33.14,
-        "totalCBD": 0.34,
-        "CBC": 0.04,
-        "CBDA": 0.09,
-        "CBDV": 0.01,
-        "CBG": 0.21,
-        "CBGA": 0.71,
-        "CBN": 0.0,
-        "THCA": 35.86,
-        "THCV": 0.15
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.08,
-        "humulene": 0.13,
-        "myrcene": 0.55,
-        "alpha-pinene": 0.07,
-        "caryophyllene": 0.37,
-        "eudesmol": 0.01,
-        "beta-pinene": 0.12,
-        "camphene": 0.02,
-        "caryophyllene-oxide": 0.01,
-        "ocimene": 0.06,
-        "limonene": 0.58,
-        "linalool": 0.12,
-        "terpinolene": 0.01,
-        "nerolidol": 0.02
-      },
-      "totalTerps": 2.19,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9408752,
-          "label": "1A40303000001F5000490885",
-          "quantity": 3.5,
-          "packagedDate": "2026-12-11",
-          "expirationDate": "2027-11-25"
-        }
-      ],
-      "price": 45.0,
-      "medPrice": 45.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": "2 Eighths for $50",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4498502",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -35300,7 +35179,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Bloom Forbidden Fruit Classic Surf AIO",
       "strainType": null,
@@ -35335,7 +35214,7 @@
         {
           "id": 9347774,
           "label": "1A40303000007D1000112474",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-30",
           "expirationDate": "2027-09-17"
         }
@@ -37745,7 +37624,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "GMO x Skywalker OG",
       "strainType": null,
@@ -37778,7 +37657,7 @@
         {
           "id": 9382038,
           "label": "1A40303000001F5000488003",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-05-18"
         }
@@ -41502,7 +41381,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "Durban Poison",
       "strainType": null,
@@ -41536,7 +41415,7 @@
         {
           "id": 9138903,
           "label": "1A403030000283D000058455",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-10-15",
           "expirationDate": "2027-08-21"
         }
