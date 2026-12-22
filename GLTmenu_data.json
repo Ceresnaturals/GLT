@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:00:02.800743+00:00",
+  "generated_at": "2026-12-22T18:10:02.182989+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -2361,7 +2361,7 @@
       "category": "Concentrate",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 15.0,
       "unit": "Each",
@@ -3501,7 +3501,7 @@
       "category": "Concentrate",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 7.0,
       "unit": "Each",
@@ -7657,7 +7657,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7696,7 +7696,7 @@
         {
           "id": 9329482,
           "label": "1A4030300003522000222624",
-          "quantity": 19.0,
+          "quantity": 15.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-03"
         }
@@ -8417,71 +8417,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9262561,
-      "packageCount": 1,
-      "name": "Betty's Eddies Tropical Smoothie Fruit Chews-10mg-2",
-      "brand": "Betty's Eddies",
-      "producer": "Kind Therapeutics USA",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.137,
-        "totalCBD": 0.437,
-        "CBC": 0.002,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.004,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1",
-        "totalThcMg": 20.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 31.027,
-          "CBC": 0.142,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.284,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9262561,
-          "label": "1A4030300003522000224784",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-11",
-          "expirationDate": "2027-10-29"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
-    },
-    {
       "id": 9190781,
       "packageCount": 1,
       "name": "Betty's Eddies Tropical Smoothie Fruit Chews-40mg-10",
@@ -8557,7 +8492,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8596,7 +8531,7 @@
         {
           "id": 9262557,
           "label": "1A4030300003522000224780",
-          "quantity": 9.0,
+          "quantity": 5.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-30"
         }
@@ -20125,7 +20060,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 408.2,
+      "quantity": 401.2,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -20159,7 +20094,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 408.2,
+          "quantity": 401.2,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -30247,7 +30182,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Golden Pineapple",
       "strainType": null,
@@ -30280,7 +30215,7 @@
         {
           "id": 9408753,
           "label": "1A40303000001F5000490887",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-10-08"
         }
@@ -37028,7 +36963,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Fantasy Melonz x Durban Z",
       "strainType": "Hybrid",
@@ -37064,7 +36999,7 @@
         {
           "id": 9271376,
           "label": "1A40303000003EA000294822",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-09-18"
         }
