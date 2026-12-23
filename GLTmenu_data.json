@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T19:30:02.573633+00:00",
+  "generated_at": "2026-12-23T19:40:03.629068+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -6235,7 +6235,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6276,7 +6276,7 @@
         {
           "id": 9331060,
           "label": "1A40303000001F5000482489",
-          "quantity": 11.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-12"
         }
@@ -8326,7 +8326,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8367,7 +8367,7 @@
         {
           "id": 9339883,
           "label": "1A403030000012D000286614",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-27"
         }
@@ -11884,7 +11884,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11923,7 +11923,7 @@
         {
           "id": 9411228,
           "label": "1A40303000017D5000116906",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-09-25",
           "expirationDate": "2027-09-25"
         }
@@ -12699,6 +12699,69 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9454900,
+      "packageCount": 1,
+      "name": "Fade Co | Pretzels | Distillate | Sweet & Savory - 5mg - 15pk",
+      "brand": "Fade Co",
+      "producer": "Seven Points Agro-Therapeutics",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.172,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.005,
+        "CBGA": 0.0,
+        "CBN": 0.007,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1",
+        "totalThcMg": 75.0,
+        "thcMgPerServing": 5.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.15,
+          "CBGA": 0.0,
+          "CBN": 0.21,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9454900,
+          "label": "1A4030300004845000060336",
+          "quantity": 20.0,
+          "packagedDate": "2026-10-21",
+          "expirationDate": "2027-10-21"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9381862,
       "packageCount": 1,
       "name": "HiColor Dream Gummies Blackberry 1:1|Edible Product|10mg|10ct",
@@ -12969,7 +13032,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13010,7 +13073,7 @@
         {
           "id": 9381962,
           "label": "1A4030300002009000123725",
-          "quantity": 18.0,
+          "quantity": 17.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-05-11"
         }
@@ -15274,7 +15337,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15315,7 +15378,7 @@
         {
           "id": 9099992,
           "label": "1A40303000003EA000261643",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-10-07",
           "expirationDate": "2027-09-09"
         }
@@ -16668,7 +16731,7 @@
         "Sales Floor",
         "Vault"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16716,7 +16779,7 @@
         {
           "id": 9168816,
           "label": "1A40303000001F5000462142",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-09-28"
         }
@@ -17632,7 +17695,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -17673,7 +17736,7 @@
         {
           "id": 9097607,
           "label": "1A4030300002199000066029",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-06-08",
           "expirationDate": "2027-06-08"
         }
@@ -19189,6 +19252,64 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9454987,
+      "packageCount": 1,
+      "name": "Fade Co Packaged Flower (Cadillac Rainbows)^ - Usable - 3.5g",
+      "brand": "Fade Co",
+      "producer": "Seven Points Agro-Therapeutics",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 112.0,
+      "unit": "Grams",
+      "strainName": "Cadillac Rainbows",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.42,
+        "totalCBD": 0.06,
+        "CBC": 0.0,
+        "CBDA": 0.07,
+        "CBDV": 0.0,
+        "CBG": 0.09,
+        "CBGA": 1.38,
+        "CBN": 0.0,
+        "THCA": 33.13,
+        "THCV": 0.09
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.1,
+        "myrcene": 0.5,
+        "alpha-pinene": 0.11,
+        "caryophyllene": 0.28,
+        "beta-pinene": 0.13,
+        "limonene": 0.85,
+        "linalool": 0.18,
+        "terpinolene": 0.03
+      },
+      "totalTerps": 2.39,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9454987,
+          "label": "1A4030300004845000060332",
+          "quantity": 112.0,
+          "packagedDate": "2026-10-07",
+          "expirationDate": "2027-10-07"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9383870,
       "packageCount": 1,
       "name": "Fade Co Packaged Flower (Grape Gas) - Usable - 7g",
@@ -19244,6 +19365,68 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4749574",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9454988,
+      "packageCount": 1,
+      "name": "Fade Co Packaged Flower (Super Boof) - 3.5g",
+      "brand": "Fade Co",
+      "producer": "Seven Points Agro-Therapeutics",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 112.0,
+      "unit": "Grams",
+      "strainName": "Super Boof",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.65,
+        "totalCBD": 0.06,
+        "CBC": 0.0,
+        "CBDA": 0.07,
+        "CBDV": 0.0,
+        "CBG": 0.14,
+        "CBGA": 0.56,
+        "CBN": 0.0,
+        "THCA": 31.5,
+        "THCV": 0.17
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.21,
+        "myrcene": 0.84,
+        "alpha-pinene": 0.11,
+        "caryophyllene": 0.44,
+        "beta-pinene": 0.16,
+        "borneol": 0.02,
+        "camphene": 0.03,
+        "fenchol": 0.1,
+        "limonene": 0.99,
+        "linalool": 0.01,
+        "terpineol": 0.07,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 3.0,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9454988,
+          "label": "1A4030300004845000060333",
+          "quantity": 112.0,
+          "packagedDate": "2026-12-08",
+          "expirationDate": "2027-12-08"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -20698,6 +20881,67 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9454897,
+      "packageCount": 1,
+      "name": "Just Flower Packaged Flower (Juice On Da Moon #5) - 4g",
+      "brand": null,
+      "producer": "Seven Points Agro-Therapeutics",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 128.0,
+      "unit": "Grams",
+      "strainName": "Juice On Da Moon",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 26.68,
+        "totalCBD": 0.04,
+        "CBC": 0.0,
+        "CBDA": 0.05,
+        "CBDV": 0.0,
+        "CBG": 0.05,
+        "CBGA": 0.95,
+        "CBN": 0.0,
+        "THCA": 29.76,
+        "THCV": 0.14
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.23,
+        "myrcene": 0.4,
+        "alpha-pinene": 0.09,
+        "caryophyllene": 0.51,
+        "beta-pinene": 0.11,
+        "camphene": 0.02,
+        "fenchol": 0.05,
+        "limonene": 0.79,
+        "linalool": 0.37,
+        "terpineol": 0.04,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 2.68,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9454897,
+          "label": "1A4030300004845000060334",
+          "quantity": 128.0,
+          "packagedDate": "2026-12-10",
+          "expirationDate": "2027-12-10"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9026243,
       "packageCount": 1,
       "name": "Khalifa Kush Flower 3.5g",
@@ -20938,7 +21182,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 112.0,
+      "quantity": 105.0,
       "unit": "Grams",
       "strainName": "Cherry Slushee",
       "strainType": null,
@@ -20970,7 +21214,7 @@
         {
           "id": 9440389,
           "label": "1A403030000025B000099193",
-          "quantity": 112.0,
+          "quantity": 105.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-12-04"
         }
@@ -20994,7 +21238,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 98.0,
+      "quantity": 94.5,
       "unit": "Grams",
       "strainName": "White Iverson",
       "strainType": null,
@@ -21029,7 +21273,7 @@
         {
           "id": 9440579,
           "label": "1A403030000025B000099363",
-          "quantity": 98.0,
+          "quantity": 94.5,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-12"
         }
@@ -24363,7 +24607,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Creamsicle Cookies",
       "strainType": null,
@@ -24398,7 +24642,7 @@
         {
           "id": 8562753,
           "label": "1A403030000283D000055904",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-06-08",
           "expirationDate": "2027-04-30"
         }
@@ -24482,7 +24726,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "Blue zangria 2",
       "strainType": null,
@@ -24517,7 +24761,7 @@
         {
           "id": 9391621,
           "label": "1A40303000000CB000060551",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-20"
         }
@@ -25638,7 +25882,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 39.0,
+      "quantity": 38.0,
       "unit": "Each",
       "strainName": "Fruit Loot 5",
       "strainType": null,
@@ -25671,7 +25915,7 @@
         {
           "id": 9423656,
           "label": "1A40303000000CB000061124",
-          "quantity": 39.0,
+          "quantity": 38.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-11-27"
         }
@@ -26050,7 +26294,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Ice Cream Cake",
       "strainType": null,
@@ -26082,7 +26326,7 @@
         {
           "id": 9391624,
           "label": "1A40303000000CB000060553",
-          "quantity": 12.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-20"
         }
@@ -26514,7 +26758,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -26549,7 +26793,7 @@
         {
           "id": 8952597,
           "label": "1A403030000012D000265618",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-09-03",
           "expirationDate": "2027-06-11"
         }
@@ -29097,7 +29341,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Red Zushi Isolate",
       "strainType": null,
@@ -29131,7 +29375,7 @@
         {
           "id": 9423921,
           "label": "1A4030300000C83000091636",
-          "quantity": 6.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-11-09"
         }
@@ -29328,7 +29572,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Pineapple Express",
       "strainType": "Hybrid",
@@ -29361,7 +29605,7 @@
         {
           "id": 9396507,
           "label": "1A40303000003EA000281678",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-09-03"
         }
@@ -30605,7 +30849,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "SDG OG Duster",
       "strainType": null,
@@ -30642,7 +30886,7 @@
         {
           "id": 9432869,
           "label": "1A40303000001F5000493228",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-09"
         }
@@ -30839,7 +31083,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Sunset Octane",
       "strainType": null,
@@ -30871,7 +31115,7 @@
         {
           "id": 9423658,
           "label": "1A40303000000CB000061126",
-          "quantity": 9.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-11-13"
         }
@@ -31301,7 +31545,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 31.0,
+      "quantity": 29.0,
       "unit": "Each",
       "strainName": "Z Cream",
       "strainType": null,
@@ -31335,7 +31579,7 @@
         {
           "id": 9423659,
           "label": "1A40303000000CB000061127",
-          "quantity": 31.0,
+          "quantity": 29.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-11-27"
         }
