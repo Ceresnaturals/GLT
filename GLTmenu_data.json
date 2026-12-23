@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:40:02.272318+00:00",
+  "generated_at": "2026-12-23T23:50:02.434618+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -11705,7 +11705,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11744,7 +11744,7 @@
         {
           "id": 9245222,
           "label": "1A40303000017D5000112736",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-08-14",
           "expirationDate": "2027-08-14"
         }
@@ -14902,7 +14902,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14943,7 +14943,7 @@
         {
           "id": 9429266,
           "label": "1A40303000003EA000248802",
-          "quantity": 24.0,
+          "quantity": 23.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-21"
         }
@@ -17376,69 +17376,6 @@
       "medSalePrice": 18.75,
       "deal": "Waxy Wednesday! 25% off Kind Tree Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664697",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 9097610,
-      "packageCount": 1,
-      "name": "Wana | Edibles | Soft Lozenges | Quick Italian Lemon Cream Hybrid - 10mg - 10pk",
-      "brand": "Wana",
-      "producer": "HMS Processing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": "Hybrid",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.224,
-        "CBC": 0.002,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.007,
-        "CBGA": 0.0,
-        "CBN": 0.001,
-        "THCA": 0.004,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.09,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.315,
-          "CBGA": 0.0,
-          "CBN": 0.045,
-          "THCA": 0.18,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9097610,
-          "label": "1A4030300002199000066031",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-18",
-          "expirationDate": "2027-09-18"
-        }
-      ],
-      "price": 30.0,
-      "medPrice": 30.0,
-      "salePrice": 22.5,
-      "medSalePrice": 22.5,
-      "deal": "Waxy Wednesday! 25% off Kind Tree Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664699",
       "posCategory": "Edibles"
     },
     {
