@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:30:02.904790+00:00",
+  "generated_at": "2026-12-23T18:40:05.054008+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -2631,7 +2631,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "MD EXT MDBECK 35CS",
       "strainType": null,
@@ -2665,7 +2665,7 @@
         {
           "id": 9404843,
           "label": "1A40303000007D1000116983",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-06"
         }
@@ -2689,7 +2689,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "MD EXT MDFLWD 35CB",
       "strainType": null,
@@ -2723,7 +2723,7 @@
         {
           "id": 9404923,
           "label": "1A40303000007D1000116982",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-19"
         }
@@ -6792,6 +6792,71 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9455968,
+      "packageCount": 1,
+      "name": "Tall- (XO) Juicy Peach - 10mg - 1",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Drink",
+      "metrcCategory": "Infused Liquid Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.003,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 can, 12 fl. oz.",
+        "totalThcMg": 10.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9455968,
+          "label": "1A4030300000C83000096050",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-07"
+        }
+      ],
+      "price": 6.0,
+      "medPrice": 6.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9447649,
       "packageCount": 1,
       "name": "Avexia Microdose Tablets - 1:1 CBD:THC - 2.5mg - 40pc",
@@ -7930,7 +7995,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7969,7 +8034,7 @@
         {
           "id": 9401988,
           "label": "1A4030300003522000230182",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-14"
         }
@@ -9772,7 +9837,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9813,7 +9878,7 @@
         {
           "id": 9030804,
           "label": "1A4030300000C83000082171",
-          "quantity": 23.0,
+          "quantity": 22.0,
           "packagedDate": "2026-09-22",
           "expirationDate": "2027-06-25"
         }
@@ -9824,6 +9889,71 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3686654",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9455886,
+      "packageCount": 1,
+      "name": "Discos - Blackberry Pomegranate - 10mg - 10",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.17,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 each, 10 servings per package",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9455886,
+          "label": "1A4030300000C83000096052",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-09-16"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -9958,6 +10088,55 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9455887,
+      "packageCount": 1,
+      "name": "Discos - Radzberry (v2) - 10mg - 10",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 108.0,
+        "totalCBD": 0.0
+      },
+      "dose": {
+        "servingSize": "1 each, 10 servings per package",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9455887,
+          "label": "1A4030300000C83000096053",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-02"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9076231,
       "packageCount": 1,
       "name": "Discos - Sour Blueberry - 40mg - 10",
@@ -10020,6 +10199,55 @@
       "medSalePrice": 24.0,
       "deal": "40% Off",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4504205",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9455970,
+      "packageCount": 1,
+      "name": "Discos - Sour Kiwi Guava - 10mg - 10",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 102.0,
+        "totalCBD": 0.0
+      },
+      "dose": {
+        "servingSize": "1 each, 10 servings per package",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9455970,
+          "label": "1A4030300000C83000096054",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-27"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -10754,7 +10982,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10795,7 +11023,7 @@
         {
           "id": 9405167,
           "label": "1A403030000012D000292388",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-27"
         }
@@ -11648,7 +11876,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11687,7 +11915,7 @@
         {
           "id": 9411171,
           "label": "1A40303000017D5000116905",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-10-21"
         }
@@ -12534,7 +12762,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12575,7 +12803,7 @@
         {
           "id": 9288585,
           "label": "1A40303000017D5000113956",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-10-16",
           "expirationDate": "2027-10-16"
         }
@@ -14839,7 +15067,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 22.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14880,7 +15108,7 @@
         {
           "id": 9429404,
           "label": "1A40303000003EA000248804",
-          "quantity": 22.0,
+          "quantity": 20.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-28"
         }
@@ -15976,7 +16204,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -16015,7 +16243,7 @@
         {
           "id": 9405174,
           "label": "1A403030000012D000292395",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-02"
         }
@@ -23730,6 +23958,62 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9454101,
+      "packageCount": 1,
+      "name": "92 OG Pre-Roll 2 Pack 1.0g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 50.0,
+      "unit": "Each",
+      "strainName": "'92 OG",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 22.33,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.97,
+        "CBN": 0.0,
+        "THCA": 25.08,
+        "THCV": 0.13
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.08,
+        "myrcene": 0.59,
+        "alpha-pinene": 0.09,
+        "caryophyllene": 0.29,
+        "beta-pinene": 0.13,
+        "limonene": 0.83,
+        "linalool": 0.24
+      },
+      "totalTerps": 2.52,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9454101,
+          "label": "1A40303000000CB000061468",
+          "quantity": 50.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-12-11"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9019207,
       "packageCount": 1,
       "name": "Admiral Apple Preroll 2.5g (0.5g 5pk)",
@@ -25109,6 +25393,64 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4748202",
       "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9453298,
+      "packageCount": 1,
+      "name": "Deadband 12 Isolate Infused Joint- Concentrate (.5g Joints) 7 Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Deadband Isolate",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 33.49,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.02,
+        "CBN": 0.0,
+        "THCA": 37.25,
+        "THCV": 0.14
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.15,
+        "myrcene": 1.08,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.42,
+        "beta-pinene": 0.04,
+        "ocimene": 0.04,
+        "limonene": 0.27,
+        "linalool": 0.14,
+        "terpinolene": 0.04
+      },
+      "totalTerps": 2.24,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9453298,
+          "label": "1A4030300000C83000091828",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 31.5,
+      "medSalePrice": 31.5,
+      "deal": "Waxy Wednesday! 30% OFF Concentrates",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
       "id": 9117292,
@@ -26638,7 +26980,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 96.0,
+      "quantity": 95.0,
       "unit": "Each",
       "strainName": "Tarroco Kandiez",
       "strainType": null,
@@ -26668,7 +27010,7 @@
         {
           "id": 9437895,
           "label": "1A4030300003201000002069",
-          "quantity": 96.0,
+          "quantity": 95.0,
           "packagedDate": "2026-12-17",
           "expirationDate": "2027-12-03"
         }
@@ -28519,6 +28861,122 @@
       "posCategory": null
     },
     {
+      "id": 9453909,
+      "packageCount": 1,
+      "name": "Orange Drizzle Pre-Roll 7 Pack 3.5g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 40.0,
+      "unit": "Each",
+      "strainName": "Orange Drizzle",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 31.72,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.26,
+        "CBGA": 2.35,
+        "CBN": 0.0,
+        "THCA": 35.89,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.25,
+        "myrcene": 0.28,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 1.03,
+        "beta-pinene": 0.09,
+        "limonene": 0.84,
+        "linalool": 0.36,
+        "nerolidol": 0.09
+      },
+      "totalTerps": 3.17,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9453909,
+          "label": "1A40303000000CB000061469",
+          "quantity": 40.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-12-11"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9453299,
+      "packageCount": 1,
+      "name": "Peach Runtz Isolate Infused Joint- Concentrate (.5g Joints) 7 Pack 3.5g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Peach Runtz Isolate",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 33.09,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.64,
+        "CBN": 0.0,
+        "THCA": 36.31,
+        "THCV": 0.13
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.03,
+        "myrcene": 0.9,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.09,
+        "eudesmol": 0.08,
+        "beta-pinene": 0.03,
+        "ocimene": 0.03,
+        "limonene": 0.2,
+        "linalool": 0.25,
+        "nerolidol": 0.05
+      },
+      "totalTerps": 1.82,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9453299,
+          "label": "1A4030300000C83000091829",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-12-15"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": 31.5,
+      "medSalePrice": 31.5,
+      "deal": "Waxy Wednesday! 30% OFF Concentrates",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 9229956,
       "packageCount": 1,
       "name": "Permanent Marker - Pre Roll Joints - 0.5 gram - 2 Pack",
@@ -28573,6 +29031,120 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4492833",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9453911,
+      "packageCount": 1,
+      "name": "Pineapple Bang 5 Pre-Roll 2 Pack 1.0g",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 50.0,
+      "unit": "Each",
+      "strainName": "Pineapple Bang 5",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.29,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.62,
+        "CBN": 0.0,
+        "THCA": 28.58,
+        "THCV": 0.17
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.13,
+        "myrcene": 0.26,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.52,
+        "beta-pinene": 0.09,
+        "limonene": 0.7,
+        "linalool": 0.41,
+        "nerolidol": 0.12
+      },
+      "totalTerps": 2.47,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9453911,
+          "label": "1A40303000000CB000061470",
+          "quantity": 50.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-12-04"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9454102,
+      "packageCount": 1,
+      "name": "Pineapple Bang 5 Pre-Roll 7 Pack 3.5g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 40.0,
+      "unit": "Each",
+      "strainName": "Pineapple Bang 5",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.29,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.62,
+        "CBN": 0.0,
+        "THCA": 28.58,
+        "THCV": 0.17
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.13,
+        "myrcene": 0.26,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.52,
+        "beta-pinene": 0.09,
+        "limonene": 0.7,
+        "linalool": 0.41,
+        "nerolidol": 0.12
+      },
+      "totalTerps": 2.47,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9454102,
+          "label": "1A40303000000CB000061471",
+          "quantity": 40.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-12-04"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Rolls"
     },
     {
@@ -30374,6 +30946,63 @@
       "deal": "Waxy Wednesday! 30% OFF Concentrates",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4741784",
       "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9454104,
+      "packageCount": 1,
+      "name": "Sunset Octane Pre-Roll 5 Pack 1.75g Multi Pack",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "Sunset Octane",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.94,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.17,
+        "CBGA": 1.13,
+        "CBN": 0.0,
+        "THCA": 29.33,
+        "THCV": 0.11
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.24,
+        "myrcene": 0.33,
+        "alpha-pinene": 0.1,
+        "caryophyllene": 0.87,
+        "beta-pinene": 0.12,
+        "ocimene": 0.03,
+        "limonene": 0.94,
+        "linalool": 0.31
+      },
+      "totalTerps": 3.22,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9454104,
+          "label": "1A40303000000CB000061472",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-11-13"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
     },
     {
       "id": 9423658,
@@ -36753,6 +37382,63 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4749451",
+      "posCategory": "Cartridges"
+    },
+    {
+      "id": 9453300,
+      "packageCount": 1,
+      "name": "GPOG Distillate Vape Cart 1.0mL",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": "GPOG",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 90.088,
+        "totalCBD": 0.224,
+        "CBC": 0.654,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 5.123,
+        "CBGA": 0.0,
+        "CBN": 0.185,
+        "THCA": 0.0,
+        "THCV": 0.469
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.057,
+        "myrcene": 0.068,
+        "caryophyllene": 0.089,
+        "eudesmol": 0.033,
+        "caryophyllene-oxide": 0.047,
+        "limonene": 1.461,
+        "nerolidol": 0.105
+      },
+      "totalTerps": 1.997,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9453300,
+          "label": "1A4030300000C83000091830",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-21",
+          "expirationDate": "2027-12-08"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Cartridges"
     },
     {
@@ -44281,7 +44967,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Water 'Yer\" Melon",
       "strainType": null,
@@ -44312,7 +44998,7 @@
         {
           "id": 9431109,
           "label": "1A403030000012E000227278",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-20"
         }
