@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T22:00:02.816456+00:00",
+  "generated_at": "2026-12-23T22:10:03.206380+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -2343,7 +2343,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "White Inferno",
       "strainType": null,
@@ -2375,7 +2375,7 @@
         {
           "id": 9236760,
           "label": "1A4030300002199000070679",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-10-14",
           "expirationDate": "2027-10-14"
         }
@@ -7371,7 +7371,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7410,7 +7410,7 @@
         {
           "id": 9402215,
           "label": "1A4030300003522000230181",
-          "quantity": 12.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-02"
         }
@@ -14210,7 +14210,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14235,7 +14235,7 @@
         {
           "id": 9401994,
           "label": "1A4030300003522000230189",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-17"
         }
@@ -15688,72 +15688,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9229957,
-      "packageCount": 1,
-      "name": "Oria - High Dose Pink Pineapple Yuzu Gummies - 40mg - 10Pcs",
-      "brand": null,
-      "producer": "SunMed Growers",
-      "category": "Edible",
-      "metrcCategory": "Exempt Edible Product (Medical Only)",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.89,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.03,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 Piece",
-        "totalThcMg": 400.0,
-        "thcMgPerServing": 40.0,
-        "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 1.236,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9229957,
-          "label": "1A40303000001F5000467387",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-04",
-          "expirationDate": "2027-01-12"
-        }
-      ],
-      "pick": 5,
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
-    },
-    {
       "id": 9305042,
       "packageCount": 1,
       "name": "Oria - High Dose Raspberry Tangerine Gummies - 40mg - 10Pcs",
@@ -16677,7 +16611,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16702,7 +16636,7 @@
         {
           "id": 9408652,
           "label": "1A40303000001F5000490902",
-          "quantity": 8.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-09"
         }
@@ -19252,7 +19186,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 112.0,
+      "quantity": 108.5,
       "unit": "Grams",
       "strainName": "Super Boof",
       "strainType": null,
@@ -19290,7 +19224,7 @@
         {
           "id": 9454988,
           "label": "1A4030300004845000060333",
-          "quantity": 112.0,
+          "quantity": 108.5,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-12-08"
         }
@@ -19551,7 +19485,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 266.7,
+      "quantity": 263.2,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -19585,7 +19519,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 266.7,
+          "quantity": 263.2,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -19841,7 +19775,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Grams",
       "strainName": "59 GOAT PISS",
       "strainType": null,
@@ -19874,7 +19808,7 @@
         {
           "id": 9121684,
           "label": "1A40303000039D1000086418",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-12",
           "expirationDate": "2027-08-07"
         }
@@ -23270,7 +23204,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 84.0,
+      "quantity": 70.0,
       "unit": "Grams",
       "strainName": "Motorbreath",
       "strainType": null,
@@ -23304,7 +23238,7 @@
         {
           "id": 9449030,
           "label": "1A4030300003A3C000098195",
-          "quantity": 84.0,
+          "quantity": 70.0,
           "packagedDate": "2026-12-03",
           "expirationDate": "2027-12-03"
         }
@@ -25005,7 +24939,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Grams",
       "strainName": "Fuji",
       "strainType": null,
@@ -25038,7 +24972,7 @@
         {
           "id": 9405175,
           "label": "1A403030000012D000292396",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-22"
         }
@@ -25236,7 +25170,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 35.0,
+      "quantity": 34.0,
       "unit": "Each",
       "strainName": "Dark Rainbow",
       "strainType": null,
@@ -25269,7 +25203,7 @@
         {
           "id": 9115788,
           "label": "1A40303000000C9000175122",
-          "quantity": 35.0,
+          "quantity": 34.0,
           "packagedDate": "2026-10-09",
           "expirationDate": "2027-08-30"
         }
@@ -26346,7 +26280,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Juice Pack 1",
       "strainType": null,
@@ -26380,7 +26314,7 @@
         {
           "id": 9391377,
           "label": "1A40303000000CB000060554",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-23"
         }
@@ -26974,7 +26908,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 37.0,
+      "quantity": 36.0,
       "unit": "Each",
       "strainName": "Cookie Queen",
       "strainType": null,
@@ -27005,7 +26939,7 @@
         {
           "id": 9437892,
           "label": "1A4030300003201000002066",
-          "quantity": 37.0,
+          "quantity": 36.0,
           "packagedDate": "2026-12-17",
           "expirationDate": "2027-12-03"
         }
@@ -27029,7 +26963,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Berry Fritterz",
       "strainType": null,
@@ -27058,7 +26992,7 @@
         {
           "id": 9030313,
           "label": "1A4030300003201000001689",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-09-22",
           "expirationDate": "2027-09-15"
         }
@@ -27550,7 +27484,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 57.0,
+      "quantity": 54.0,
       "unit": "Grams",
       "strainName": "Spritzer",
       "strainType": null,
@@ -27583,7 +27517,7 @@
         {
           "id": 9283610,
           "label": "1A40303000007D1000111707",
-          "quantity": 57.0,
+          "quantity": 54.0,
           "packagedDate": "2026-11-16",
           "expirationDate": "2027-09-27"
         }
@@ -27665,7 +27599,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Grams",
       "strainName": "A5 Wagyu",
       "strainType": null,
@@ -27698,7 +27632,7 @@
         {
           "id": 8888585,
           "label": "1A403030000477D000002581",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-08-03",
           "expirationDate": "2027-05-08"
         }
@@ -31677,7 +31611,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 254.13,
+      "quantity": 247.13,
       "unit": "Grams",
       "strainName": "Murphy'z Law",
       "strainType": null,
@@ -31711,7 +31645,7 @@
         {
           "id": 9225545,
           "label": "1A40303000040D9000006807",
-          "quantity": 254.13,
+          "quantity": 247.13,
           "packagedDate": "2026-11-03",
           "expirationDate": null
         }
@@ -31735,7 +31669,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 138.72,
+      "quantity": 128.22,
       "unit": "Grams",
       "strainName": "Chem de la Chem TC",
       "strainType": null,
@@ -31772,7 +31706,7 @@
         {
           "id": 9229964,
           "label": "1A40303000001F5000467396",
-          "quantity": 138.72,
+          "quantity": 128.22,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -39192,7 +39126,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Super Lemon Cake",
       "strainType": null,
@@ -39225,7 +39159,7 @@
         {
           "id": 9152270,
           "label": "1A4030300003201000001802",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-10-19",
           "expirationDate": "2027-10-15"
         }
