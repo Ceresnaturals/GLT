@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:40:06.332751+00:00",
+  "generated_at": "2026-12-24T16:50:02.930623+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5559,7 +5559,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 23.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5584,7 +5584,7 @@
         {
           "id": 9459546,
           "label": "1A40303000001F5000496389",
-          "quantity": 23.0,
+          "quantity": 20.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-12-15"
         }
@@ -5608,7 +5608,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5633,7 +5633,7 @@
         {
           "id": 9459547,
           "label": "1A40303000001F5000496390",
-          "quantity": 24.0,
+          "quantity": 22.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-12-14"
         }
@@ -5894,7 +5894,7 @@
     },
     {
       "id": 9459548,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "Keef - Pineapple X-Press - 10mg - 1",
       "brand": null,
       "producer": "SunMed Growers",
@@ -5903,7 +5903,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 28.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5928,15 +5928,8 @@
         {
           "id": 9459548,
           "label": "1A40303000001F5000496391",
-          "quantity": 24.0,
+          "quantity": 20.0,
           "packagedDate": "2026-12-22",
-          "expirationDate": "2027-11-04"
-        },
-        {
-          "id": 9408664,
-          "label": "1A40303000001F5000490905",
-          "quantity": 4.0,
-          "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-04"
         }
       ],
@@ -6289,7 +6282,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 25.0,
+      "quantity": 24.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6330,7 +6323,7 @@
         {
           "id": 9331061,
           "label": "1A40303000001F5000482490",
-          "quantity": 24.0,
+          "quantity": 23.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-20"
         },
@@ -11742,71 +11735,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9306937,
-      "packageCount": 1,
-      "name": "Encore Gummies - Strawberry Peach 2:1 CBD:THC - 10mg - 10pc*",
-      "brand": null,
-      "producer": "FGM Processing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.274,
-        "totalCBD": 0.606,
-        "CBC": 0.004,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.017,
-        "CBGA": 0.0,
-        "CBN": 0.017,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 Piece",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 21.21,
-          "CBC": 0.14,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.595,
-          "CBGA": 0.0,
-          "CBN": 0.595,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9306937,
-          "label": "1A40303000017D5000114673",
-          "quantity": 1.0,
-          "packagedDate": "2026-10-01",
-          "expirationDate": "2027-10-01"
-        }
-      ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 18.75,
-      "medSalePrice": 18.75,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664671",
-      "posCategory": "Edibles"
-    },
-    {
       "id": 9245228,
       "packageCount": 1,
       "name": "Encore Gummies - Watermelon - 10mg - 10pc*",
@@ -16881,7 +16809,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16922,7 +16850,7 @@
         {
           "id": 8996081,
           "label": "1A4030300003522000211327",
-          "quantity": 5.0,
+          "quantity": 3.0,
           "packagedDate": "2026-09-15",
           "expirationDate": "2027-07-10"
         }
@@ -17012,7 +16940,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -17053,7 +16981,7 @@
         {
           "id": 9262569,
           "label": "1A4030300003522000224794",
-          "quantity": 9.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-09-25"
         }
@@ -18872,7 +18800,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 185.5,
+      "quantity": 164.5,
       "unit": "Grams",
       "strainName": "Deadband x GC5 #12",
       "strainType": null,
@@ -18906,7 +18834,7 @@
         {
           "id": 9422588,
           "label": "1A40303000000CB000061095",
-          "quantity": 185.5,
+          "quantity": 164.5,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-07"
         }
@@ -19636,7 +19564,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 21.0,
+      "quantity": 17.5,
       "unit": "Grams",
       "strainName": "GLIT",
       "strainType": null,
@@ -19670,7 +19598,7 @@
         {
           "id": 9406550,
           "label": "1A40303000000CD000092236",
-          "quantity": 21.0,
+          "quantity": 17.5,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-05"
         }
@@ -21723,7 +21651,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 130.0,
+      "quantity": 120.0,
       "unit": "Grams",
       "strainName": "Pave",
       "strainType": null,
@@ -21757,7 +21685,7 @@
         {
           "id": 9404924,
           "label": "1A40303000007D1000116984",
-          "quantity": 130.0,
+          "quantity": 120.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-17"
         }
@@ -22425,7 +22353,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 28.0,
+      "quantity": 14.0,
       "unit": "Grams",
       "strainName": "Zsunami",
       "strainType": null,
@@ -22465,7 +22393,7 @@
         {
           "id": 9331489,
           "label": "1A40303000001F5000482495",
-          "quantity": 28.0,
+          "quantity": 14.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-12"
         }
@@ -29495,7 +29423,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 39.0,
+      "quantity": 38.0,
       "unit": "Each",
       "strainName": "Pineapple Bang 5",
       "strainType": null,
@@ -29528,7 +29456,7 @@
         {
           "id": 9454102,
           "label": "1A40303000000CB000061471",
-          "quantity": 39.0,
+          "quantity": 38.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-04"
         }
@@ -43499,7 +43427,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "STR NYC Diesel",
       "strainType": null,
@@ -43532,7 +43460,7 @@
         {
           "id": 9400742,
           "label": "1A403030000012E000225425",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-30"
         }
