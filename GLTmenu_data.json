@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:30:02.420287+00:00",
+  "generated_at": "2026-12-24T16:40:06.332751+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -4170,7 +4170,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Peach RuntZ Cake",
       "strainType": null,
@@ -4207,7 +4207,7 @@
         {
           "id": 9423620,
           "label": "1A4030300000C83000091633",
-          "quantity": 8.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-02"
         }
@@ -5559,7 +5559,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5584,7 +5584,7 @@
         {
           "id": 9459546,
           "label": "1A40303000001F5000496389",
-          "quantity": 24.0,
+          "quantity": 23.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-12-15"
         }
@@ -5722,7 +5722,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 21.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5763,7 +5763,7 @@
         {
           "id": 9365916,
           "label": "1A40303000001F5000334303",
-          "quantity": 21.0,
+          "quantity": 20.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-10-20"
         }
@@ -5901,8 +5901,7 @@
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor",
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 28.0,
       "unit": "Each",
@@ -6288,8 +6287,7 @@
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor",
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 25.0,
       "unit": "Each",
@@ -8187,6 +8185,69 @@
       "medSalePrice": 17.5,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4208026",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9462563,
+      "packageCount": 1,
+      "name": "Curio Wellness Elderberry Hibiscus 10mg Chews-10mg-10",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.246,
+        "CBC": 0.004,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.009,
+        "CBGA": 0.0,
+        "CBN": 0.008,
+        "THCA": 0.0,
+        "THCV": 0.002
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.16,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.36,
+          "CBGA": 0.0,
+          "CBN": 0.32,
+          "THCA": 0.0,
+          "THCV": 0.08
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9462563,
+          "label": "1A403030000012D000300741",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-29"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -10269,6 +10330,69 @@
       "medSalePrice": 14.0,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664301",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9462559,
+      "packageCount": 1,
+      "name": "Dixie Chocolate 10mg Straight Up Dark-10mg-10",
+      "brand": "Dixie",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.094,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.003,
+        "CBGA": 0.0,
+        "CBN": 0.004,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.3,
+          "CBGA": 0.0,
+          "CBN": 0.4,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9462559,
+          "label": "1A403030000012D000300737",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-06"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -14502,7 +14626,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14543,7 +14667,7 @@
         {
           "id": 9271584,
           "label": "1A40303000003EA000294815",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-09-30"
         }
@@ -14632,7 +14756,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14673,7 +14797,7 @@
         {
           "id": 9396502,
           "label": "1A40303000003EA000281672",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-10-30"
         }
@@ -14762,7 +14886,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14803,7 +14927,7 @@
         {
           "id": 9429266,
           "label": "1A40303000003EA000248802",
-          "quantity": 23.0,
+          "quantity": 22.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-21"
         }
@@ -15691,6 +15815,132 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9462569,
+      "packageCount": 1,
+      "name": "Smokiez Blue Raspberry Indica 30mg Medicated Chews-30mg-10",
+      "brand": "Smokiez",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Exempt Edible Product (Medical Only)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.452,
+        "CBC": 0.004,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.02,
+        "CBGA": 0.0,
+        "CBN": 0.015,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 300.0,
+        "thcMgPerServing": 30.0,
+        "minorsMgPerServing": {
+          "CBC": 0.24,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 1.2,
+          "CBGA": 0.0,
+          "CBN": 0.9,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9462569,
+          "label": "1A403030000012D000300747",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-08"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": 28.0,
+      "medSalePrice": 28.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9462572,
+      "packageCount": 1,
+      "name": "Smokiez Peach Sativa 10mg Medicated Chews-10mg-10",
+      "brand": "Smokiez",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.154,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.005,
+        "CBGA": 0.0,
+        "CBN": 0.006,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.12,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.3,
+          "CBGA": 0.0,
+          "CBN": 0.36,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9462572,
+          "label": "1A403030000012D000300750",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9405169,
       "packageCount": 1,
       "name": "Smokiez Sour Blackberry Indica 10mg Medicated Chews-10mg-10",
@@ -15817,6 +16067,69 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9462561,
+      "packageCount": 1,
+      "name": "Smokiez Sour Watermelon Hybrid 10mg Medicated Chews-10mg-10",
+      "brand": "Smokiez",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.163,
+        "CBC": 0.003,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.003,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.18,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.42,
+          "CBGA": 0.0,
+          "CBN": 0.18,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9462561,
+          "label": "1A403030000012D000300739",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-20"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 8952596,
       "packageCount": 1,
       "name": "Smokiez Tropical Fruit CBD/THC Medicated Chews-10mg-10",
@@ -15880,6 +16193,69 @@
       "medSalePrice": 15.0,
       "deal": "40% Off",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4663972",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9462562,
+      "packageCount": 1,
+      "name": "Smokiez Watermelon Hybrid 10mg Medicated Chews-10mg-10",
+      "brand": "Smokiez",
+      "producer": "Curio Manufacturing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.165,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.007,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.12,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.42,
+          "CBGA": 0.0,
+          "CBN": 0.12,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9462562,
+          "label": "1A403030000012D000300740",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-20"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -16137,7 +16513,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16178,7 +16554,7 @@
         {
           "id": 8919193,
           "label": "1A40303000001F5000423346",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-08-26",
           "expirationDate": "2027-07-16"
         }
@@ -16390,7 +16766,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -16415,7 +16791,7 @@
         {
           "id": 9408652,
           "label": "1A40303000001F5000490902",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-09"
         }
@@ -24836,6 +25212,123 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9462571,
+      "packageCount": 1,
+      "name": "Curio Wellness Brazilian Butt Lift Pre-rolls-Usable-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Grams",
+      "strainName": "Brazilian Butt Lift",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.8,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.41,
+        "CBN": 0.0,
+        "THCA": 29.07,
+        "THCV": 0.13
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.07,
+        "humulene": 0.16,
+        "myrcene": 1.37,
+        "alpha-pinene": 0.44,
+        "caryophyllene": 0.46,
+        "beta-pinene": 0.16,
+        "ocimene": 0.04,
+        "limonene": 0.17,
+        "linalool": 0.13
+      },
+      "totalTerps": 3.08,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9462571,
+          "label": "1A403030000012D000300749",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-11"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": 7.0,
+      "medSalePrice": 7.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9462558,
+      "packageCount": 1,
+      "name": "Curio Wellness CW Black Cherry Gelato Pre-rolls-usable-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Grams",
+      "strainName": "Black Cherry Gelato",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 20.96,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.26,
+        "CBN": 0.0,
+        "THCA": 23.19,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.11,
+        "humulene": 0.25,
+        "myrcene": 0.35,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.97,
+        "beta-pinene": 0.06,
+        "ocimene": 0.03,
+        "limonene": 0.52,
+        "linalool": 0.14,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 2.64,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9462558,
+          "label": "1A403030000012D000300736",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": 7.0,
+      "medSalePrice": 7.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9405175,
       "packageCount": 1,
       "name": "Curio Wellness CW Fuji Pre-rolls-usable-2x0.5g",
@@ -24951,6 +25444,64 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9462568,
+      "packageCount": 1,
+      "name": "Curio Wellness Jack Herer Pre-rolls-Usable-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Grams",
+      "strainName": "Jack Herer",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 22.48,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.93,
+        "CBN": 0.0,
+        "THCA": 25.03,
+        "THCV": 0.11
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.16,
+        "myrcene": 0.23,
+        "alpha-pinene": 0.08,
+        "caryophyllene": 0.45,
+        "beta-pinene": 0.1,
+        "ocimene": 0.46,
+        "limonene": 0.11,
+        "linalool": 0.06,
+        "terpinolene": 1.14
+      },
+      "totalTerps": 2.93,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9462568,
+          "label": "1A403030000012D000300746",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": 7.0,
+      "medSalePrice": 7.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9274616,
       "packageCount": 1,
       "name": "Curio Wellness Oreoz Pre-rolls-Usable-2x0.5g",
@@ -25009,6 +25560,62 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9462565,
+      "packageCount": 1,
+      "name": "Curio Wellness Peach Ozz Pre-rolls-Usable-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Grams",
+      "strainName": "Peach Ozz",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 22.43,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.34,
+        "CBN": 0.0,
+        "THCA": 25.34,
+        "THCV": 0.1
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.07,
+        "myrcene": 0.49,
+        "alpha-pinene": 0.88,
+        "caryophyllene": 0.18,
+        "beta-pinene": 0.28,
+        "limonene": 0.22,
+        "linalool": 0.13
+      },
+      "totalTerps": 2.35,
+      "dominantTerpene": "alpha-pinene",
+      "packages": [
+        {
+          "id": 9462565,
+          "label": "1A403030000012D000300743",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-03"
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": 7.0,
+      "medSalePrice": 7.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9405253,
       "packageCount": 1,
       "name": "Curio Wellness Sleep CBN:THC Infused Pre-rolls-2x0.5g",
@@ -25064,6 +25671,65 @@
       "medSalePrice": 14.0,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750301",
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9462570,
+      "packageCount": 1,
+      "name": "Curio Wellness Thrive Infused Pre-rolls-2x0.5g",
+      "brand": "Curio Wellness",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": "Thrive",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 35.41,
+        "CBC": 0.34,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.74,
+        "CBGA": 0.5,
+        "CBN": 0.17,
+        "THCA": 13.0,
+        "THCV": 0.19
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.09,
+        "myrcene": 0.14,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.36,
+        "beta-pinene": 0.05,
+        "limonene": 0.41,
+        "linalool": 0.1,
+        "terpinolene": 0.08,
+        "nerolidol": 0.1
+      },
+      "totalTerps": 1.68,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9462570,
+          "label": "1A403030000012D000300748",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-08"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 14.0,
+      "medSalePrice": 14.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
@@ -26351,6 +27017,121 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9462566,
+      "packageCount": 1,
+      "name": "Kaviar Hybrid Infused Pre-Roll - 1.5g",
+      "brand": "Kaviar",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Hybrid",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 37.9,
+        "CBC": 0.42,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.88,
+        "CBGA": 0.75,
+        "CBN": 0.22,
+        "THCA": 15.74,
+        "THCV": 0.08
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.09,
+        "humulene": 0.08,
+        "myrcene": 0.14,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.25,
+        "beta-pinene": 0.03,
+        "limonene": 0.29,
+        "linalool": 0.11
+      },
+      "totalTerps": 1.22,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9462566,
+          "label": "1A403030000012D000300744",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-08-26"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 17.5,
+      "medSalePrice": 17.5,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9462564,
+      "packageCount": 1,
+      "name": "Kaviar Indica Infused Pre-Roll - 1.5g",
+      "brand": "Kaviar",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 38.88,
+        "CBC": 0.36,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.89,
+        "CBGA": 0.48,
+        "CBN": 0.29,
+        "THCA": 15.27,
+        "THCV": 0.17
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.11,
+        "myrcene": 0.1,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.4,
+        "beta-pinene": 0.02,
+        "limonene": 0.16,
+        "linalool": 0.14,
+        "terpinolene": 0.01
+      },
+      "totalTerps": 1.2,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9462564,
+          "label": "1A403030000012D000300742",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-08-21"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 17.5,
+      "medSalePrice": 17.5,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 8952597,
       "packageCount": 1,
       "name": "Kaviar Mini Pre-rolls (Hybrid)-5x0.6g",
@@ -26408,6 +27189,63 @@
       "medSalePrice": 35.0,
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4562732",
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9462567,
+      "packageCount": 1,
+      "name": "Kaviar Mini Pre-rolls (Indica)-5x0.6g",
+      "brand": "Kaviar",
+      "producer": "Curio Manufacturing",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 30.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 40.44,
+        "CBC": 0.44,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.86,
+        "CBGA": 0.68,
+        "CBN": 0.43,
+        "THCA": 16.58,
+        "THCV": 0.14
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.06,
+        "humulene": 0.11,
+        "myrcene": 0.25,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.37,
+        "beta-pinene": 0.02,
+        "limonene": 0.15,
+        "linalool": 0.16
+      },
+      "totalTerps": 1.28,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9462567,
+          "label": "1A403030000012D000300745",
+          "quantity": 30.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-02"
+        }
+      ],
+      "price": 50.0,
+      "medPrice": 50.0,
+      "salePrice": 35.0,
+      "medSalePrice": 35.0,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
@@ -40279,7 +41117,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Pineapple Express",
       "strainType": null,
@@ -40311,7 +41149,7 @@
         {
           "id": 9431642,
           "label": "1A403030000283D000065982",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-08-28"
         }
@@ -40555,6 +41393,62 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4697199",
       "posCategory": "Cartridges"
+    },
+    {
+      "id": 9462560,
+      "packageCount": 1,
+      "name": "Mfused TWISTED Super Fog Jefe Plus- Swirly Temple 1g Disposable-1g",
+      "brand": null,
+      "producer": "Curio Manufacturing",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "Mfused TWISTED Super Fog Jefe Swirly Temple",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 81.29,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 1.68,
+        "CBGA": 0.0,
+        "CBN": 0.63,
+        "THCA": 1.03,
+        "THCV": 0.5
+      },
+      "dose": null,
+      "terpenes": {
+        "myrcene": 0.36,
+        "alpha-pinene": 0.24,
+        "caryophyllene": 0.27,
+        "beta-pinene": 0.53,
+        "limonene": 5.96,
+        "terpinolene": 0.42,
+        "nerolidol": 0.12
+      },
+      "totalTerps": 9.24,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9462560,
+          "label": "1A403030000012D000300738",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-02"
+        }
+      ],
+      "price": 55.0,
+      "medPrice": 55.0,
+      "salePrice": 38.5,
+      "medSalePrice": 38.5,
+      "deal": "Therapeutic Thursday! 30% off Curio Brands",
+      "orderUrl": null,
+      "posCategory": "Disposables"
     },
     {
       "id": 9066604,
