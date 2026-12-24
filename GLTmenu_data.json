@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T20:20:02.598814+00:00",
+  "generated_at": "2026-12-24T20:30:03.813547+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5777,7 +5777,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5802,7 +5802,7 @@
         {
           "id": 9459548,
           "label": "1A40303000001F5000496391",
-          "quantity": 20.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-04"
         }
@@ -5826,7 +5826,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5851,7 +5851,7 @@
         {
           "id": 9435808,
           "label": "1A40303000001F5000493922",
-          "quantity": 16.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-17",
           "expirationDate": "2027-11-10"
         }
@@ -5926,7 +5926,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5951,7 +5951,7 @@
         {
           "id": 9459549,
           "label": "1A40303000001F5000496392",
-          "quantity": 14.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-18"
         }
@@ -5963,71 +5963,6 @@
       "deal": "Christmas Eve 30% OFF storewide!",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4704527",
       "posCategory": "Edibles"
-    },
-    {
-      "id": 9331060,
-      "packageCount": 1,
-      "name": "Sunnies Mocktail No. 2 Bright Grapefruit -10mg -1",
-      "brand": "Sunnies",
-      "producer": "SunMed Growers",
-      "category": "Drink",
-      "metrcCategory": "Infused Liquid Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 3.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.003,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 Can",
-        "totalThcMg": 10.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9331060,
-          "label": "1A40303000001F5000482489",
-          "quantity": 3.0,
-          "packagedDate": "2026-11-24",
-          "expirationDate": "2027-10-12"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 9408665,
@@ -6091,7 +6026,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6132,7 +6067,7 @@
         {
           "id": 9435809,
           "label": "1A40303000001F5000493923",
-          "quantity": 14.0,
+          "quantity": 3.0,
           "packagedDate": "2026-12-17",
           "expirationDate": "2027-10-14"
         }
@@ -6147,7 +6082,7 @@
     },
     {
       "id": 9331061,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "Sunnies Socials -Watermelon Sparkling Water -10mg -1",
       "brand": "Sunnies",
       "producer": "SunMed Growers",
@@ -6156,7 +6091,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 23.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6197,16 +6132,9 @@
         {
           "id": 9331061,
           "label": "1A40303000001F5000482490",
-          "quantity": 22.0,
+          "quantity": 17.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-20"
-        },
-        {
-          "id": 9304491,
-          "label": "1A40303000001F5000475043",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-18",
-          "expirationDate": "2027-09-20"
         }
       ],
       "price": 6.0,
@@ -9388,7 +9316,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 23.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9413,7 +9341,7 @@
         {
           "id": 9455970,
           "label": "1A4030300000C83000096054",
-          "quantity": 23.0,
+          "quantity": 21.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-10-27"
         }
@@ -18117,7 +18045,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 150.5,
+      "quantity": 143.5,
       "unit": "Grams",
       "strainName": "Deadband x GC5 #12",
       "strainType": null,
@@ -18151,7 +18079,7 @@
         {
           "id": 9422588,
           "label": "1A40303000000CB000061095",
-          "quantity": 150.5,
+          "quantity": 143.5,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-07"
         }
@@ -19408,7 +19336,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 73.5,
+      "quantity": 70.0,
       "unit": "Grams",
       "strainName": "Icy Grapes",
       "strainType": null,
@@ -19443,7 +19371,7 @@
         {
           "id": 9430147,
           "label": "1A4030300000192000050700",
-          "quantity": 73.5,
+          "quantity": 70.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-28"
         }
@@ -20389,7 +20317,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 31.5,
+      "quantity": 24.5,
       "unit": "Grams",
       "strainName": "White Iverson",
       "strainType": null,
@@ -20424,7 +20352,7 @@
         {
           "id": 9440579,
           "label": "1A403030000025B000099363",
-          "quantity": 31.5,
+          "quantity": 24.5,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-12"
         }
@@ -20506,7 +20434,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 185.5,
+      "quantity": 182.0,
       "unit": "Grams",
       "strainName": "La Kush Cake",
       "strainType": null,
@@ -20539,7 +20467,7 @@
         {
           "id": 9187196,
           "label": "1A40303000000C9000177644",
-          "quantity": 185.5,
+          "quantity": 182.0,
           "packagedDate": "2026-10-27",
           "expirationDate": "2027-10-10"
         }
@@ -21611,7 +21539,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 84.0,
+      "quantity": 80.5,
       "unit": "Grams",
       "strainName": "Rainbow Push Pop #4",
       "strainType": null,
@@ -21644,7 +21572,7 @@
         {
           "id": 9423626,
           "label": "1A40303000000CB000061119",
-          "quantity": 84.0,
+          "quantity": 80.5,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-04"
         }
@@ -24578,7 +24506,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "Deadband Isolate",
       "strainType": null,
@@ -24612,7 +24540,7 @@
         {
           "id": 9453298,
           "label": "1A4030300000C83000091828",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-11-09"
         }
@@ -28041,7 +27969,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 20.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "Peach Runtz Isolate",
       "strainType": null,
@@ -28076,7 +28004,7 @@
         {
           "id": 9453299,
           "label": "1A4030300000C83000091829",
-          "quantity": 20.0,
+          "quantity": 18.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-15"
         }
@@ -28214,7 +28142,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 32.0,
+      "quantity": 30.0,
       "unit": "Each",
       "strainName": "Pineapple Bang 5",
       "strainType": null,
@@ -28247,7 +28175,7 @@
         {
           "id": 9454102,
           "label": "1A40303000000CB000061471",
-          "quantity": 32.0,
+          "quantity": 30.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-04"
         }
@@ -30246,62 +30174,6 @@
       "posCategory": "Pre-Rolls"
     },
     {
-      "id": 9423658,
-      "packageCount": 1,
-      "name": "Sunset Octane Pre-Roll 7 Pack 3.5g Multi Pack",
-      "brand": null,
-      "producer": "Evermore Cannabis",
-      "category": "Pre-Roll",
-      "metrcCategory": "Raw Prerolls",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": "Sunset Octane",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 24.47,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.15,
-        "CBGA": 1.02,
-        "CBN": 0.0,
-        "THCA": 27.66,
-        "THCV": 0.1
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.18,
-        "myrcene": 0.25,
-        "alpha-pinene": 0.08,
-        "caryophyllene": 0.65,
-        "beta-pinene": 0.1,
-        "limonene": 0.69,
-        "linalool": 0.25
-      },
-      "totalTerps": 2.44,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9423658,
-          "label": "1A40303000000CB000061126",
-          "quantity": 2.0,
-          "packagedDate": "2026-12-15",
-          "expirationDate": "2027-11-13"
-        }
-      ],
-      "price": 35.0,
-      "medPrice": 35.0,
-      "salePrice": 24.5,
-      "medSalePrice": 24.5,
-      "deal": "Christmas Eve 30% OFF storewide!",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4491529",
-      "posCategory": "Pre-Rolls"
-    },
-    {
       "id": 9331702,
       "packageCount": 1,
       "name": "Sunshine #4 Diamond Duster IPRJ 1.0g/1000mg",
@@ -31323,7 +31195,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 98.0,
+      "quantity": 84.0,
       "unit": "Grams",
       "strainName": "Sneaky Linx",
       "strainType": null,
@@ -31363,7 +31235,7 @@
         {
           "id": 9338250,
           "label": "1A403030000012E000215247",
-          "quantity": 98.0,
+          "quantity": 84.0,
           "packagedDate": "2026-11-25",
           "expirationDate": null
         }
@@ -34369,7 +34241,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Bomb Popz",
       "strainType": null,
@@ -34399,7 +34271,7 @@
         {
           "id": 9431108,
           "label": "1A403030000012E000227277",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-16"
         }
@@ -35405,64 +35277,6 @@
       "deal": "Therapeutic Thursday! 30% off Curio Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4733325",
       "posCategory": "Cartridges"
-    },
-    {
-      "id": 9013420,
-      "packageCount": 1,
-      "name": "Curio Wellness Lemon Haze Vape - 1.0g",
-      "brand": "Curio Wellness",
-      "producer": "Curio Manufacturing",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Lemon Haze",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 76.97,
-        "CBC": 1.42,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 2.81,
-        "CBGA": 0.0,
-        "CBN": 3.18,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.13,
-        "humulene": 1.13,
-        "myrcene": 0.91,
-        "alpha-pinene": 0.13,
-        "caryophyllene": 4.85,
-        "beta-pinene": 0.08,
-        "ocimene": 0.65,
-        "limonene": 0.36,
-        "terpinolene": 2.47
-      },
-      "totalTerps": 10.71,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9013420,
-          "label": "1A403030000012D000267206",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-17",
-          "expirationDate": "2027-07-22"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 9310671,
@@ -43896,7 +43710,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Watermelon",
       "strainType": "Hybrid",
@@ -43930,7 +43744,7 @@
         {
           "id": 8485374,
           "label": "1A40303000003EA000181124",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-05-20",
           "expirationDate": "2027-03-16"
         }
