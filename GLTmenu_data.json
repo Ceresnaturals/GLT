@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T15:30:03.688646+00:00",
+  "generated_at": "2026-12-24T15:40:13.770598+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -9085,7 +9085,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9124,7 +9124,7 @@
         {
           "id": 9079418,
           "label": "1A403030000012D000272425",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-10-01",
           "expirationDate": "2027-07-27"
         }
@@ -10728,7 +10728,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10769,7 +10769,7 @@
         {
           "id": 9405167,
           "label": "1A403030000012D000292388",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-27"
         }
@@ -11049,7 +11049,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -11088,7 +11088,7 @@
         {
           "id": 9310865,
           "label": "1A403030000012D000285728",
-          "quantity": 3.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-10-13"
         }
@@ -11622,7 +11622,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11661,7 +11661,7 @@
         {
           "id": 9411171,
           "label": "1A40303000017D5000116905",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-10-21"
         }
@@ -11748,7 +11748,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11787,7 +11787,7 @@
         {
           "id": 9411228,
           "label": "1A40303000017D5000116906",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-09-25",
           "expirationDate": "2027-09-25"
         }
@@ -16324,6 +16324,55 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9457679,
+      "packageCount": 1,
+      "name": "Sunnies - Juicy Pear Nano Gummies - 10mg - 10Pcs",
+      "brand": "Sunnies",
+      "producer": "SunMed Growers",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 108.0,
+        "totalCBD": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9457679,
+          "label": "1A40303000001F5000496230",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 15.0,
+      "medPrice": 15.0,
+      "salePrice": 11.25,
+      "medSalePrice": 11.25,
+      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 8919193,
       "packageCount": 1,
       "name": "Sunnies - Purple Punch - Grape Live Resin Gummies - 10mg - 10Pcs",
@@ -16452,6 +16501,55 @@
       "medSalePrice": 18.75,
       "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4509948",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9457680,
+      "packageCount": 1,
+      "name": "Sunnies - SUNSET Mixed Berry Gummies - 5mg THC/25mg CBN/25mg CBD - 5mg - 20Pcs",
+      "brand": "Sunnies",
+      "producer": "SunMed Growers",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 20.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 104.0,
+        "totalCBD": 504.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 5.0,
+        "minorsMgPerServing": {
+          "totalCBD": 20160.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9457680,
+          "label": "1A40303000001F5000496231",
+          "quantity": 20.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-24"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 18.75,
+      "medSalePrice": 18.75,
+      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -17667,7 +17765,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.5,
+      "quantity": 14.0,
       "unit": "Grams",
       "strainName": "Afternoon Delight #4",
       "strainType": "Hybrid",
@@ -17705,7 +17803,7 @@
         {
           "id": 9396506,
           "label": "1A40303000003EA000281676",
-          "quantity": 17.5,
+          "quantity": 14.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-11-17"
         }
@@ -18113,64 +18211,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4680277",
-      "posCategory": "Pre-Packed Flower"
-    },
-    {
-      "id": 9308679,
-      "packageCount": 1,
-      "name": "Brownie Scout Pre-Pack (Buds) - Rythm (Indica Dominant) - Usable - 7g",
-      "brand": "Rythm",
-      "producer": "GTI Maryland",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 7.0,
-      "unit": "Grams",
-      "strainName": "Brownie Scout",
-      "strainType": "Indica",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 26.98,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.17,
-        "CBGA": 1.67,
-        "CBN": 0.0,
-        "THCA": 30.51,
-        "THCV": 0.12
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.1,
-        "humulene": 0.16,
-        "myrcene": 0.29,
-        "alpha-pinene": 0.07,
-        "caryophyllene": 0.45,
-        "eudesmol": 0.13,
-        "beta-pinene": 0.1,
-        "limonene": 0.92,
-        "linalool": 0.07
-      },
-      "totalTerps": 2.55,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9308679,
-          "label": "1A40303000003EA000296765",
-          "quantity": 7.0,
-          "packagedDate": "2026-11-19",
-          "expirationDate": "2027-10-27"
-        }
-      ],
-      "price": 90.0,
-      "medPrice": 90.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4614168",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -19349,7 +19389,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 223.7,
+      "quantity": 222.7,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -19383,7 +19423,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 223.7,
+          "quantity": 222.7,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -22190,7 +22230,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Yellow Mermaid Ready to Roll",
       "strainType": null,
@@ -22231,7 +22271,7 @@
         {
           "id": 9408651,
           "label": "1A40303000001F5000490901",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-02"
         }
@@ -22603,6 +22643,125 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9458003,
+      "packageCount": 1,
+      "name": "SMG - Chem de la Chem - 28g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 448.0,
+      "unit": "Grams",
+      "strainName": "Chem de la Chem TC",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.3,
+        "totalCBD": 0.19,
+        "CBC": 0.02,
+        "CBDA": 0.07,
+        "CBDV": 0.01,
+        "CBG": 0.17,
+        "CBGA": 1.25,
+        "CBN": 0.0,
+        "THCA": 32.71,
+        "THCV": 0.15
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.34,
+        "myrcene": 0.5,
+        "alpha-pinene": 0.08,
+        "caryophyllene": 0.74,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.12,
+        "camphene": 0.03,
+        "ocimene": 0.01,
+        "limonene": 0.8,
+        "linalool": 0.09,
+        "terpinolene": 0.03,
+        "nerolidol": 0.02
+      },
+      "totalTerps": 2.9,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9458003,
+          "label": "1A40303000001F5000496220",
+          "quantity": 448.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-11"
+        }
+      ],
+      "price": 200.0,
+      "medPrice": 200.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9457671,
+      "packageCount": 1,
+      "name": "SMG - GMO x Skywalker OG - Pre Ground Bud - 10g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 250.0,
+      "unit": "Grams",
+      "strainName": "GMO x Skywalker OG",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.19,
+        "totalCBD": 0.25,
+        "CBDA": 0.05,
+        "CBG": 0.38,
+        "CBN": 0.03,
+        "THCA": 32.91
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.13,
+        "myrcene": 0.53,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.33,
+        "beta-pinene": 0.06,
+        "ocimene": 0.01,
+        "limonene": 0.38,
+        "linalool": 0.2,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 1.87,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9457671,
+          "label": "1A40303000001F5000496219",
+          "quantity": 250.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-20"
+        }
+      ],
+      "price": 60.0,
+      "medPrice": 60.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9408644,
       "packageCount": 1,
       "name": "SMG - Golden Pineapple - 3.5g",
@@ -22658,6 +22817,63 @@
       "medSalePrice": null,
       "deal": "2 Eighths for $50",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4364606",
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9457670,
+      "packageCount": 1,
+      "name": "SMG - Permanent Marker - 3.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 87.5,
+      "unit": "Grams",
+      "strainName": "Permanent Marker",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.49,
+        "totalCBD": 0.19,
+        "CBDA": 0.06,
+        "CBG": 0.12,
+        "CBN": 0.01,
+        "THCA": 27.2
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.04,
+        "humulene": 0.14,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.13,
+        "caryophyllene": 0.42,
+        "beta-pinene": 0.05,
+        "ocimene": 0.05,
+        "limonene": 0.47,
+        "linalool": 0.25,
+        "terpinolene": 0.02,
+        "nerolidol": 0.02
+      },
+      "totalTerps": 1.84,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9457670,
+          "label": "1A40303000001F5000496217",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-04-20"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -23595,8 +23811,8 @@
       "posCategory": "Pre-Rolls"
     },
     {
-      "id": 9331486,
-      "packageCount": 1,
+      "id": 9458002,
+      "packageCount": 2,
       "name": "Voyager - Pre Pack Bud - 3.5 gram - Plastic Container",
       "brand": null,
       "producer": "Sunmed Growers",
@@ -23605,7 +23821,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 45.5,
+      "quantity": 133.0,
       "unit": "Grams",
       "strainName": "Voyager",
       "strainType": null,
@@ -23635,6 +23851,13 @@
       "totalTerps": 1.39,
       "dominantTerpene": "terpinolene",
       "packages": [
+        {
+          "id": 9458002,
+          "label": "1A40303000001F5000496218",
+          "quantity": 87.5,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-08-03"
+        },
         {
           "id": 9331486,
           "label": "1A40303000001F5000482493",
@@ -29815,6 +30038,68 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9458004,
+      "packageCount": 1,
+      "name": "SMG - Sour Diesel - 0.5g - 5 - multi",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": "Sour Diesel",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 31.02,
+        "totalCBD": 0.27,
+        "CBC": 0.02,
+        "CBDA": 0.08,
+        "CBDV": 0.02,
+        "CBG": 0.3,
+        "CBGA": 1.11,
+        "CBN": 0.0,
+        "THCA": 34.6,
+        "THCV": 0.18
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.04,
+        "humulene": 0.14,
+        "myrcene": 0.75,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.39,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.06,
+        "camphene": 0.02,
+        "ocimene": 0.01,
+        "limonene": 0.32,
+        "linalool": 0.04,
+        "terpinolene": 0.01
+      },
+      "totalTerps": 1.84,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9458004,
+          "label": "1A40303000001F5000496221",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-12-07"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9431214,
       "packageCount": 1,
       "name": "STR \"Growers Series\" Gumbo Limbo #35 - 1 g",
@@ -30353,6 +30638,66 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9457677,
+      "packageCount": 1,
+      "name": "Sunnies - SDG OG Diamond Duster - Infused Joint - 1g",
+      "brand": "Diamond Duster",
+      "producer": "SunMed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "SDG OG Duster",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 41.91,
+        "totalCBD": 0.21,
+        "CBC": 0.01,
+        "CBDA": 0.05,
+        "CBDV": 0.0,
+        "CBG": 0.36,
+        "CBGA": 0.32,
+        "CBN": 0.01,
+        "THCA": 47.16,
+        "THCV": 0.16
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.17,
+        "myrcene": 0.06,
+        "caryophyllene": 0.53,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.01,
+        "caryophyllene-oxide": 0.02,
+        "limonene": 0.09,
+        "linalool": 0.1,
+        "nerolidol": 0.03
+      },
+      "totalTerps": 1.11,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9457677,
+          "label": "1A40303000001F5000496228",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 15.0,
+      "medPrice": 15.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 9432869,
       "packageCount": 1,
       "name": "Sunnies - SDG OG Diamond Duster Infused Pre-Roll - Infused Joints - 0.5g - 5 - multi",
@@ -30411,6 +30756,66 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4628421",
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9457678,
+      "packageCount": 1,
+      "name": "Sunnies - Sour Diesel Diamond Duster - Infused Joint - 1g",
+      "brand": "Diamond Duster",
+      "producer": "SunMed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Sour Diesel Duster",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 35.78,
+        "totalCBD": 0.22,
+        "CBC": 0.02,
+        "CBDA": 0.04,
+        "CBDV": 0.01,
+        "CBG": 0.43,
+        "CBGA": 0.53,
+        "CBN": 0.01,
+        "THCA": 40.08,
+        "THCV": 0.21
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.17,
+        "myrcene": 0.18,
+        "alpha-pinene": 0.01,
+        "caryophyllene": 0.51,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.02,
+        "limonene": 0.09,
+        "linalool": 0.02,
+        "nerolidol": 0.01
+      },
+      "totalTerps": 1.12,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9457678,
+          "label": "1A40303000001F5000496229",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 15.0,
+      "medPrice": 15.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
@@ -31955,69 +32360,6 @@
       "posCategory": "Lotions & Balms"
     },
     {
-      "id": 9288665,
-      "packageCount": 1,
-      "name": "Avexia Lotion - Pain Relief - Infused Product - 60g",
-      "brand": null,
-      "producer": "FGM Processing",
-      "category": "Topical",
-      "metrcCategory": "Infused Non-Edibles",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 3.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.165,
-        "totalCBD": 0.164,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.008,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0
-      },
-      "dose": {
-        "servingSize": "",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 2.0,
-        "minorsMgPerServing": {
-          "totalCBD": 1.968,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.096,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": 1.97,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9288665,
-          "label": "1A40303000017D5000113953",
-          "quantity": 3.0,
-          "packagedDate": "2026-09-17",
-          "expirationDate": "2027-09-17"
-        }
-      ],
-      "price": 35.0,
-      "medPrice": 35.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664172",
-      "posCategory": "Lotions & Balms"
-    },
-    {
       "id": 8996322,
       "packageCount": 1,
       "name": "Cosmec HeadZen Gold Stick Transdermal-Infused Product-125mg",
@@ -33300,6 +33642,65 @@
       "posCategory": "Cartridges"
     },
     {
+      "id": 9458006,
+      "packageCount": 1,
+      "name": "AiroPod Cartridge | Live Resin | Sour Diesel - 1g",
+      "brand": null,
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "Sour Diesel",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 73.01,
+        "totalCBD": 0.163,
+        "CBC": 0.54,
+        "CBDA": 0.06,
+        "CBDV": 0.0,
+        "CBG": 1.37,
+        "CBGA": 1.04,
+        "CBN": 0.1,
+        "THCA": 6.62,
+        "THCV": 0.46
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.02,
+        "humulene": 0.47,
+        "myrcene": 3.2,
+        "alpha-pinene": 0.27,
+        "caryophyllene": 1.07,
+        "beta-pinene": 0.04,
+        "limonene": 1.41,
+        "linalool": 0.15,
+        "terpinolene": 0.04
+      },
+      "totalTerps": 6.98,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9458006,
+          "label": "1A40303000001F5000496224",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-09-29"
+        }
+      ],
+      "price": 60.0,
+      "medPrice": 60.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Cartridges"
+    },
+    {
       "id": 9457674,
       "packageCount": 1,
       "name": "AiroPod Cartridge | Strain | Blue Dream - 0.5g",
@@ -33538,17 +33939,18 @@
       "posCategory": "Disposables"
     },
     {
-      "id": 9432865,
-      "packageCount": 1,
+      "id": 9457672,
+      "packageCount": 2,
       "name": "AiroX Disposable Vaporizer | Artisan | Midnight Moon - 2g",
       "brand": null,
       "producer": "SunMed Growers",
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 5.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": "AiroX Vaporizer",
       "strainType": null,
@@ -33579,6 +33981,13 @@
       "dominantTerpene": "limonene",
       "packages": [
         {
+          "id": 9457672,
+          "label": "1A40303000001F5000496222",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-12"
+        },
+        {
           "id": 9432865,
           "label": "1A40303000001F5000493224",
           "quantity": 5.0,
@@ -33592,6 +34001,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4578553",
+      "posCategory": "Disposables"
+    },
+    {
+      "id": 9457673,
+      "packageCount": 1,
+      "name": "AiroX Disposable Vaporizer | Liquid Diamonds | SDG OG - 2g",
+      "brand": null,
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "AiroX Vaporizer",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 84.69,
+        "totalCBD": 0.254,
+        "CBC": 0.69,
+        "CBDA": 0.05,
+        "CBDV": 0.0,
+        "CBG": 2.45,
+        "CBGA": 0.34,
+        "CBN": 0.26,
+        "THCA": 4.3,
+        "THCV": 0.95
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.24,
+        "myrcene": 1.71,
+        "alpha-pinene": 0.14,
+        "caryophyllene": 0.93,
+        "beta-pinene": 0.05,
+        "borneol": 0.01,
+        "camphene": 0.05,
+        "ocimene": 0.01,
+        "fenchol": 0.08,
+        "limonene": 0.97,
+        "linalool": 0.21,
+        "terpineol": 0.05,
+        "terpinolene": 0.02
+      },
+      "totalTerps": 4.47,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9457673,
+          "label": "1A40303000001F5000496223",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-25"
+        }
+      ],
+      "price": 85.0,
+      "medPrice": 85.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Disposables"
     },
     {
@@ -35626,7 +36098,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Grape Escape",
       "strainType": "Indica",
@@ -35661,7 +36133,7 @@
         {
           "id": 9079419,
           "label": "1A403030000012D000272426",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-10-01",
           "expirationDate": "2027-07-23"
         }
@@ -37156,7 +37628,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Grape Stomper",
       "strainType": null,
@@ -37190,7 +37662,7 @@
         {
           "id": 9398985,
           "label": "1A403030000012E000225268",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-11-13"
         }
@@ -37214,7 +37686,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": "Grape ade",
       "strainType": null,
@@ -37249,7 +37721,7 @@
         {
           "id": 9268437,
           "label": "1A4030300000C83000044369",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-11-02"
         }
@@ -42882,6 +43354,63 @@
       "posCategory": "Disposables"
     },
     {
+      "id": 9457675,
+      "packageCount": 1,
+      "name": "Sunnie - White Gummy - 1g",
+      "brand": null,
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Sunnie",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 80.72,
+        "totalCBD": 0.18,
+        "CBC": 0.37,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 3.27,
+        "CBGA": 0.0,
+        "CBN": 0.35,
+        "THCA": 0.0,
+        "THCV": 0.22
+      },
+      "dose": null,
+      "terpenes": {
+        "myrcene": 0.02,
+        "alpha-pinene": 0.1,
+        "caryophyllene": 0.1,
+        "beta-pinene": 0.07,
+        "limonene": 0.79,
+        "linalool": 0.02,
+        "terpinolene": 0.56
+      },
+      "totalTerps": 4.89,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9457675,
+          "label": "1A40303000001F5000496226",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-09-29"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Cartridges"
+    },
+    {
       "id": 9168811,
       "packageCount": 1,
       "name": "Sunnies - Apple Cider Donut - 1g",
@@ -43442,6 +43971,69 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750463",
       "posCategory": "Disposables"
+    },
+    {
+      "id": 9457676,
+      "packageCount": 1,
+      "name": "Sunnies - Pina Colada Distillate - 0.5G",
+      "brand": "Sunnies",
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Pina Colada",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 82.06,
+        "totalCBD": 0.19,
+        "CBC": 0.92,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 2.0,
+        "CBGA": 0.0,
+        "CBN": 0.22,
+        "THCA": 0.0,
+        "THCV": 0.83
+      },
+      "dose": null,
+      "terpenes": {
+        "humulene": 0.16,
+        "myrcene": 1.03,
+        "alpha-pinene": 1.34,
+        "caryophyllene": 1.14,
+        "beta-pinene": 0.8,
+        "camphene": 0.06,
+        "caryophyllene-oxide": 0.02,
+        "ocimene": 0.01,
+        "fenchol": 0.15,
+        "limonene": 2.01,
+        "linalool": 0.44,
+        "terpineol": 0.12,
+        "terpinolene": 0.21
+      },
+      "totalTerps": 7.59,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9457676,
+          "label": "1A40303000001F5000496227",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-22"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Cartridges"
     },
     {
       "id": 9361659,
