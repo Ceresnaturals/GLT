@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:50:02.197874+00:00",
+  "generated_at": "2026-12-24T15:00:04.780703+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5913,17 +5913,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9408664,
-      "packageCount": 1,
+      "id": 9459548,
+      "packageCount": 2,
       "name": "Keef - Pineapple X-Press - 10mg - 1",
       "brand": null,
       "producer": "SunMed Growers",
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 4.0,
+      "quantity": 28.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5945,6 +5946,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9459548,
+          "label": "1A40303000001F5000496391",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-04"
+        },
         {
           "id": 9408664,
           "label": "1A40303000001F5000490905",
@@ -33142,6 +33150,65 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174132",
+      "posCategory": "Cartridges"
+    },
+    {
+      "id": 9457674,
+      "packageCount": 1,
+      "name": "AiroPod Cartridge | Strain | Blue Dream - 0.5g",
+      "brand": null,
+      "producer": "SunMed Growers",
+      "category": "Vape",
+      "metrcCategory": "Vape Cart",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": "Blue Dream",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 85.83,
+        "totalCBD": 0.23,
+        "CBC": 0.41,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 3.68,
+        "CBGA": 0.0,
+        "CBN": 0.4,
+        "THCA": 0.0,
+        "THCV": 0.24
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.02,
+        "humulene": 0.19,
+        "myrcene": 2.79,
+        "alpha-pinene": 2.43,
+        "caryophyllene": 0.8,
+        "beta-pinene": 1.07,
+        "caryophyllene-oxide": 0.04,
+        "limonene": 0.48,
+        "linalool": 0.12
+      },
+      "totalTerps": 8.49,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9457674,
+          "label": "1A40303000001F5000496225",
+          "quantity": 12.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-09-17"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664154",
       "posCategory": "Cartridges"
     },
     {
