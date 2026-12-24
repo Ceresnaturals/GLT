@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:50:02.930623+00:00",
+  "generated_at": "2026-12-24T17:00:03.678278+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -6052,7 +6052,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6077,7 +6077,7 @@
         {
           "id": 9459549,
           "label": "1A40303000001F5000496392",
-          "quantity": 24.0,
+          "quantity": 21.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-18"
         }
@@ -6101,7 +6101,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6142,7 +6142,7 @@
         {
           "id": 9331060,
           "label": "1A40303000001F5000482489",
-          "quantity": 7.0,
+          "quantity": 3.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-12"
         }
@@ -6856,7 +6856,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6897,7 +6897,7 @@
         {
           "id": 9329816,
           "label": "1A4030300003522000222628",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-20"
         }
@@ -8704,7 +8704,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8743,7 +8743,7 @@
         {
           "id": 9405170,
           "label": "1A403030000012D000292391",
-          "quantity": 7.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-09"
         }
@@ -10717,69 +10717,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9173950,
-      "packageCount": 1,
-      "name": "Dixie Peppermint Relaxing Tablets-5mg-60",
-      "brand": "Dixie",
-      "producer": "Curio Manufacturing",
-      "category": "Edible",
-      "metrcCategory": "Exempt Edible Product (Medical Only)",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 6.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 1.39,
-        "CBC": 0.02,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.054,
-        "CBGA": 0.0,
-        "CBN": 0.01,
-        "THCA": 0.008,
-        "THCV": 0.013
-      },
-      "dose": {
-        "servingSize": "1 tablet",
-        "totalThcMg": 300.0,
-        "thcMgPerServing": 5.0,
-        "minorsMgPerServing": {
-          "CBC": 0.07,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.189,
-          "CBGA": 0.0,
-          "CBN": 0.035,
-          "THCA": 0.028,
-          "THCV": 0.045
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9173950,
-          "label": "1A403030000012D000277073",
-          "quantity": 6.0,
-          "packagedDate": "2026-10-22",
-          "expirationDate": "2027-09-30"
-        }
-      ],
-      "price": 40.0,
-      "medPrice": 40.0,
-      "salePrice": 24.0,
-      "medSalePrice": 24.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664307",
-      "posCategory": "Edibles"
-    },
-    {
       "id": 9405255,
       "packageCount": 1,
       "name": "Dixie Synergy 1:1 Berry Tablets-5mg-20",
@@ -11606,69 +11543,6 @@
       "medSalePrice": 18.75,
       "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664665",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 9411228,
-      "packageCount": 1,
-      "name": "Encore Gummies (RSO) - Tropical Mango - 10mg - 10pc*",
-      "brand": null,
-      "producer": "FGM Processing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.262,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.018,
-        "CBGA": 0.0,
-        "CBN": 0.004,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 Piece",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.63,
-          "CBGA": 0.0,
-          "CBN": 0.14,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9411228,
-          "label": "1A40303000017D5000116906",
-          "quantity": 2.0,
-          "packagedDate": "2026-09-25",
-          "expirationDate": "2027-09-25"
-        }
-      ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 18.75,
-      "medSalePrice": 18.75,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664667",
       "posCategory": "Edibles"
     },
     {
@@ -18452,7 +18326,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 56.0,
+      "quantity": 28.0,
       "unit": "Grams",
       "strainName": "WEDP",
       "strainType": null,
@@ -18485,7 +18359,7 @@
         {
           "id": 9312764,
           "label": "1A40303000000CD000090548",
-          "quantity": 56.0,
+          "quantity": 28.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-10-22"
         }
@@ -19447,7 +19321,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 212.2,
+      "quantity": 205.2,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -19481,7 +19355,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 212.2,
+          "quantity": 205.2,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -22288,7 +22162,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Yellow Mermaid Ready to Roll",
       "strainType": null,
@@ -22329,7 +22203,7 @@
         {
           "id": 9408651,
           "label": "1A40303000001F5000490901",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-02"
         }
@@ -24747,7 +24621,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": "Blue zangria 2",
       "strainType": null,
@@ -24782,7 +24656,7 @@
         {
           "id": 9391621,
           "label": "1A40303000000CB000060551",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-20"
         }
@@ -26194,7 +26068,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Fuzzy Naval",
       "strainType": null,
@@ -26229,7 +26103,7 @@
         {
           "id": 9329086,
           "label": "1A4030300000192000049048",
-          "quantity": 13.0,
+          "quantity": 11.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-11"
         }
@@ -26781,7 +26655,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "GlueChee",
       "strainType": null,
@@ -26816,7 +26690,7 @@
         {
           "id": 9381868,
           "label": "1A4030300002009000123735",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-11-11"
         }
@@ -29193,7 +29067,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 31.0,
+      "quantity": 30.0,
       "unit": "Each",
       "strainName": "Orange Drizzle",
       "strainType": null,
@@ -29226,7 +29100,7 @@
         {
           "id": 9453909,
           "label": "1A40303000000CB000061469",
-          "quantity": 31.0,
+          "quantity": 30.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-11"
         }
@@ -29423,7 +29297,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 38.0,
+      "quantity": 36.0,
       "unit": "Each",
       "strainName": "Pineapple Bang 5",
       "strainType": null,
@@ -29456,7 +29330,7 @@
         {
           "id": 9454102,
           "label": "1A40303000000CB000061471",
-          "quantity": 38.0,
+          "quantity": 36.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-04"
         }
@@ -30872,7 +30746,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": "Stay Puft #7",
       "strainType": null,
@@ -30906,7 +30780,7 @@
         {
           "id": 9256268,
           "label": "1A40303000000C9000180319",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-11-10",
           "expirationDate": "2027-10-31"
         }
@@ -33815,7 +33689,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Pineapple Express",
       "strainType": null,
@@ -33851,7 +33725,7 @@
         {
           "id": 9361657,
           "label": "1A40303000001F5000485220",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-09-02"
         }
