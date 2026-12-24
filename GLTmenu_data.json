@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T19:20:02.922802+00:00",
+  "generated_at": "2026-12-24T19:30:02.347134+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -1580,7 +1580,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "White Durban",
       "strainType": "Sativa",
@@ -1616,7 +1616,7 @@
         {
           "id": 9100060,
           "label": "1A40303000003EA000261651",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-10-07",
           "expirationDate": "2027-09-22"
         }
@@ -4168,7 +4168,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Pineapple Express Preground",
       "strainType": null,
@@ -4205,7 +4205,7 @@
         {
           "id": 9270341,
           "label": "1A403030000012E000214915",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-10-02"
         }
@@ -5037,69 +5037,6 @@
       "deal": "Christmas Eve 30% OFF storewide!",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4740277",
       "posCategory": "Concentrate"
-    },
-    {
-      "id": 8402267,
-      "packageCount": 1,
-      "name": "Dixie Elixir Single 10mg Half and Half-10mg-1",
-      "brand": "Dixie",
-      "producer": "Curio Manufacturing",
-      "category": "Drink",
-      "metrcCategory": "Infused Liquid Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.019,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 Bottle",
-        "totalThcMg": 10.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 8402267,
-          "label": "1A403030000012D000231118",
-          "quantity": 2.0,
-          "packagedDate": "2026-04-30",
-          "expirationDate": "2027-02-24"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 9079416,
@@ -8631,69 +8568,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9079418,
-      "packageCount": 1,
-      "name": "Curio Wellness Thrive 25mg Plus Terpenes Orange Spark Chews-25mg-10",
-      "brand": "Curio Wellness",
-      "producer": "Curio Manufacturing",
-      "category": "Edible",
-      "metrcCategory": "Exempt Edible Product (Medical Only)",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.557,
-        "CBC": 0.004,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.032,
-        "CBGA": 0.0,
-        "CBN": 0.024,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 piece",
-        "totalThcMg": 250.0,
-        "thcMgPerServing": 25.0,
-        "minorsMgPerServing": {
-          "CBC": 0.16,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 1.28,
-          "CBGA": 0.0,
-          "CBN": 0.96,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9079418,
-          "label": "1A403030000012D000272425",
-          "quantity": 2.0,
-          "packagedDate": "2026-10-01",
-          "expirationDate": "2027-07-27"
-        }
-      ],
-      "price": 35.0,
-      "medPrice": 35.0,
-      "salePrice": 24.5,
-      "medSalePrice": 24.5,
-      "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664259",
-      "posCategory": "Edibles"
-    },
-    {
       "id": 9405256,
       "packageCount": 1,
       "name": "Curio Wellness Thrive 4:1:1 Citrus Honey Chews-1mg-10",
@@ -8895,7 +8769,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8920,7 +8794,7 @@
         {
           "id": 9363157,
           "label": "1A4030300000C83000095062",
-          "quantity": 3.0,
+          "quantity": 1.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-10-29"
         }
@@ -12454,7 +12328,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12493,7 +12367,7 @@
         {
           "id": 8386210,
           "label": "1A4030300002009000099175",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-04-28",
           "expirationDate": "2027-03-13"
         }
@@ -18890,7 +18764,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 198.2,
+      "quantity": 187.7,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -18924,7 +18798,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 198.2,
+          "quantity": 187.7,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -25817,7 +25691,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Grams",
       "strainName": "Highaleah",
       "strainType": null,
@@ -25854,7 +25728,7 @@
         {
           "id": 9338224,
           "label": "1A403030000012E000215236",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-02"
         }
@@ -26890,66 +26764,6 @@
       "deal": "Christmas Eve 30% OFF storewide!",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4729962",
       "posCategory": "Infused Pre-Roll/Concentrate"
-    },
-    {
-      "id": 9270378,
-      "packageCount": 1,
-      "name": "Landfill Haze #19 Strane \"Growers Series\" - Pre-rolls - 1 g",
-      "brand": "Strane",
-      "producer": "Holistic Industries",
-      "category": "Pre-Roll",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Grams",
-      "strainName": "Landfill Haze #19",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 29.62,
-        "totalCBD": 0.06,
-        "CBC": 0.0,
-        "CBDA": 0.07,
-        "CBDV": 0.0,
-        "CBG": 0.23,
-        "CBGA": 1.87,
-        "CBN": 0.0,
-        "THCA": 29.01,
-        "THCV": 0.12
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.07,
-        "myrcene": 0.05,
-        "alpha-pinene": 0.04,
-        "caryophyllene": 0.27,
-        "eudesmol": 0.02,
-        "beta-pinene": 0.05,
-        "ocimene": 0.03,
-        "limonene": 0.07,
-        "linalool": 0.19,
-        "terpinolene": 0.36
-      },
-      "totalTerps": 1.3,
-      "dominantTerpene": "terpinolene",
-      "packages": [
-        {
-          "id": 9270378,
-          "label": "1A403030000012E000214918",
-          "quantity": 1.0,
-          "packagedDate": "2026-11-12",
-          "expirationDate": "2027-10-26"
-        }
-      ],
-      "price": 10.0,
-      "medPrice": 10.0,
-      "salePrice": 7.0,
-      "medSalePrice": 7.0,
-      "deal": "Christmas Eve 30% OFF storewide!",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4743413",
-      "posCategory": "Pre-Rolls"
     },
     {
       "id": 9449028,
@@ -31506,7 +31320,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 131.63,
+      "quantity": 128.13,
       "unit": "Grams",
       "strainName": "Murphy'z Law",
       "strainType": null,
@@ -31540,7 +31354,7 @@
         {
           "id": 9225545,
           "label": "1A40303000040D9000006807",
-          "quantity": 131.63,
+          "quantity": 128.13,
           "packagedDate": "2026-11-03",
           "expirationDate": null
         }
@@ -31738,7 +31552,7 @@
       "category": "Shake/Trim",
       "metrcCategory": "Shake/Trim (by strain)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 450.7,
       "unit": "Grams",
