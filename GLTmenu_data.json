@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T20:00:02.326225+00:00",
+  "generated_at": "2026-12-26T20:10:03.395783+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -4810,7 +4810,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4840,7 +4840,7 @@
         {
           "id": 9079416,
           "label": "1A403030000012D000272418",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-01",
           "expirationDate": "2027-04-20"
         }
@@ -4864,7 +4864,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4894,7 +4894,7 @@
         {
           "id": 9236825,
           "label": "1A403030000012D000278764",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-09-10"
         }
@@ -6996,7 +6996,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7035,7 +7035,7 @@
         {
           "id": 9401988,
           "label": "1A4030300003522000230182",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-14"
         }
@@ -7239,6 +7239,118 @@
       "medSalePrice": 32.0,
       "deal": "Saturdaze Delights! 20% OFF Edibles",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4739699",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9461942,
+      "packageCount": 1,
+      "name": "Bubby's Baked Red Velvet Bites-10mg-10",
+      "brand": null,
+      "producer": "Kind Therapeutics USA",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.105,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.104,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 8.84,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9461942,
+          "label": "1A4030300003522000234130",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-05-07"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 20.0,
+      "medSalePrice": 20.0,
+      "deal": "Saturdaze Delights! 20% OFF Edibles",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9461943,
+      "packageCount": 1,
+      "name": "Bubby's Baked Red Velvet Bites-40mg-10",
+      "brand": null,
+      "producer": "Kind Therapeutics USA",
+      "category": "Edible",
+      "metrcCategory": "Exempt Edible Product (Medical Only)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 10.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 405.0,
+        "totalCBD": 0.0
+      },
+      "dose": {
+        "servingSize": "1",
+        "totalThcMg": 400.0,
+        "thcMgPerServing": 40.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9461943,
+          "label": "1A4030300003522000234131",
+          "quantity": 10.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-05-17"
+        }
+      ],
+      "price": 40.0,
+      "medPrice": 40.0,
+      "salePrice": 32.0,
+      "medSalePrice": 32.0,
+      "deal": "Saturdaze Delights! 20% OFF Edibles",
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -13870,7 +13982,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13895,7 +14007,7 @@
         {
           "id": 9337633,
           "label": "1A40303000003EA000278670",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-11-10"
         }
@@ -13919,7 +14031,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13960,7 +14072,7 @@
         {
           "id": 9308585,
           "label": "1A40303000003EA000296761",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-10-13"
         }
@@ -15278,7 +15390,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15319,7 +15431,7 @@
         {
           "id": 8996313,
           "label": "1A4030300003522000211326",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-09-15",
           "expirationDate": "2027-09-01"
         }
@@ -15540,7 +15652,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 23.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15581,7 +15693,7 @@
         {
           "id": 9329877,
           "label": "1A4030300003522000222642",
-          "quantity": 24.0,
+          "quantity": 23.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-08-05"
         }
@@ -33858,7 +33970,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Crescendo",
       "strainType": null,
@@ -33895,7 +34007,7 @@
         {
           "id": 9290098,
           "label": "1A4030300004845000053788",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-09-04",
           "expirationDate": "2027-09-04"
         }
@@ -37064,7 +37176,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "MD DP BLUEDREAM 1PEN",
       "strainType": null,
@@ -37097,7 +37209,7 @@
         {
           "id": 9283604,
           "label": "1A40303000007D1000111701",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-16",
           "expirationDate": "2027-10-06"
         }
@@ -40820,7 +40932,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Pink Lemonade",
       "strainType": null,
@@ -40855,7 +40967,7 @@
         {
           "id": 9361659,
           "label": "1A40303000001F5000485222",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-11-02"
         }
@@ -40940,7 +41052,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Super Sour Diesel",
       "strainType": null,
@@ -40978,7 +41090,7 @@
         {
           "id": 9331498,
           "label": "1A40303000001F5000482504",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-02"
         }
