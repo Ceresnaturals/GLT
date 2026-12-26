@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:00:02.487822+00:00",
+  "generated_at": "2026-12-26T18:10:03.465632+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -159,7 +159,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -200,7 +200,7 @@
         {
           "id": 9401984,
           "label": "1A4030300003522000230179",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-08-26"
         }
@@ -9073,7 +9073,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9114,7 +9114,7 @@
         {
           "id": 9076231,
           "label": "1A4030300000C83000082499",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-10-01",
           "expirationDate": "2027-06-23"
         }
@@ -10786,69 +10786,6 @@
       "deal": "Saturdaze Delights! 20% OFF Edibles",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664665",
       "posCategory": "Edibles"
-    },
-    {
-      "id": 9245222,
-      "packageCount": 1,
-      "name": "Encore Gummies - Berry Burst - 10mg - 10pc*",
-      "brand": null,
-      "producer": "FGM Processing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.302,
-        "CBC": 0.002,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.012,
-        "CBGA": 0.0,
-        "CBN": 0.004,
-        "THCA": 0.0,
-        "THCV": 0.002
-      },
-      "dose": {
-        "servingSize": "1 Piece",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.07,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.42,
-          "CBGA": 0.0,
-          "CBN": 0.14,
-          "THCA": 0.0,
-          "THCV": 0.07
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9245222,
-          "label": "1A40303000017D5000112736",
-          "quantity": 1.0,
-          "packagedDate": "2026-08-14",
-          "expirationDate": "2027-08-14"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 9245228,
@@ -12670,23 +12607,24 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 8939234,
-      "packageCount": 1,
+      "id": 9461898,
+      "packageCount": 2,
       "name": "In House Sour Apple Gummies-40mg-10",
       "brand": "In House",
       "producer": "Kind Therapeutics USA",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 3.0,
+      "quantity": 28.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.8,
+        "totalTHC": 0.75,
         "totalCBD": 0.0,
         "CBC": 0.0,
         "CBDA": 0.0,
@@ -12718,6 +12656,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9461898,
+          "label": "1A4030300003522000234149",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-05-19"
+        },
         {
           "id": 8939234,
           "label": "1A4030300003522000210571",
@@ -12913,24 +12858,25 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9124529,
-      "packageCount": 1,
+      "id": 9461888,
+      "packageCount": 2,
       "name": "In House Strawberry Fast Acting V2 Gummies-40mg-10",
       "brand": "In House",
       "producer": "Kind Therapeutics USA",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 3.0,
+      "quantity": 28.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.83,
-        "totalCBD": 0.2,
+        "totalTHC": 0.77,
+        "totalCBD": 0.22,
         "CBC": 0.0,
         "CBDA": 0.0,
         "CBDV": 0.0,
@@ -12945,7 +12891,7 @@
         "totalThcMg": 400.0,
         "thcMgPerServing": 40.0,
         "minorsMgPerServing": {
-          "totalCBD": 10.0,
+          "totalCBD": 11.0,
           "CBC": 0.0,
           "CBDA": 0.0,
           "CBDV": 0.0,
@@ -12961,6 +12907,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9461888,
+          "label": "1A4030300003522000234135",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-13"
+        },
         {
           "id": 9124529,
           "label": "1A4030300003522000219683",
@@ -14337,7 +14290,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -14362,7 +14315,7 @@
         {
           "id": 9432868,
           "label": "1A40303000001F5000493227",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-23"
         }
@@ -15764,7 +15717,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15805,7 +15758,7 @@
         {
           "id": 9262569,
           "label": "1A4030300003522000224794",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-09-25"
         }
@@ -17030,7 +16983,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 31.5,
+      "quantity": 28.0,
       "unit": "Grams",
       "strainName": "CRMP",
       "strainType": null,
@@ -17063,7 +17016,7 @@
         {
           "id": 9341236,
           "label": "1A40303000000CD000090950",
-          "quantity": 31.5,
+          "quantity": 28.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-01"
         }
@@ -18141,7 +18094,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 118.2,
+      "quantity": 114.7,
       "unit": "Grams",
       "strainName": "Fruit Gushers",
       "strainType": null,
@@ -18175,7 +18128,7 @@
         {
           "id": 8604396,
           "label": "1A40303000000C9000139285",
-          "quantity": 118.2,
+          "quantity": 114.7,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-08"
         }
@@ -20634,7 +20587,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 168.0,
+      "quantity": 154.0,
       "unit": "Grams",
       "strainName": "Strawberry Jelly",
       "strainType": null,
@@ -20669,7 +20622,7 @@
         {
           "id": 9401969,
           "label": "1A4030300003521000070349",
-          "quantity": 168.0,
+          "quantity": 154.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-28"
         }
@@ -21339,7 +21292,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 28.0,
+      "quantity": 24.5,
       "unit": "Grams",
       "strainName": "Marmalade",
       "strainType": null,
@@ -21375,7 +21328,7 @@
         {
           "id": 9398800,
           "label": "1A403030000012E000225261",
-          "quantity": 28.0,
+          "quantity": 24.5,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-11-25"
         }
@@ -25001,9 +24954,9 @@
       "category": "Pre-Roll",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
-      "quantity": 26.0,
+      "quantity": 25.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -25036,7 +24989,7 @@
         {
           "id": 9462566,
           "label": "1A403030000012D000300744",
-          "quantity": 26.0,
+          "quantity": 25.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-08-26"
         }
@@ -27698,7 +27651,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 25.0,
+      "quantity": 24.0,
       "unit": "Each",
       "strainName": "Mai Tai",
       "strainType": "Sativa",
@@ -27732,7 +27685,7 @@
         {
           "id": 9459643,
           "label": "1A40303000003EA000250898",
-          "quantity": 25.0,
+          "quantity": 24.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-09-16"
         }
@@ -34806,7 +34759,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Fire OG",
       "strainType": "Indica",
@@ -34840,7 +34793,7 @@
         {
           "id": 8970731,
           "label": "1A40303000003EA000263665",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-09-09",
           "expirationDate": "2027-07-21"
         }
@@ -35277,7 +35230,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "GPOG",
       "strainType": null,
@@ -35310,7 +35263,7 @@
         {
           "id": 9453300,
           "label": "1A4030300000C83000091830",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-08"
         }
@@ -39737,7 +39690,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "RO BDTCart GranddaddyPurpl I MD",
       "strainType": null,
@@ -39769,7 +39722,7 @@
         {
           "id": 9317010,
           "label": "1A403030000238D000112605",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-11-20",
           "expirationDate": "2027-11-09"
         }
@@ -40793,7 +40746,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Select Rainbow Zelato",
       "strainType": null,
@@ -40827,7 +40780,7 @@
         {
           "id": 9051792,
           "label": "1A4030300000193000108912",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-09-25",
           "expirationDate": "2027-08-17"
         }
@@ -42230,7 +42183,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Water 'Yer\" Melon",
       "strainType": null,
@@ -42261,7 +42214,7 @@
         {
           "id": 9431109,
           "label": "1A403030000012E000227278",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-20"
         }
