@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T17:40:02.804769+00:00",
+  "generated_at": "2026-12-26T17:50:03.261897+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -11627,7 +11627,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11668,7 +11668,7 @@
         {
           "id": 9167684,
           "label": "1A4030300002009000119440",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-05-22"
         }
@@ -13043,17 +13043,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9329936,
-      "packageCount": 1,
+      "id": 9461951,
+      "packageCount": 2,
       "name": "In House Wild Berry Fast Acting V2 Gummies-40mg-10",
       "brand": "In House",
       "producer": "Kind Therapeutics USA",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 26.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13091,6 +13092,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9461951,
+          "label": "1A4030300003522000234137",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-10-30"
+        },
         {
           "id": 9329936,
           "label": "1A4030300003522000222637",
@@ -21795,7 +21803,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 3.5,
       "unit": "Grams",
       "strainName": "Sneak Attack OG",
       "strainType": "Hybrid",
@@ -21834,7 +21842,7 @@
         {
           "id": 9308678,
           "label": "1A40303000003EA000296764",
-          "quantity": 7.0,
+          "quantity": 3.5,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-10-05"
         }
@@ -29928,7 +29936,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 30.22,
+      "quantity": 26.72,
       "unit": "Grams",
       "strainName": "Chem de la Chem TC",
       "strainType": null,
@@ -29965,7 +29973,7 @@
         {
           "id": 9229964,
           "label": "1A40303000001F5000467396",
-          "quantity": 30.22,
+          "quantity": 26.72,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -36366,7 +36374,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Lemon OG",
       "strainType": null,
@@ -36398,7 +36406,7 @@
         {
           "id": 9124518,
           "label": "1A4030300003522000219677",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-10-13",
           "expirationDate": "2027-09-20"
         }
@@ -41744,7 +41752,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Pink Lemonade",
       "strainType": null,
@@ -41779,7 +41787,7 @@
         {
           "id": 9361659,
           "label": "1A40303000001F5000485222",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-11-02"
         }
