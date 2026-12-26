@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:10:03.465632+00:00",
+  "generated_at": "2026-12-26T18:20:03.232468+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -2055,7 +2055,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "Juicee J Preground",
       "strainType": null,
@@ -2090,7 +2090,7 @@
         {
           "id": 9398873,
           "label": "1A403030000012E000225262",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-08-17"
         }
@@ -12939,7 +12939,7 @@
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Vault"
       ],
       "quantity": 20.0,
       "unit": "Each",
@@ -16814,7 +16814,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 325.5,
+      "quantity": 322.0,
       "unit": "Grams",
       "strainName": "Blueberry Cruffins",
       "strainType": null,
@@ -16847,7 +16847,7 @@
         {
           "id": 8380995,
           "label": "1A4030300000709000048072",
-          "quantity": 325.5,
+          "quantity": 322.0,
           "packagedDate": "2026-04-27",
           "expirationDate": "2027-03-10"
         }
@@ -18680,7 +18680,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 70.0,
+      "quantity": 66.5,
       "unit": "Grams",
       "strainName": "Icy Grapes",
       "strainType": null,
@@ -18715,7 +18715,7 @@
         {
           "id": 9430147,
           "label": "1A4030300000192000050700",
-          "quantity": 70.0,
+          "quantity": 66.5,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-28"
         }
@@ -19591,65 +19591,6 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4699056",
       "posCategory": "Pre-Packed Flower"
-    },
-    {
-      "id": 9440579,
-      "packageCount": 1,
-      "name": "Kind Tree | Flower | Reserve Buds | White Iverson - Usable - 3.5g",
-      "brand": "Kind Tree",
-      "producer": "HMS Health",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 3.5,
-      "unit": "Grams",
-      "strainName": "White Iverson",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 29.9,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.16,
-        "CBGA": 0.47,
-        "CBN": 0.0,
-        "THCA": 33.37,
-        "THCV": 0.21
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.07,
-        "humulene": 0.2,
-        "myrcene": 0.79,
-        "alpha-pinene": 1.32,
-        "caryophyllene": 0.64,
-        "beta-pinene": 0.31,
-        "ocimene": 0.29,
-        "limonene": 0.66,
-        "linalool": 0.23,
-        "nerolidol": 0.05
-      },
-      "totalTerps": 4.79,
-      "dominantTerpene": "alpha-pinene",
-      "packages": [
-        {
-          "id": 9440579,
-          "label": "1A403030000025B000099363",
-          "quantity": 3.5,
-          "packagedDate": "2026-12-15",
-          "expirationDate": "2027-12-12"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 9440424,
@@ -25690,7 +25631,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Motorbreath",
       "strainType": null,
@@ -25723,7 +25664,7 @@
         {
           "id": 9245232,
           "label": "1A40303000017D5000112743",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-10-22",
           "expirationDate": "2027-10-22"
         }
@@ -33991,7 +33932,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Grape Escape",
       "strainType": "Indica",
@@ -34026,7 +33967,7 @@
         {
           "id": 9079419,
           "label": "1A403030000012D000272426",
-          "quantity": 6.0,
+          "quantity": 4.0,
           "packagedDate": "2026-10-01",
           "expirationDate": "2027-07-23"
         }
