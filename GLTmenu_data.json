@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:10:02.137272+00:00",
+  "generated_at": "2026-12-28T14:20:02.382148+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -29499,8 +29499,8 @@
       "posCategory": "Bulk Flower"
     },
     {
-      "id": 9229965,
-      "packageCount": 1,
+      "id": 9331705,
+      "packageCount": 2,
       "name": "SMG - SDG OG - 454g",
       "brand": null,
       "producer": "Sunmed Growers",
@@ -29509,36 +29509,48 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 0.56,
+      "quantity": 452.27,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 27.65,
-        "totalCBD": 0.24,
+        "totalTHC": 30.67,
+        "totalCBD": 0.36,
+        "CBC": 0.03,
         "CBDA": 0.06,
-        "CBG": 0.65,
-        "CBN": 0.02,
-        "THCA": 30.84
+        "CBDV": 0.05,
+        "CBG": 0.85,
+        "CBGA": 0.55,
+        "CBN": 0.03,
+        "THCA": 33.98,
+        "THCV": 0.27
       },
       "dose": null,
       "terpenes": {
         "bisabolol": 0.07,
         "humulene": 0.26,
-        "myrcene": 0.45,
+        "myrcene": 0.54,
         "alpha-pinene": 0.04,
-        "caryophyllene": 0.84,
+        "caryophyllene": 0.82,
         "eudesmol": 0.01,
-        "beta-pinene": 0.07,
-        "limonene": 0.37,
+        "beta-pinene": 0.08,
+        "camphene": 0.02,
+        "limonene": 0.44,
         "linalool": 0.13,
         "terpinolene": 0.01,
-        "nerolidol": 0.03
+        "nerolidol": 0.02
       },
-      "totalTerps": 2.35,
+      "totalTerps": 2.5,
       "dominantTerpene": "caryophyllene",
       "packages": [
+        {
+          "id": 9331705,
+          "label": "1A40303000001F5000482511",
+          "quantity": 451.71,
+          "packagedDate": "2026-11-24",
+          "expirationDate": null
+        },
         {
           "id": 9229965,
           "label": "1A40303000001F5000467397",
@@ -29547,8 +29559,8 @@
           "expirationDate": null
         }
       ],
-      "price": null,
-      "medPrice": null,
+      "price": 10.0,
+      "medPrice": 10.0,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
