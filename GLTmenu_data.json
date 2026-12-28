@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:30:02.603307+00:00",
+  "generated_at": "2026-12-28T14:40:02.188147+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -17120,7 +17120,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 304.5,
+      "quantity": 301.0,
       "unit": "Grams",
       "strainName": "Blueberry Cruffins",
       "strainType": null,
@@ -17153,7 +17153,7 @@
         {
           "id": 8380995,
           "label": "1A4030300000709000048072",
-          "quantity": 304.5,
+          "quantity": 301.0,
           "packagedDate": "2026-04-27",
           "expirationDate": "2027-03-10"
         }
@@ -17855,7 +17855,7 @@
       "salePrice": 105.0,
       "medSalePrice": 105.0,
       "deal": "25% OFF Evermore",
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4504214",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -29390,7 +29390,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.22,
+      "quantity": 5.72,
       "unit": "Grams",
       "strainName": "Chem de la Chem TC",
       "strainType": null,
@@ -29427,17 +29427,17 @@
         {
           "id": 9229964,
           "label": "1A40303000001F5000467396",
-          "quantity": 2.22,
+          "quantity": 5.72,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
       ],
-      "price": null,
-      "medPrice": null,
+      "price": 10.0,
+      "medPrice": 10.0,
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4550113",
       "posCategory": "Bulk Flower"
     },
     {
@@ -29564,7 +29564,7 @@
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4555295",
       "posCategory": "Bulk Flower"
     },
     {
@@ -29578,7 +29578,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 83.2,
+      "quantity": 79.7,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -29617,7 +29617,7 @@
         {
           "id": 9229894,
           "label": "1A40303000001F5000467398",
-          "quantity": 83.2,
+          "quantity": 79.7,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -29628,6 +29628,62 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4624660",
+      "posCategory": "Bulk Flower"
+    },
+    {
+      "id": 8974649,
+      "packageCount": 1,
+      "name": "Shake/Trim - GMO x Skywalker OG",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Shake/Trim",
+      "metrcCategory": "Shake/Trim (by strain)",
+      "locations": [
+        "Sales Floor"
+      ],
+      "quantity": 3.5,
+      "unit": "Grams",
+      "strainName": "GMO x Skywalker OG",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 24.04,
+        "totalCBD": 0.22,
+        "CBDA": 0.05,
+        "CBG": 0.32,
+        "CBN": 0.01,
+        "THCA": 27.15
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.12,
+        "myrcene": 0.46,
+        "alpha-pinene": 0.03,
+        "caryophyllene": 0.31,
+        "beta-pinene": 0.04,
+        "ocimene": 0.01,
+        "limonene": 0.28,
+        "linalool": 0.15,
+        "terpinolene": 0.03
+      },
+      "totalTerps": 1.56,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 8974649,
+          "label": "1A40303000001F5000428947",
+          "quantity": 3.5,
+          "packagedDate": "2026-09-09",
+          "expirationDate": null
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4598246",
       "posCategory": "Bulk Flower"
     },
     {
@@ -40980,5 +41036,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-28T11:00:27.292780+00:00"
+  "pricesUpdatedAt": "2026-12-28T14:40:02.188869+00:00"
 }
