@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:50:02.393380+00:00",
+  "generated_at": "2026-12-28T23:00:02.709610+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5391,13 +5391,13 @@
           "expirationDate": "2027-10-14"
         }
       ],
-      "price": 6.0,
-      "medPrice": 6.0,
+      "price": null,
+      "medPrice": null,
       "salePrice": null,
       "medSalePrice": null,
-      "deal": "Sunnies Socials 6 for $30",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4549968",
-      "posCategory": "Edibles"
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9331061,
@@ -10227,7 +10227,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10268,7 +10268,7 @@
         {
           "id": 9398779,
           "label": "1A403030000012E000225258",
-          "quantity": 7.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-07-28"
         }
@@ -12017,7 +12017,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -12058,7 +12058,7 @@
         {
           "id": 9381963,
           "label": "1A4030300002009000123727",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-04-18"
         }
@@ -18093,7 +18093,7 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Bulk Flower"
+      "posCategory": null
     },
     {
       "id": 9454106,
@@ -22297,7 +22297,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": "Blue zangria 2",
       "strainType": null,
@@ -22332,7 +22332,7 @@
         {
           "id": 9391621,
           "label": "1A40303000000CB000060551",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-20"
         }
@@ -26341,7 +26341,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Pineapple Bang 5",
       "strainType": null,
@@ -26374,7 +26374,7 @@
         {
           "id": 9453911,
           "label": "1A40303000000CB000061470",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-04"
         }
@@ -30510,17 +30510,16 @@
     },
     {
       "id": 9457672,
-      "packageCount": 2,
+      "packageCount": 1,
       "name": "AiroX Disposable Vaporizer | Artisan | Midnight Moon - 2g",
       "brand": null,
       "producer": "SunMed Growers",
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Sales Floor",
         "Vault"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "AiroX Vaporizer",
       "strainType": null,
@@ -30555,13 +30554,6 @@
           "label": "1A40303000001F5000496222",
           "quantity": 12.0,
           "packagedDate": "2026-12-22",
-          "expirationDate": "2027-11-12"
-        },
-        {
-          "id": 9432865,
-          "label": "1A40303000001F5000493224",
-          "quantity": 1.0,
-          "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-12"
         }
       ],
@@ -39805,5 +39797,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-28T20:50:03.205960+00:00"
+  "pricesUpdatedAt": "2026-12-28T23:00:02.710302+00:00"
 }
