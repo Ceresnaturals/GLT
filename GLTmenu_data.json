@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:40:02.232721+00:00",
+  "generated_at": "2026-12-28T22:50:02.393380+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -16773,7 +16773,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 269.5,
+      "quantity": 262.5,
       "unit": "Grams",
       "strainName": "Blueberry Cruffins",
       "strainType": null,
@@ -16806,7 +16806,7 @@
         {
           "id": 8380995,
           "label": "1A4030300000709000048072",
-          "quantity": 269.5,
+          "quantity": 262.5,
           "packagedDate": "2026-04-27",
           "expirationDate": "2027-03-10"
         }
@@ -18279,7 +18279,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 80.5,
+      "quantity": 77.0,
       "unit": "Grams",
       "strainName": "Graham Cracker",
       "strainType": "Indica",
@@ -18317,7 +18317,7 @@
         {
           "id": 9459639,
           "label": "1A40303000003EA000250893",
-          "quantity": 80.5,
+          "quantity": 77.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-12-04"
         }
@@ -18397,7 +18397,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 52.5,
+      "quantity": 49.0,
       "unit": "Grams",
       "strainName": "Hash Burger #7",
       "strainType": "Indica",
@@ -18435,7 +18435,7 @@
         {
           "id": 9429405,
           "label": "1A40303000003EA000248805",
-          "quantity": 52.5,
+          "quantity": 49.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-20"
         }
@@ -19157,7 +19157,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 28.0,
+      "quantity": 24.5,
       "unit": "Grams",
       "strainName": "RS #11",
       "strainType": null,
@@ -19190,7 +19190,7 @@
         {
           "id": 9329530,
           "label": "1A4030300003521000061829",
-          "quantity": 28.0,
+          "quantity": 24.5,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-11-04"
         }
@@ -33032,64 +33032,6 @@
       "posCategory": "Disposables"
     },
     {
-      "id": 8970731,
-      "packageCount": 1,
-      "name": "Fire OG Cartridge (NCD) - &Shine (Indica) - 1000mg",
-      "brand": "&Shine",
-      "producer": "Chesapeake Alternatives",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Fire OG",
-      "strainType": "Indica",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 84.16,
-        "CBC": 0.74,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 3.65,
-        "CBGA": 0.0,
-        "CBN": 0.33,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.18,
-        "humulene": 0.12,
-        "myrcene": 0.59,
-        "alpha-pinene": 0.18,
-        "caryophyllene": 1.61,
-        "beta-pinene": 0.29,
-        "caryophyllene-oxide": 0.24,
-        "limonene": 2.01,
-        "linalool": 0.39
-      },
-      "totalTerps": 6.06,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8970731,
-          "label": "1A40303000003EA000263665",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-09",
-          "expirationDate": "2027-07-21"
-        }
-      ],
-      "price": 45.0,
-      "medPrice": 45.0,
-      "salePrice": 33.75,
-      "medSalePrice": 33.75,
-      "deal": "Maryland Monday! 25% OFF ALL GTI Products",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4553825",
-      "posCategory": "Cartridges"
-    },
-    {
       "id": 9051874,
       "packageCount": 1,
       "name": "Flavor Series Grape Ape- BRIQ 2g",
@@ -39740,64 +39682,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Disposables"
-    },
-    {
-      "id": 8485374,
-      "packageCount": 1,
-      "name": "Watermelon (NCD) &Shine (Hybrid) - Vape Pen - 1000mg",
-      "brand": "&Shine",
-      "producer": "Chesapeake Alternatives",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Watermelon",
-      "strainType": "Hybrid",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 80.46,
-        "CBC": 0.84,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 2.48,
-        "CBGA": 0.0,
-        "CBN": 0.25,
-        "THCA": 0.0,
-        "THCV": 0.95
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.19,
-        "humulene": 0.12,
-        "myrcene": 0.52,
-        "alpha-pinene": 0.16,
-        "caryophyllene": 0.84,
-        "beta-pinene": 0.24,
-        "limonene": 1.49,
-        "linalool": 0.34,
-        "terpinolene": 0.03
-      },
-      "totalTerps": 4.14,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8485374,
-          "label": "1A40303000003EA000181124",
-          "quantity": 1.0,
-          "packagedDate": "2026-05-20",
-          "expirationDate": "2027-03-16"
-        }
-      ],
-      "price": 50.0,
-      "medPrice": 50.0,
-      "salePrice": 30.0,
-      "medSalePrice": 30.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4696953",
       "posCategory": "Disposables"
     },
     {
