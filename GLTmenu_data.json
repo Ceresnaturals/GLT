@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T23:30:03.141788+00:00",
+  "generated_at": "2026-12-28T23:40:02.461007+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -7187,9 +7187,9 @@
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7228,7 +7228,7 @@
         {
           "id": 9402219,
           "label": "1A4030300003522000230183",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-14"
         }
@@ -11434,7 +11434,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11475,7 +11475,7 @@
         {
           "id": 9167882,
           "label": "1A4030300002009000119439",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-07-14"
         }
@@ -20308,7 +20308,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 24.5,
+      "quantity": 21.0,
       "unit": "Grams",
       "strainName": "Lemon Margy",
       "strainType": null,
@@ -20342,7 +20342,7 @@
         {
           "id": 9329540,
           "label": "1A4030300003521000061831",
-          "quantity": 24.5,
+          "quantity": 21.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-21"
         }
@@ -28680,7 +28680,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 406.21,
+      "quantity": 399.21,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -28718,7 +28718,7 @@
         {
           "id": 9331705,
           "label": "1A40303000001F5000482511",
-          "quantity": 406.21,
+          "quantity": 399.21,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         }
@@ -28742,7 +28742,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 37.7,
+      "quantity": 34.2,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -28781,7 +28781,7 @@
         {
           "id": 9229894,
           "label": "1A40303000001F5000467398",
-          "quantity": 37.7,
+          "quantity": 34.2,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -28805,7 +28805,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 11.5,
       "unit": "Grams",
       "strainName": "Peach Crescendo TC",
       "strainType": null,
@@ -28837,7 +28837,7 @@
         {
           "id": 9104971,
           "label": "1A40303000001F5000456191",
-          "quantity": 15.0,
+          "quantity": 11.5,
           "packagedDate": "2026-10-07",
           "expirationDate": null
         }
@@ -29669,64 +29669,6 @@
       "medSalePrice": 45.0,
       "deal": "Maryland Monday! 25% OFF ALL GTI Products",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4725682",
-      "posCategory": "Cartridges"
-    },
-    {
-      "id": 8947227,
-      "packageCount": 1,
-      "name": "Airo Pod Blue Dream 0.5g/500mg",
-      "brand": "Airo",
-      "producer": "SunMed Growers",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Blue Dream",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 86.91,
-        "totalCBD": 0.22,
-        "CBC": 1.05,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 1.89,
-        "CBGA": 0.0,
-        "CBN": 0.27,
-        "THCA": 0.0,
-        "THCV": 0.88
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.02,
-        "humulene": 0.17,
-        "myrcene": 2.31,
-        "alpha-pinene": 1.96,
-        "caryophyllene": 0.67,
-        "beta-pinene": 0.91,
-        "limonene": 0.42,
-        "linalool": 0.11
-      },
-      "totalTerps": 7.09,
-      "dominantTerpene": "myrcene",
-      "packages": [
-        {
-          "id": 8947227,
-          "label": "1A40303000001F5000425612",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-02",
-          "expirationDate": "2027-03-12"
-        }
-      ],
-      "price": 40.0,
-      "medPrice": 40.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664154",
       "posCategory": "Cartridges"
     },
     {
