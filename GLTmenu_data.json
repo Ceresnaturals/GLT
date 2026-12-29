@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T14:00:04.105015+00:00",
+  "generated_at": "2026-12-29T14:10:03.932202+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -12430,17 +12430,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9401990,
-      "packageCount": 1,
+      "id": 9461885,
+      "packageCount": 2,
       "name": "In House Cherry Lemonade Fast Acting V3 Gummies-10mg-10",
       "brand": "In House",
       "producer": "Kind Therapeutics USA",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 4.0,
+      "quantity": 29.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -12462,6 +12463,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9461885,
+          "label": "1A4030300003522000234132",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-25"
+        },
         {
           "id": 9401990,
           "label": "1A4030300003522000230184",
@@ -27526,6 +27534,118 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9408647,
+      "packageCount": 1,
+      "name": "SMG - Permanent Marker - 0.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 34.0,
+      "unit": "Each",
+      "strainName": "Permanent Marker",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.29,
+        "totalCBD": 0.14,
+        "CBDA": 0.03,
+        "CBG": 0.84,
+        "CBN": 0.03,
+        "THCA": 28.25
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.05,
+        "humulene": 0.16,
+        "myrcene": 0.07,
+        "alpha-pinene": 0.14,
+        "caryophyllene": 0.5,
+        "beta-pinene": 0.1,
+        "ocimene": 0.09,
+        "limonene": 0.64,
+        "linalool": 0.29,
+        "terpinolene": 0.02,
+        "nerolidol": 0.02
+      },
+      "totalTerps": 2.22,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9408647,
+          "label": "1A40303000001F5000490890",
+          "quantity": 34.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-10-09"
+        }
+      ],
+      "price": 5.0,
+      "medPrice": 5.0,
+      "salePrice": 3.75,
+      "medSalePrice": 3.75,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750459",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9408756,
+      "packageCount": 1,
+      "name": "SMG - Sour Diesel - 0.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 21.0,
+      "unit": "Each",
+      "strainName": "Sour Diesel",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 25.42,
+        "totalCBD": 0.2,
+        "CBDA": 0.05,
+        "CBG": 0.6,
+        "CBN": 0.04,
+        "THCA": 28.34
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.04,
+        "humulene": 0.23,
+        "myrcene": 0.61,
+        "alpha-pinene": 0.02,
+        "caryophyllene": 0.6,
+        "beta-pinene": 0.02,
+        "limonene": 0.21,
+        "linalool": 0.03,
+        "terpinolene": 0.01
+      },
+      "totalTerps": 1.85,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9408756,
+          "label": "1A40303000001F5000490892",
+          "quantity": 21.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-11-05"
+        }
+      ],
+      "price": 5.0,
+      "medPrice": 5.0,
+      "salePrice": 3.75,
+      "medSalePrice": 3.75,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750460",
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9458004,
       "packageCount": 1,
       "name": "SMG - Sour Diesel - 0.5g - 5 - multi",
@@ -27585,6 +27705,63 @@
       "medSalePrice": 30.0,
       "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4503832",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9408757,
+      "packageCount": 1,
+      "name": "SMG - Sunshine #4 - 0.5g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 16.0,
+      "unit": "Each",
+      "strainName": "Sunshine #4",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.18,
+        "totalCBD": 0.33,
+        "CBDA": 0.05,
+        "CBG": 0.98,
+        "CBN": 0.03,
+        "THCA": 32.11
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.09,
+        "humulene": 0.2,
+        "myrcene": 0.72,
+        "alpha-pinene": 0.1,
+        "caryophyllene": 0.51,
+        "beta-pinene": 0.1,
+        "ocimene": 0.08,
+        "limonene": 0.64,
+        "linalool": 0.13,
+        "terpinolene": 0.02,
+        "nerolidol": 0.01
+      },
+      "totalTerps": 2.71,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9408757,
+          "label": "1A40303000001F5000490893",
+          "quantity": 16.0,
+          "packagedDate": "2026-12-11",
+          "expirationDate": "2027-10-29"
+        }
+      ],
+      "price": 5.0,
+      "medPrice": 5.0,
+      "salePrice": 3.75,
+      "medSalePrice": 3.75,
+      "deal": "Tokin Tuesday! 25% OFF all Pre-Rolls",
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750461",
       "posCategory": "Pre-Rolls"
     },
     {
