@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T19:40:02.691307+00:00",
+  "generated_at": "2026-12-29T19:50:04.268809+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5933,7 +5933,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 25.0,
+      "quantity": 24.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5974,7 +5974,7 @@
         {
           "id": 9461963,
           "label": "1A4030300003522000234144",
-          "quantity": 25.0,
+          "quantity": 24.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-10"
         }
@@ -10287,6 +10287,69 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9476726,
+      "packageCount": 1,
+      "name": "Encore Dark Chocolate - Indica RSO - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.181,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.005,
+        "CBGA": 0.0,
+        "CBN": 0.004,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.28,
+          "CBGA": 0.0,
+          "CBN": 0.224,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9476726,
+          "label": "1A40303000017D5000119704",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-16",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9411231,
       "packageCount": 1,
       "name": "Encore Dark Chocolate - Sativa RSO - 10mg - 10pc*",
@@ -10473,6 +10536,260 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664665",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9476719,
+      "packageCount": 1,
+      "name": "Encore Gummies (RSO) - Tropical Mango - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.278,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.017,
+        "CBGA": 0.0,
+        "CBN": 0.003,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.595,
+          "CBGA": 0.0,
+          "CBN": 0.105,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9476719,
+          "label": "1A40303000017D5000119701",
+          "quantity": 24.0,
+          "packagedDate": "2026-11-10",
+          "expirationDate": "2027-11-10"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9476586,
+      "packageCount": 1,
+      "name": "Encore Gummies - Berry Burst - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.264,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.013,
+        "CBGA": 0.0,
+        "CBN": 0.003,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.07,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.455,
+          "CBGA": 0.0,
+          "CBN": 0.105,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9476586,
+          "label": "1A40303000017D5000119700",
+          "quantity": 24.0,
+          "packagedDate": "2026-10-14",
+          "expirationDate": "2027-10-14"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9476588,
+      "packageCount": 1,
+      "name": "Encore Gummies - Strawberry - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.286,
+        "CBC": 0.002,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.016,
+        "CBGA": 0.0,
+        "CBN": 0.002,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "CBC": 0.07,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.56,
+          "CBGA": 0.0,
+          "CBN": 0.07,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9476588,
+          "label": "1A40303000017D5000119703",
+          "quantity": 24.0,
+          "packagedDate": "2026-09-18",
+          "expirationDate": "2027-09-18"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9476721,
+      "packageCount": 1,
+      "name": "Encore Gummies - Strawberry Peach 2:1 CBD:THC - 10mg - 10pc*",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.291,
+        "totalCBD": 0.63,
+        "CBC": 0.004,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.013,
+        "CBGA": 0.0,
+        "CBN": 0.017,
+        "THCA": 0.0,
+        "THCV": 0.003
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 22.05,
+          "CBC": 0.14,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.455,
+          "CBGA": 0.0,
+          "CBN": 0.595,
+          "THCA": 0.0,
+          "THCV": 0.105
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9476721,
+          "label": "1A40303000017D5000119702",
+          "quantity": 24.0,
+          "packagedDate": "2026-10-28",
+          "expirationDate": "2027-10-28"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -16643,7 +16960,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 400.0,
+      "quantity": 396.5,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -16676,7 +16993,7 @@
         {
           "id": 8492080,
           "label": "1A40303000001F5000381854",
-          "quantity": 400.0,
+          "quantity": 396.5,
           "packagedDate": "2026-05-21",
           "expirationDate": "2027-05-11"
         }
@@ -17860,7 +18177,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 175.0,
+      "quantity": 168.0,
       "unit": "Grams",
       "strainName": "Funky Guava",
       "strainType": null,
@@ -17893,7 +18210,7 @@
         {
           "id": 9454106,
           "label": "1A40303000000CB000061473",
-          "quantity": 175.0,
+          "quantity": 168.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-11-27"
         }
@@ -21823,7 +22140,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 27.0,
+      "quantity": 26.0,
       "unit": "Each",
       "strainName": "'92 OG",
       "strainType": null,
@@ -21855,7 +22172,7 @@
         {
           "id": 9454101,
           "label": "1A40303000000CB000061468",
-          "quantity": 27.0,
+          "quantity": 26.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-11"
         }
@@ -22281,7 +22598,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 21.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": "Blue zangria 2",
       "strainType": null,
@@ -22316,7 +22633,7 @@
         {
           "id": 9391374,
           "label": "1A40303000000CB000060550",
-          "quantity": 21.0,
+          "quantity": 20.0,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-11-20"
         }
@@ -28659,6 +28976,69 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4736545",
       "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9331704,
+      "packageCount": 1,
+      "name": "SMG - Chem de la Chem - 454g",
+      "brand": null,
+      "producer": "Sunmed Growers",
+      "category": "Shake/Trim",
+      "metrcCategory": "Shake/Trim (by strain)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 450.23,
+      "unit": "Grams",
+      "strainName": "Chem de la Chem TC",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 30.48,
+        "totalCBD": 0.15,
+        "CBC": 0.01,
+        "CBDA": 0.05,
+        "CBDV": 0.01,
+        "CBG": 0.16,
+        "CBGA": 0.99,
+        "CBN": 0.0,
+        "THCA": 34.1,
+        "THCV": 0.13
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.07,
+        "humulene": 0.3,
+        "myrcene": 0.47,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.67,
+        "eudesmol": 0.01,
+        "beta-pinene": 0.1,
+        "camphene": 0.02,
+        "ocimene": 0.01,
+        "limonene": 0.64,
+        "linalool": 0.07,
+        "terpinolene": 0.02,
+        "nerolidol": 0.01
+      },
+      "totalTerps": 2.52,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9331704,
+          "label": "1A40303000001F5000482510",
+          "quantity": 450.23,
+          "packagedDate": "2026-11-24",
+          "expirationDate": null
+        }
+      ],
+      "price": 10.0,
+      "medPrice": 10.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Bulk Flower"
     },
     {
       "id": 9073217,
