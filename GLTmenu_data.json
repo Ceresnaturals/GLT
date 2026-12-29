@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T18:10:02.174111+00:00",
+  "generated_at": "2026-12-29T18:20:02.841621+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -159,7 +159,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -200,7 +200,7 @@
         {
           "id": 9401984,
           "label": "1A4030300003522000230179",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-08-26"
         }
@@ -5421,6 +5421,71 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9476584,
+      "packageCount": 1,
+      "name": "Avexia Microdose Tablets - 4:1 CBD:THC - 2.5mg - 40pc",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.805,
+        "totalCBD": 3.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.024,
+        "CBGA": 0.0,
+        "CBN": 0.005,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 Piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 2.5,
+        "minorsMgPerServing": {
+          "totalCBD": 9.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.072,
+          "CBGA": 0.0,
+          "CBN": 0.015,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9476584,
+          "label": "1A40303000017D5000119699",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-13",
+          "expirationDate": "2027-11-13"
+        }
+      ],
+      "price": 28.0,
+      "medPrice": 28.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9396501,
       "packageCount": 1,
       "name": "Beboe Gummy 100mg-Cloud 9 (Sparkling Pear) (1:1 THC:CBG)(Thick)-5mg-20 Pieces",
@@ -7381,7 +7446,7 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 5.0,
       "unit": "Each",
@@ -11778,7 +11843,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -11819,7 +11884,7 @@
         {
           "id": 9381963,
           "label": "1A4030300002009000123727",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-04-18"
         }
@@ -11908,7 +11973,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -11949,7 +12014,7 @@
         {
           "id": 9381965,
           "label": "1A4030300002009000123729",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-06-01"
         }
@@ -16716,7 +16781,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 408.5,
+      "quantity": 405.0,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -16749,7 +16814,7 @@
         {
           "id": 8492080,
           "label": "1A40303000001F5000381854",
-          "quantity": 408.5,
+          "quantity": 405.0,
           "packagedDate": "2026-05-21",
           "expirationDate": "2027-05-11"
         }
@@ -18753,7 +18818,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 101.5,
+      "quantity": 94.5,
       "unit": "Grams",
       "strainName": "Governmint Oasis",
       "strainType": null,
@@ -18786,7 +18851,7 @@
         {
           "id": 9461798,
           "label": "1A4030300003521000070768",
-          "quantity": 101.5,
+          "quantity": 94.5,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-12-05"
         }
@@ -20200,7 +20265,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.5,
+      "quantity": 14.0,
       "unit": "Grams",
       "strainName": "Chocolatina",
       "strainType": null,
@@ -20233,7 +20298,7 @@
         {
           "id": 9402176,
           "label": "1A4030300003521000070348",
-          "quantity": 17.5,
+          "quantity": 14.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-11-11"
         }
@@ -28919,7 +28984,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 455.29,
+      "quantity": 451.79,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -28965,7 +29030,7 @@
         {
           "id": 9229894,
           "label": "1A40303000001F5000467398",
-          "quantity": 9.7,
+          "quantity": 6.2,
           "packagedDate": "2026-11-04",
           "expirationDate": null
         }
@@ -29160,6 +29225,69 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4752482",
+      "posCategory": "Lotions & Balms"
+    },
+    {
+      "id": 9476715,
+      "packageCount": 1,
+      "name": "Avexia Lotion - Pain Relief - Infused Product - 60g",
+      "brand": null,
+      "producer": "FGM Processing",
+      "category": "Topical",
+      "metrcCategory": "Infused Non-Edibles",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 12.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.165,
+        "totalCBD": 0.164,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.008,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0
+      },
+      "dose": {
+        "servingSize": "",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 2.0,
+        "minorsMgPerServing": {
+          "totalCBD": 1.968,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.096,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": 1.97,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9476715,
+          "label": "1A40303000017D5000119698",
+          "quantity": 12.0,
+          "packagedDate": "2026-11-24",
+          "expirationDate": "2027-11-24"
+        }
+      ],
+      "price": 35.0,
+      "medPrice": 35.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Lotions & Balms"
     },
     {
@@ -32913,7 +33041,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": "Gorillaz",
       "strainType": null,
@@ -32952,7 +33080,7 @@
         {
           "id": 9290206,
           "label": "1A4030300004845000053790",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-10-28",
           "expirationDate": "2027-10-28"
         }
@@ -32976,7 +33104,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Permanent Marker",
       "strainType": null,
@@ -33013,7 +33141,7 @@
         {
           "id": 9289986,
           "label": "1A4030300004845000053791",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-08-13",
           "expirationDate": "2027-08-13"
         }
@@ -38958,7 +39086,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 13.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": "Banana Pancakes",
       "strainType": null,
@@ -38997,7 +39125,7 @@
         {
           "id": 9331497,
           "label": "1A40303000001F5000482503",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-15"
         }
