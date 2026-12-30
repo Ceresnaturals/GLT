@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T16:10:02.604846+00:00",
+  "generated_at": "2026-12-30T16:20:03.205615+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -4461,7 +4461,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4486,7 +4486,7 @@
         {
           "id": 9365915,
           "label": "1A40303000001F5000334302",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-11-03"
         }
@@ -4840,7 +4840,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4881,7 +4881,7 @@
         {
           "id": 9266456,
           "label": "1A40303000001F5000476181",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-09-27"
         }
@@ -11842,7 +11842,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -11883,7 +11883,7 @@
         {
           "id": 9381963,
           "label": "1A4030300002009000123727",
-          "quantity": 9.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-04-18"
         }
@@ -11907,7 +11907,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 15.0,
+      "quantity": 12.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -11948,7 +11948,7 @@
         {
           "id": 9381964,
           "label": "1A4030300002009000123728",
-          "quantity": 15.0,
+          "quantity": 12.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-05-16"
         }
@@ -19783,7 +19783,7 @@
       "category": "Flower",
       "metrcCategory": "Buds",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 336.0,
       "unit": "Grams",
@@ -21480,7 +21480,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": "Animal Scout",
       "strainType": null,
@@ -21514,7 +21514,7 @@
         {
           "id": 9459642,
           "label": "1A40303000003EA000250897",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-10-12"
         }
@@ -22812,7 +22812,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Berry Gelato",
       "strainType": null,
@@ -22845,7 +22845,7 @@
         {
           "id": 9002396,
           "label": "1A4030300004845000044235",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-09-02",
           "expirationDate": "2027-09-02"
         }
@@ -25005,7 +25005,7 @@
       "category": "Pre-Roll",
       "metrcCategory": "Buds",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 20.0,
       "unit": "Grams",
@@ -25111,65 +25111,6 @@
       "deal": "40% Off",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4721768",
       "posCategory": "Pre-Rolls"
-    },
-    {
-      "id": 8939239,
-      "packageCount": 1,
-      "name": "NH Double Krush Infused Preroll-.5g 2pk",
-      "brand": "NH",
-      "producer": "Kind Therapeutics USA",
-      "category": "Pre-Roll",
-      "metrcCategory": "Concentrate (Each)",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Double Krush",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 31.73,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 1.18,
-        "CBN": 0.0,
-        "THCA": 35.16,
-        "THCV": 0.2
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.13,
-        "humulene": 0.16,
-        "myrcene": 0.24,
-        "alpha-pinene": 0.03,
-        "caryophyllene": 0.57,
-        "eudesmol": 0.08,
-        "beta-pinene": 0.05,
-        "limonene": 0.35,
-        "linalool": 0.36,
-        "terpinolene": 0.02
-      },
-      "totalTerps": 2.25,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 8939239,
-          "label": "1A4030300003522000210576",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-01",
-          "expirationDate": "2027-05-14"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 12.0,
-      "medSalePrice": 12.0,
-      "deal": "40% Off",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4725500",
-      "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
       "id": 9262531,
@@ -27931,7 +27872,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 380.23,
+      "quantity": 376.73,
       "unit": "Grams",
       "strainName": "Chem de la Chem TC",
       "strainType": null,
@@ -27970,7 +27911,7 @@
         {
           "id": 9331704,
           "label": "1A40303000001F5000482510",
-          "quantity": 380.23,
+          "quantity": 376.73,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         }
@@ -33567,7 +33508,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 20.0,
       "unit": "Each",
@@ -35787,7 +35728,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": "Northern Lights",
       "strainType": null,
@@ -35822,7 +35763,7 @@
         {
           "id": 9431640,
           "label": "1A403030000283D000065980",
-          "quantity": 16.0,
+          "quantity": 15.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-30"
         }
