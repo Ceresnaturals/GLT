@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:50:31.844561+00:00",
+  "generated_at": "2026-12-30T22:00:04.808518+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -475,7 +475,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Afternoon Delight",
       "strainType": "Hybrid",
@@ -508,7 +508,7 @@
         {
           "id": 9100055,
           "label": "1A40303000003EA000261641",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-10-07",
           "expirationDate": "2027-08-19"
         }
@@ -2541,7 +2541,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Blueberry",
       "strainType": null,
@@ -2573,7 +2573,7 @@
         {
           "id": 9124803,
           "label": "1A4030300003522000219701",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-10-13",
           "expirationDate": "2027-09-20"
         }
@@ -12347,7 +12347,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -12388,7 +12388,7 @@
         {
           "id": 9381963,
           "label": "1A4030300002009000123727",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-04-18"
         }
@@ -17029,7 +17029,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 10.5,
+      "quantity": 3.5,
       "unit": "Grams",
       "strainName": "Animal Scout",
       "strainType": "Indica",
@@ -17063,7 +17063,7 @@
         {
           "id": 9039336,
           "label": "1A40303000003EA000258992",
-          "quantity": 10.5,
+          "quantity": 3.5,
           "packagedDate": "2026-09-23",
           "expirationDate": "2027-08-31"
         }
@@ -17256,7 +17256,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 417.57,
+      "quantity": 414.07,
       "unit": "Grams",
       "strainName": "Blue Beach Haze",
       "strainType": null,
@@ -17291,7 +17291,7 @@
         {
           "id": 8604861,
           "label": "1A40303000000C9000130238",
-          "quantity": 417.57,
+          "quantity": 414.07,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-07"
         }
@@ -17315,7 +17315,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 178.5,
+      "quantity": 175.0,
       "unit": "Grams",
       "strainName": "Blue Zangria 9",
       "strainType": null,
@@ -17362,7 +17362,7 @@
         {
           "id": 9041064,
           "label": "1A40303000000CB000053174",
-          "quantity": 91.0,
+          "quantity": 87.5,
           "packagedDate": "2026-09-23",
           "expirationDate": "2027-09-16"
         }
@@ -17500,7 +17500,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 245.0,
+      "quantity": 241.5,
       "unit": "Grams",
       "strainName": "Blueberry Cruffins",
       "strainType": null,
@@ -17533,7 +17533,7 @@
         {
           "id": 8380995,
           "label": "1A4030300000709000048072",
-          "quantity": 245.0,
+          "quantity": 241.5,
           "packagedDate": "2026-04-27",
           "expirationDate": "2027-03-10"
         }
@@ -19372,7 +19372,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 49.0,
+      "quantity": 42.0,
       "unit": "Grams",
       "strainName": "GMO",
       "strainType": "Indica",
@@ -19406,7 +19406,7 @@
         {
           "id": 9164138,
           "label": "1A40303000003EA000255073",
-          "quantity": 49.0,
+          "quantity": 42.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-09-16"
         }
@@ -21059,7 +21059,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 28.0,
+      "quantity": 24.5,
       "unit": "Grams",
       "strainName": "Lemon Splash",
       "strainType": null,
@@ -21094,7 +21094,7 @@
         {
           "id": 9440390,
           "label": "1A403030000025B000099196",
-          "quantity": 28.0,
+          "quantity": 24.5,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-11-19"
         }
@@ -22152,6 +22152,121 @@
       "posCategory": "Pre-Packed Flower"
     },
     {
+      "id": 9461241,
+      "packageCount": 1,
+      "name": "OGLK-EX-35",
+      "brand": null,
+      "producer": "Curio Cultivation",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 84.0,
+      "unit": "Grams",
+      "strainName": "OGLK",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 30.18,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.54,
+        "CBN": 0.0,
+        "THCA": 34.27,
+        "THCV": 0.19
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.13,
+        "humulene": 0.21,
+        "myrcene": 0.1,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.91,
+        "beta-pinene": 0.05,
+        "limonene": 0.43,
+        "linalool": 0.16
+      },
+      "totalTerps": 2.13,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9461241,
+          "label": "1A40303000000CD000093156",
+          "quantity": 84.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-23"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
+      "id": 9461240,
+      "packageCount": 1,
+      "name": "OREO-ED-BB-14",
+      "brand": null,
+      "producer": "Curio Cultivation",
+      "category": "Flower",
+      "metrcCategory": "Buds",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 168.0,
+      "unit": "Grams",
+      "strainName": "OREO",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 23.51,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.61,
+        "CBN": 0.0,
+        "THCA": 26.65,
+        "THCV": 0.9
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.17,
+        "myrcene": 0.33,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.52,
+        "beta-pinene": 0.07,
+        "ocimene": 0.1,
+        "limonene": 0.52,
+        "linalool": 0.09
+      },
+      "totalTerps": 2.09,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9461240,
+          "label": "1A40303000000CD000093155",
+          "quantity": 168.0,
+          "packagedDate": "2026-12-22",
+          "expirationDate": "2027-11-23"
+        }
+      ],
+      "price": 100.0,
+      "medPrice": 100.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Packed Flower"
+    },
+    {
       "id": 9297565,
       "packageCount": 1,
       "name": "Papaya Pre-Pack 3.5g",
@@ -22812,7 +22927,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 140.0,
+      "quantity": 126.0,
       "unit": "Grams",
       "strainName": "Banana Muffins",
       "strainType": null,
@@ -22846,7 +22961,7 @@
         {
           "id": 9475852,
           "label": "1A4030300003A3C000098735",
-          "quantity": 140.0,
+          "quantity": 126.0,
           "packagedDate": "2026-12-15",
           "expirationDate": "2027-12-15"
         }
@@ -22972,63 +23087,6 @@
       "deal": null,
       "orderUrl": null,
       "posCategory": "Pre-Packed Flower"
-    },
-    {
-      "id": 9306040,
-      "packageCount": 1,
-      "name": "Savvy Flower - Grape Junky - 3.5g",
-      "brand": "Savvy",
-      "producer": "Freestate Wellness",
-      "category": "Flower",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 3.5,
-      "unit": "Grams",
-      "strainName": "Grape Junky",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 25.37,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 1.19,
-        "CBN": 0.0,
-        "THCA": 28.48,
-        "THCV": 0.11
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.1,
-        "humulene": 0.18,
-        "myrcene": 0.35,
-        "alpha-pinene": 0.04,
-        "caryophyllene": 0.63,
-        "beta-pinene": 0.06,
-        "limonene": 0.43,
-        "linalool": 0.34
-      },
-      "totalTerps": 2.26,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9306040,
-          "label": "1A4030300003A3C000096162",
-          "quantity": 3.5,
-          "packagedDate": "2026-11-04",
-          "expirationDate": "2027-11-04"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
     },
     {
       "id": 8977157,
@@ -23214,7 +23272,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 52.5,
+      "quantity": 49.0,
       "unit": "Grams",
       "strainName": "Orange Pound Cake",
       "strainType": null,
@@ -23248,7 +23306,7 @@
         {
           "id": 9449031,
           "label": "1A4030300003A3C000098196",
-          "quantity": 52.5,
+          "quantity": 49.0,
           "packagedDate": "2026-12-03",
           "expirationDate": "2027-12-03"
         }
@@ -33951,7 +34009,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Bad Assle Melted AIO Helly Meltz",
       "strainType": null,
@@ -33980,7 +34038,7 @@
         {
           "id": 8820798,
           "label": "1A403030000012E000181567",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-08-05",
           "expirationDate": "2027-06-13"
         }
@@ -34581,7 +34639,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Blue Hawaiian",
       "strainType": null,
@@ -34615,7 +34673,7 @@
         {
           "id": 9005668,
           "label": "1A4030300000C83000088090",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-09-16",
           "expirationDate": "2027-09-09"
         }
@@ -37475,7 +37533,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": "Gas Guzzler",
       "strainType": "Hybrid",
@@ -37515,7 +37573,7 @@
         {
           "id": 9164263,
           "label": "1A40303000003EA000255075",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-10-06"
         }
@@ -42104,7 +42162,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Purple Koala",
       "strainType": null,
@@ -42137,7 +42195,7 @@
         {
           "id": 8134431,
           "label": "1A40303000039D1000070615",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-02-27",
           "expirationDate": "2027-01-22"
         }
@@ -45409,64 +45467,6 @@
       "deal": "Waxy Wednesday! 25% off Kind Tree Brands",
       "orderUrl": null,
       "posCategory": "Disposables"
-    },
-    {
-      "id": 8944140,
-      "packageCount": 1,
-      "name": "Vanilla Sparkle Cartridge (NCD) - &Shine (Indica) - 1000mg",
-      "brand": "&Shine",
-      "producer": "Chesapeake Alternatives",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Vanilla Sparkle",
-      "strainType": "Indica",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 85.88,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 4.19,
-        "CBGA": 0.0,
-        "CBN": 0.47,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.24,
-        "humulene": 0.29,
-        "myrcene": 0.15,
-        "alpha-pinene": 0.29,
-        "caryophyllene": 1.02,
-        "beta-pinene": 0.25,
-        "limonene": 1.79,
-        "linalool": 0.46,
-        "terpinolene": 0.1
-      },
-      "totalTerps": 5.0,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 8944140,
-          "label": "1A40303000003EA000264753",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-02",
-          "expirationDate": "2027-06-25"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": "Cartridges"
     },
     {
       "id": 9478490,
