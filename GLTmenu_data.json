@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:30:02.362085+00:00",
+  "generated_at": "2026-12-30T21:40:03.821896+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -7470,16 +7470,17 @@
     },
     {
       "id": 9310857,
-      "packageCount": 1,
+      "packageCount": 2,
       "name": "Curio Wellness Elderberry Hibiscus 40mg Chews-40mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 6.0,
+      "quantity": 30.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7521,6 +7522,13 @@
           "quantity": 6.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-09-22"
+        },
+        {
+          "id": 9484218,
+          "label": "1A403030000012D000296006",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-29",
+          "expirationDate": "2027-12-09"
         }
       ],
       "price": 45.0,
@@ -7794,16 +7802,17 @@
     },
     {
       "id": 9405170,
-      "packageCount": 1,
+      "packageCount": 2,
       "name": "Curio Wellness Sleep 2:1 Slumberberry Chews-5mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 25.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7844,6 +7853,13 @@
           "label": "1A403030000012D000292391",
           "quantity": 1.0,
           "packagedDate": "2026-12-10",
+          "expirationDate": "2027-11-09"
+        },
+        {
+          "id": 9483987,
+          "label": "1A403030000012D000296010",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-29",
           "expirationDate": "2027-11-09"
         }
       ],
@@ -8048,16 +8064,17 @@
     },
     {
       "id": 9339879,
-      "packageCount": 1,
+      "packageCount": 2,
       "name": "Curio Wellness White Peach 40mg Chews-40mg-10",
       "brand": "Curio Wellness",
       "producer": "Curio Manufacturing",
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 3.0,
+      "quantity": 27.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8099,6 +8116,13 @@
           "quantity": 3.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-15"
+        },
+        {
+          "id": 9484219,
+          "label": "1A403030000012D000296009",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-29",
+          "expirationDate": "2027-11-18"
         }
       ],
       "price": 45.0,
@@ -21135,7 +21159,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "'92 OG",
       "strainType": null,
@@ -21167,7 +21191,7 @@
         {
           "id": 9454101,
           "label": "1A40303000000CB000061468",
-          "quantity": 20.0,
+          "quantity": 18.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-11"
         }
@@ -31612,7 +31636,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": "OG Lime Killer",
       "strainType": null,
@@ -31646,7 +31670,7 @@
         {
           "id": 9310671,
           "label": "1A403030000012D000285722",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-10-29"
         }
@@ -38568,7 +38592,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Peaches & Creme",
       "strainType": null,
@@ -38600,7 +38624,7 @@
         {
           "id": 9476771,
           "label": "1A40303000017D5000119707",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-14",
           "expirationDate": "2027-12-14"
         }
@@ -38624,7 +38648,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Rainbow Sherbet",
       "strainType": null,
@@ -38658,7 +38682,7 @@
         {
           "id": 9476590,
           "label": "1A40303000017D5000119705",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-14",
           "expirationDate": "2027-12-14"
         }
@@ -38682,7 +38706,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Strawberry Jam",
       "strainType": null,
@@ -38714,7 +38738,7 @@
         {
           "id": 9476769,
           "label": "1A40303000017D5000119706",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-14",
           "expirationDate": "2027-12-14"
         }
