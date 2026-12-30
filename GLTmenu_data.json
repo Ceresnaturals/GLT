@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T21:10:02.147221+00:00",
+  "generated_at": "2026-12-30T21:20:02.190020+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -159,7 +159,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -200,7 +200,7 @@
         {
           "id": 9401984,
           "label": "1A4030300003522000230179",
-          "quantity": 5.0,
+          "quantity": 3.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-08-26"
         }
@@ -4170,7 +4170,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4200,7 +4200,7 @@
         {
           "id": 9236825,
           "label": "1A403030000012D000278764",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-05",
           "expirationDate": "2027-09-10"
         }
@@ -4840,7 +4840,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4867,7 +4867,7 @@
         {
           "id": 9408665,
           "label": "1A40303000001F5000490907",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-12"
         }
@@ -4956,7 +4956,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4997,7 +4997,7 @@
         {
           "id": 9303397,
           "label": "1A4030300000C83000084601",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-09-16"
         }
@@ -7668,7 +7668,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7707,7 +7707,7 @@
         {
           "id": 9310863,
           "label": "1A403030000012D000285727",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-09-09"
         }
@@ -10244,69 +10244,6 @@
       "medSalePrice": 17.5,
       "deal": "Waxy Wednesday! 30% off Verano Brands",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4577393",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 9411168,
-      "packageCount": 1,
-      "name": "Encore Gummies (RSO) - Sour Black Cherry - 10mg - 10pc*",
-      "brand": null,
-      "producer": "FGM Processing",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.26,
-        "CBC": 0.004,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.012,
-        "CBGA": 0.0,
-        "CBN": 0.003,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 Piece",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "CBC": 0.14,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.42,
-          "CBGA": 0.0,
-          "CBN": 0.105,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9411168,
-          "label": "1A40303000017D5000116904",
-          "quantity": 1.0,
-          "packagedDate": "2026-10-02",
-          "expirationDate": "2027-10-02"
-        }
-      ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 17.5,
-      "medSalePrice": 17.5,
-      "deal": "Waxy Wednesday! 30% off Verano Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=3664665",
       "posCategory": "Edibles"
     },
     {
@@ -20613,7 +20550,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 70.0,
+      "quantity": 66.5,
       "unit": "Grams",
       "strainName": "Motorbreath",
       "strainType": null,
@@ -20647,7 +20584,7 @@
         {
           "id": 9475858,
           "label": "1A4030300003A3C000098736",
-          "quantity": 70.0,
+          "quantity": 66.5,
           "packagedDate": "2026-12-03",
           "expirationDate": "2027-12-03"
         }
@@ -21026,7 +20963,7 @@
       "category": "Pre-Roll",
       "metrcCategory": "Raw Prerolls",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 8.0,
       "unit": "Each",
@@ -21717,7 +21654,7 @@
       "category": "Pre-Roll",
       "metrcCategory": "Infused Joints",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 21.0,
       "unit": "Each",
@@ -22004,7 +21941,7 @@
       "category": "Pre-Roll",
       "metrcCategory": "Buds",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 40.0,
       "unit": "Grams",
@@ -28553,7 +28490,7 @@
       "category": "Topical",
       "metrcCategory": "Infused Non-Edibles",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 6.0,
       "unit": "Each",
@@ -30797,7 +30734,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 9.0,
       "unit": "Each",
@@ -31847,7 +31784,7 @@
       "category": "Vape",
       "metrcCategory": "Vape Cart",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 9.0,
       "unit": "Each",
@@ -34360,7 +34297,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": "Juicy Melonz Melted AIO Helly Meltz",
       "strainType": null,
@@ -34392,7 +34329,7 @@
         {
           "id": 9431116,
           "label": "1A403030000012E000227281",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-11-28"
         }
@@ -39313,7 +39250,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "Banana Pancakes",
       "strainType": null,
@@ -39350,7 +39287,7 @@
         {
           "id": 9265935,
           "label": "1A40303000001F5000476091",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-10-01"
         }
