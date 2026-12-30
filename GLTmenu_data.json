@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:00:02.383022+00:00",
+  "generated_at": "2026-12-30T15:10:02.947204+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -1109,7 +1109,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Creme de la Chem",
       "strainType": null,
@@ -1146,7 +1146,7 @@
         {
           "id": 9408762,
           "label": "1A40303000001F5000490900",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-05-04"
         }
@@ -1706,7 +1706,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Ice Cream Cake",
       "strainType": null,
@@ -1741,7 +1741,7 @@
         {
           "id": 8974572,
           "label": "1A40303000001F5000428944",
-          "quantity": 3.0,
+          "quantity": 1.0,
           "packagedDate": "2026-09-09",
           "expirationDate": "2027-06-08"
         }
@@ -10617,7 +10617,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 24.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10656,7 +10656,7 @@
         {
           "id": 9476588,
           "label": "1A40303000017D5000119703",
-          "quantity": 24.0,
+          "quantity": 22.0,
           "packagedDate": "2026-09-18",
           "expirationDate": "2027-09-18"
         }
@@ -19033,7 +19033,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 70.0,
+      "quantity": 56.0,
       "unit": "Grams",
       "strainName": "Deep Fried Ice Cream",
       "strainType": null,
@@ -19066,7 +19066,7 @@
         {
           "id": 9311631,
           "label": "1A403030000025B000096739",
-          "quantity": 70.0,
+          "quantity": 56.0,
           "packagedDate": "2026-11-03",
           "expirationDate": "2027-10-28"
         }
@@ -20016,7 +20016,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 84.0,
+      "quantity": 70.0,
       "unit": "Grams",
       "strainName": "Strawberry Jelly",
       "strainType": null,
@@ -20051,7 +20051,7 @@
         {
           "id": 9401969,
           "label": "1A4030300003521000070349",
-          "quantity": 84.0,
+          "quantity": 70.0,
           "packagedDate": "2026-12-10",
           "expirationDate": "2027-10-28"
         }
@@ -21583,61 +21583,6 @@
       "deal": "Waxy Wednesday! 30% OFF Concentrates",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4727177",
       "posCategory": "Infused Pre-Roll/Concentrate"
-    },
-    {
-      "id": 9337580,
-      "packageCount": 1,
-      "name": "BTY OG Garcia Hand Picked - Pre-rolls - 1 g",
-      "brand": "Garcia Hand Picked",
-      "producer": "Holistic Industries",
-      "category": "Pre-Roll",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Grams",
-      "strainName": "BTY OG",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 22.86,
-        "totalCBD": 0.05,
-        "CBC": 0.0,
-        "CBDA": 0.06,
-        "CBDV": 0.0,
-        "CBG": 0.11,
-        "CBGA": 0.83,
-        "CBN": 0.0,
-        "THCA": 23.69,
-        "THCV": 0.15
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.12,
-        "myrcene": 0.07,
-        "caryophyllene": 0.38,
-        "limonene": 0.06,
-        "linalool": 0.13
-      },
-      "totalTerps": 0.84,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9337580,
-          "label": "1A403030000012E000215233",
-          "quantity": 2.0,
-          "packagedDate": "2026-11-25",
-          "expirationDate": "2027-08-28"
-        }
-      ],
-      "price": 10.0,
-      "medPrice": 10.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4737069",
-      "posCategory": "Pre-Rolls"
     },
     {
       "id": 8946665,
@@ -23383,64 +23328,6 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
-      "id": 9431220,
-      "packageCount": 1,
-      "name": "HLV Strawberry Haze Juicy Stickz 2 pk - 1 g",
-      "brand": null,
-      "producer": "Holistic Industries",
-      "category": "Pre-Roll",
-      "metrcCategory": "Infused Joints",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 4.0,
-      "unit": "Each",
-      "strainName": "Strawberry Haze",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 35.61,
-        "totalCBD": 0.11,
-        "CBC": 0.1,
-        "CBDA": 0.04,
-        "CBDV": 0.0,
-        "CBG": 0.71,
-        "CBGA": 0.39,
-        "CBN": 0.23,
-        "THCA": 15.59,
-        "THCV": 0.11
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.07,
-        "myrcene": 0.12,
-        "alpha-pinene": 0.13,
-        "caryophyllene": 0.23,
-        "beta-pinene": 0.03,
-        "ocimene": 0.03,
-        "limonene": 0.13,
-        "linalool": 0.32
-      },
-      "totalTerps": 1.16,
-      "dominantTerpene": "linalool",
-      "packages": [
-        {
-          "id": 9431220,
-          "label": "1A403030000012E000227223",
-          "quantity": 4.0,
-          "packagedDate": "2026-12-16",
-          "expirationDate": "2027-09-23"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 14.0,
-      "medSalePrice": 14.0,
-      "deal": "Waxy Wednesday! 30% OFF Concentrates",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4751374",
-      "posCategory": "Infused Pre-Roll/Concentrate"
-    },
-    {
       "id": 9262577,
       "packageCount": 1,
       "name": "In House Kiwi Berry Drip-.75g",
@@ -25005,7 +24892,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 15.0,
+      "quantity": 13.0,
       "unit": "Grams",
       "strainName": "Mule Fuel",
       "strainType": null,
@@ -25039,7 +24926,7 @@
         {
           "id": 9431193,
           "label": "1A403030000012E000227218",
-          "quantity": 15.0,
+          "quantity": 13.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-20"
         }
@@ -26905,7 +26792,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -26938,7 +26825,7 @@
         {
           "id": 9408757,
           "label": "1A40303000001F5000490893",
-          "quantity": 6.0,
+          "quantity": 1.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-10-29"
         }
