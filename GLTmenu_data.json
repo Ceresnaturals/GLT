@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:10:02.840540+00:00",
+  "generated_at": "2026-12-31T17:20:03.968122+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5861,7 +5861,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 15.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5902,7 +5902,7 @@
         {
           "id": 9461953,
           "label": "1A4030300003522000234138",
-          "quantity": 17.0,
+          "quantity": 15.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-25"
         }
@@ -5926,7 +5926,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 23.0,
+      "quantity": 22.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5967,7 +5967,7 @@
         {
           "id": 9461963,
           "label": "1A4030300003522000234144",
-          "quantity": 23.0,
+          "quantity": 22.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-10"
         }
@@ -9959,7 +9959,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10000,7 +10000,7 @@
         {
           "id": 9274617,
           "label": "1A403030000012D000279620",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-08-11"
         }
@@ -13601,7 +13601,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13642,7 +13642,7 @@
         {
           "id": 9308586,
           "label": "1A40303000003EA000296763",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-09-22"
         }
@@ -16729,7 +16729,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 308.0,
+      "quantity": 294.0,
       "unit": "Grams",
       "strainName": "Animal Scout",
       "strainType": "Indica",
@@ -16763,7 +16763,7 @@
         {
           "id": 9459461,
           "label": "1A40303000003EA000250895",
-          "quantity": 308.0,
+          "quantity": 294.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-12"
         }
@@ -16845,7 +16845,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 77.0,
+      "quantity": 73.5,
       "unit": "Grams",
       "strainName": "Banana Puddintain",
       "strainType": null,
@@ -16874,7 +16874,7 @@
         {
           "id": 9432862,
           "label": "1A40303000001F5000493221",
-          "quantity": 77.0,
+          "quantity": 73.5,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-07-24"
         }
@@ -17543,7 +17543,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 84.0,
+      "quantity": 80.5,
       "unit": "Grams",
       "strainName": "BKRZ",
       "strainType": null,
@@ -17576,7 +17576,7 @@
         {
           "id": 9486785,
           "label": "1A40303000000CD000093524",
-          "quantity": 84.0,
+          "quantity": 80.5,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-12-09"
         }
@@ -18418,7 +18418,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 70.0,
+      "quantity": 66.5,
       "unit": "Grams",
       "strainName": "Super Boof",
       "strainType": null,
@@ -18456,7 +18456,7 @@
         {
           "id": 9454988,
           "label": "1A4030300004845000060333",
-          "quantity": 70.0,
+          "quantity": 66.5,
           "packagedDate": "2026-12-08",
           "expirationDate": "2027-12-08"
         }
@@ -22861,7 +22861,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 49.0,
+      "quantity": 45.5,
       "unit": "Grams",
       "strainName": "Orange Pound Cake",
       "strainType": null,
@@ -22895,7 +22895,7 @@
         {
           "id": 9449031,
           "label": "1A4030300003A3C000098196",
-          "quantity": 49.0,
+          "quantity": 45.5,
           "packagedDate": "2026-12-03",
           "expirationDate": "2027-12-03"
         }
@@ -23722,6 +23722,63 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9488066,
+      "packageCount": 1,
+      "name": "Afternoon Delight #4 5 Pack - Dogwalkers (Stay) - 1.75g - Multi",
+      "brand": "Dogwalkers",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Afternoon Delight #4",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 28.42,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.74,
+        "CBN": 0.0,
+        "THCA": 32.2,
+        "THCV": 0.17
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.11,
+        "humulene": 0.22,
+        "myrcene": 0.32,
+        "alpha-pinene": 0.07,
+        "caryophyllene": 0.77,
+        "beta-pinene": 0.11,
+        "limonene": 0.9,
+        "linalool": 0.33
+      },
+      "totalTerps": 3.06,
+      "dominantTerpene": "limonene",
+      "packages": [
+        {
+          "id": 9488066,
+          "label": "1A40303000003EA000242795",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-11-09"
+        }
+      ],
+      "price": 30.0,
+      "medPrice": 30.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9271375,
       "packageCount": 1,
       "name": "Afternoon Delight #4 Big Dogs- Dogwalkers (Stay) - 0.75g",
@@ -23777,6 +23834,63 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174368",
+      "posCategory": "Pre-Rolls"
+    },
+    {
+      "id": 9488067,
+      "packageCount": 1,
+      "name": "Animal Face 5 Pack - Dogwalkers (Sit) - 1.75g - Multi",
+      "brand": "Dogwalkers",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Animal Face",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 29.05,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 1.34,
+        "CBN": 0.0,
+        "THCA": 32.11,
+        "THCV": 0.12
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.19,
+        "myrcene": 0.91,
+        "alpha-pinene": 0.05,
+        "caryophyllene": 0.77,
+        "beta-pinene": 0.07,
+        "limonene": 0.64,
+        "linalool": 0.49
+      },
+      "totalTerps": 3.36,
+      "dominantTerpene": "myrcene",
+      "packages": [
+        {
+          "id": 9488067,
+          "label": "1A40303000003EA000242796",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-09-24"
+        }
+      ],
+      "price": 30.0,
+      "medPrice": 30.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Pre-Rolls"
     },
     {
@@ -26097,6 +26211,66 @@
       "posCategory": "Pre-Rolls"
     },
     {
+      "id": 9488065,
+      "packageCount": 1,
+      "name": "Golden Pineapple OG 5 Pack - Dogwalkers (Play) - 1.75g - Multi",
+      "brand": "Dogwalkers",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Raw Prerolls",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Golden Pineapple",
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 23.57,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.18,
+        "CBGA": 2.21,
+        "CBN": 0.0,
+        "THCA": 25.91,
+        "THCV": 0.8
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.08,
+        "humulene": 0.15,
+        "myrcene": 0.28,
+        "alpha-pinene": 0.06,
+        "caryophyllene": 0.57,
+        "eudesmol": 0.13,
+        "beta-pinene": 0.08,
+        "ocimene": 0.38,
+        "limonene": 0.16,
+        "linalool": 0.08,
+        "terpinolene": 0.79
+      },
+      "totalTerps": 3.02,
+      "dominantTerpene": "terpinolene",
+      "packages": [
+        {
+          "id": 9488065,
+          "label": "1A40303000003EA000242794",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-10-02"
+        }
+      ],
+      "price": 30.0,
+      "medPrice": 30.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Pre-Rolls"
+    },
+    {
       "id": 9459641,
       "packageCount": 1,
       "name": "Graham Cracker 5 Pack - Dogwalkers (Sit) - 1.75g - Multi",
@@ -26855,65 +27029,6 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
-      "id": 8952597,
-      "packageCount": 1,
-      "name": "Kaviar Mini Pre-rolls (Hybrid)-5x0.6g",
-      "brand": "Kaviar",
-      "producer": "Curio Manufacturing",
-      "category": "Pre-Roll",
-      "metrcCategory": "Concentrate (Each)",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": "Hybrid",
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 38.94,
-        "CBC": 0.43,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.51,
-        "CBN": 0.36,
-        "THCA": 13.29,
-        "THCV": 0.21
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.1,
-        "humulene": 0.08,
-        "myrcene": 0.33,
-        "alpha-pinene": 0.02,
-        "caryophyllene": 0.28,
-        "eudesmol": 0.12,
-        "beta-pinene": 0.02,
-        "ocimene": 0.04,
-        "limonene": 0.22,
-        "linalool": 0.14
-      },
-      "totalTerps": 1.54,
-      "dominantTerpene": "myrcene",
-      "packages": [
-        {
-          "id": 8952597,
-          "label": "1A403030000012D000265618",
-          "quantity": 1.0,
-          "packagedDate": "2026-09-03",
-          "expirationDate": "2027-06-11"
-        }
-      ],
-      "price": 50.0,
-      "medPrice": 50.0,
-      "salePrice": 35.0,
-      "medSalePrice": 35.0,
-      "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4562732",
-      "posCategory": "Infused Pre-Roll/Concentrate"
-    },
-    {
       "id": 9462567,
       "packageCount": 1,
       "name": "Kaviar Mini Pre-rolls (Indica)-5x0.6g",
@@ -27041,7 +27156,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 29.0,
+      "quantity": 28.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Sativa",
@@ -27075,7 +27190,7 @@
         {
           "id": 9483978,
           "label": "1A403030000012D000296002",
-          "quantity": 29.0,
+          "quantity": 28.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-09-26"
         }
@@ -29613,6 +29728,63 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9488069,
+      "packageCount": 1,
+      "name": "Rythm 5 Pack (Infused) - Blueberry Kush (Indica Dominant) - 2.5g - Multi",
+      "brand": "Rythm",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Blueberry Kush",
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 39.53,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.63,
+        "CBN": 0.0,
+        "THCA": 43.4,
+        "THCV": 0.25
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.09,
+        "humulene": 0.1,
+        "myrcene": 0.03,
+        "caryophyllene": 0.46,
+        "beta-pinene": 0.02,
+        "limonene": 0.1,
+        "linalool": 0.16,
+        "terpinolene": 0.05
+      },
+      "totalTerps": 1.2,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9488069,
+          "label": "1A40303000003EA000242798",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-11-16"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 9429268,
       "packageCount": 1,
       "name": "Rythm 5 Pack (Infused) - Durban Poison (Sativa Dominant) - 2.5g - Multi",
@@ -29730,6 +29902,63 @@
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
+      "id": 9488068,
+      "packageCount": 1,
+      "name": "Rythm 5 Pack (Infused) - Maui Wowie (Sativa Dominant) - 2.5g - Multi",
+      "brand": "Rythm",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Infused Joints",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Maui Wowie",
+      "strainType": "Sativa",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 38.91,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.5,
+        "CBN": 0.0,
+        "THCA": 41.65,
+        "THCV": 0.18
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.09,
+        "humulene": 0.14,
+        "myrcene": 0.12,
+        "alpha-pinene": 0.04,
+        "caryophyllene": 0.56,
+        "beta-pinene": 0.03,
+        "limonene": 0.08,
+        "linalool": 0.17
+      },
+      "totalTerps": 1.37,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9488068,
+          "label": "1A40303000003EA000242797",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-12-07"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
       "id": 9396507,
       "packageCount": 1,
       "name": "Rythm 5 Pack (Infused) - Pineapple Express (Hybrid) - 2.5g",
@@ -29841,6 +30070,61 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4582124",
+      "posCategory": "Infused Pre-Roll/Concentrate"
+    },
+    {
+      "id": 9488070,
+      "packageCount": 1,
+      "name": "Rythm 5 Pack (Infused) - Watermelon Z (Indica Dominant) - 2.5g",
+      "brand": "Rythm",
+      "producer": "Chesapeake Alternatives",
+      "category": "Pre-Roll",
+      "metrcCategory": "Concentrate (Each)",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": "Watermelon Z",
+      "strainType": "Indica",
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 43.46,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.69,
+        "CBN": 0.0,
+        "THCA": 48.23,
+        "THCV": 0.34
+      },
+      "dose": null,
+      "terpenes": {
+        "bisabolol": 0.11,
+        "humulene": 0.26,
+        "caryophyllene": 1.12,
+        "limonene": 0.05,
+        "linalool": 0.27,
+        "nerolidol": 0.11
+      },
+      "totalTerps": 2.02,
+      "dominantTerpene": "caryophyllene",
+      "packages": [
+        {
+          "id": 9488070,
+          "label": "1A40303000003EA000242799",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-09-09"
+        }
+      ],
+      "price": 45.0,
+      "medPrice": 45.0,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Infused Pre-Roll/Concentrate"
     },
     {
@@ -30026,7 +30310,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 32.0,
+      "quantity": 31.0,
       "unit": "Each",
       "strainName": "Banana Junky",
       "strainType": null,
@@ -30058,7 +30342,7 @@
         {
           "id": 9305034,
           "label": "1A40303000001F5000480363",
-          "quantity": 32.0,
+          "quantity": 31.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-22"
         }
@@ -30253,7 +30537,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": "Sour Diesel",
       "strainType": null,
@@ -30284,7 +30568,7 @@
         {
           "id": 9408756,
           "label": "1A40303000001F5000490892",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-11-05"
         }
