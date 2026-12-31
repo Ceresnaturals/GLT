@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:00:02.449676+00:00",
+  "generated_at": "2026-12-31T19:10:03.827901+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5038,7 +5038,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 19.0,
+      "quantity": 18.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5079,7 +5079,7 @@
         {
           "id": 9408789,
           "label": "1A40303000001F5000490904",
-          "quantity": 19.0,
+          "quantity": 18.0,
           "packagedDate": "2026-12-11",
           "expirationDate": "2027-08-18"
         }
@@ -5103,7 +5103,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5144,7 +5144,7 @@
         {
           "id": 9365916,
           "label": "1A40303000001F5000334303",
-          "quantity": 18.0,
+          "quantity": 17.0,
           "packagedDate": "2026-12-02",
           "expirationDate": "2027-10-20"
         }
@@ -5441,17 +5441,66 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9455968,
+      "id": 9480054,
       "packageCount": 1,
-      "name": "Tall- (XO) Juicy Peach - 10mg - 1",
+      "name": "Tall - Hibiscus Cherry Lime - 10mg - 1",
       "brand": null,
       "producer": "Evermore Cannabis",
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor"
+        "Vault"
       ],
-      "quantity": 4.0,
+      "quantity": 24.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.0,
+        "totalCBD": 10.8
+      },
+      "dose": {
+        "servingSize": "1 can, 12 fl. oz.",
+        "totalThcMg": 10.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 36740.952
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9480054,
+          "label": "1A4030300000C83000096244",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-29",
+          "expirationDate": "2027-11-04"
+        }
+      ],
+      "price": 6.0,
+      "medPrice": 6.0,
+      "salePrice": 4.5,
+      "medSalePrice": 4.5,
+      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9480227,
+      "packageCount": 1,
+      "name": "Tall- (XO) Dragon Fruit - 10mg - 1",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Drink",
+      "metrcCategory": "Infused Liquid Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 24.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5489,6 +5538,79 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9480227,
+          "label": "1A4030300000C83000096243",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-29",
+          "expirationDate": "2027-10-07"
+        }
+      ],
+      "price": 6.0,
+      "medPrice": 6.0,
+      "salePrice": 4.5,
+      "medSalePrice": 4.5,
+      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9480055,
+      "packageCount": 2,
+      "name": "Tall- (XO) Juicy Peach - 10mg - 1",
+      "brand": null,
+      "producer": "Evermore Cannabis",
+      "category": "Drink",
+      "metrcCategory": "Infused Liquid Edible",
+      "locations": [
+        "Sales Floor",
+        "Vault"
+      ],
+      "quantity": 28.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 0.003,
+        "totalCBD": 0.0,
+        "CBC": 0.0,
+        "CBDA": 0.0,
+        "CBDV": 0.0,
+        "CBG": 0.0,
+        "CBGA": 0.0,
+        "CBN": 0.0,
+        "THCA": 0.0,
+        "THCV": 0.0
+      },
+      "dose": {
+        "servingSize": "1 can, 12 fl. oz.",
+        "totalThcMg": 10.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0,
+          "CBC": 0.0,
+          "CBDA": 0.0,
+          "CBDV": 0.0,
+          "CBG": 0.0,
+          "CBGA": 0.0,
+          "CBN": 0.0,
+          "THCA": 0.0,
+          "THCV": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9480055,
+          "label": "1A4030300000C83000096245",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-29",
+          "expirationDate": "2027-10-07"
+        },
         {
           "id": 9455968,
           "label": "1A4030300000C83000096050",
@@ -6333,7 +6455,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 21.0,
+      "quantity": 20.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6372,7 +6494,7 @@
         {
           "id": 9461891,
           "label": "1A4030300003522000234140",
-          "quantity": 21.0,
+          "quantity": 20.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-26"
         }
@@ -6842,7 +6964,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 36.0,
+      "quantity": 34.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6883,7 +7005,7 @@
         {
           "id": 9461959,
           "label": "1A4030300003522000234142",
-          "quantity": 36.0,
+          "quantity": 34.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-28"
         }
@@ -7421,7 +7543,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7460,7 +7582,7 @@
         {
           "id": 9461942,
           "label": "1A4030300003522000234130",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-05-07"
         }
@@ -7668,7 +7790,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7709,7 +7831,7 @@
         {
           "id": 9339883,
           "label": "1A403030000012D000286614",
-          "quantity": 5.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-27"
         }
@@ -8247,7 +8369,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -8295,7 +8417,7 @@
         {
           "id": 8952842,
           "label": "1A403030000012D000265621",
-          "quantity": 8.0,
+          "quantity": 5.0,
           "packagedDate": "2026-09-03",
           "expirationDate": "2027-04-15"
         }
@@ -11670,71 +11792,6 @@
       "medSalePrice": 15.0,
       "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4735555",
-      "posCategory": "Edibles"
-    },
-    {
-      "id": 9381862,
-      "packageCount": 1,
-      "name": "HiColor Dream Gummies Blackberry 1:1|Edible Product|10mg|10ct",
-      "brand": "HiColor",
-      "producer": "Marymed",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 5.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.24,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.24,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1pc",
-        "totalThcMg": 100.0,
-        "thcMgPerServing": 10.0,
-        "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 10.206,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9381862,
-          "label": "1A4030300002009000123723",
-          "quantity": 5.0,
-          "packagedDate": "2026-12-07",
-          "expirationDate": "2027-04-20"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 15.0,
-      "medSalePrice": 15.0,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174631",
       "posCategory": "Edibles"
     },
     {
@@ -17569,7 +17626,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 279.0,
+      "quantity": 275.5,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -17602,7 +17659,7 @@
         {
           "id": 8492080,
           "label": "1A40303000001F5000381854",
-          "quantity": 279.0,
+          "quantity": 275.5,
           "packagedDate": "2026-05-21",
           "expirationDate": "2027-05-11"
         }
@@ -17968,7 +18025,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 73.5,
+      "quantity": 70.0,
       "unit": "Grams",
       "strainName": "MICA",
       "strainType": null,
@@ -18003,7 +18060,7 @@
         {
           "id": 9486902,
           "label": "1A40303000000CD000093525",
-          "quantity": 73.5,
+          "quantity": 70.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-11-30"
         }
@@ -22064,7 +22121,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 77.0,
+      "quantity": 73.5,
       "unit": "Grams",
       "strainName": "OGLK",
       "strainType": null,
@@ -22097,7 +22154,7 @@
         {
           "id": 9461241,
           "label": "1A40303000000CD000093156",
-          "quantity": 77.0,
+          "quantity": 73.5,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-23"
         }
@@ -26999,7 +27056,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "GlueChee",
       "strainType": null,
@@ -27034,7 +27091,7 @@
         {
           "id": 9381868,
           "label": "1A4030300002009000123735",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-11-11"
         }
@@ -28954,7 +29011,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Grams",
       "strainName": "Animal Mint Cookies",
       "strainType": null,
@@ -28985,7 +29042,7 @@
         {
           "id": 9262529,
           "label": "1A4030300003521000061248",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-11",
           "expirationDate": "2027-09-03"
         }
@@ -30851,7 +30908,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 30.0,
+      "quantity": 28.0,
       "unit": "Each",
       "strainName": "Banana Junky",
       "strainType": null,
@@ -30883,7 +30940,7 @@
         {
           "id": 9305034,
           "label": "1A40303000001F5000480363",
-          "quantity": 30.0,
+          "quantity": 28.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-22"
         }
@@ -31433,7 +31490,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": "Purple Punch Duster",
       "strainType": null,
@@ -31471,7 +31528,7 @@
         {
           "id": 9331701,
           "label": "1A40303000001F5000482507",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-07"
         }
@@ -32574,7 +32631,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 297.79,
+      "quantity": 294.29,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -32613,7 +32670,7 @@
         {
           "id": 9331706,
           "label": "1A40303000001F5000482512",
-          "quantity": 295.09,
+          "quantity": 291.59,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         },
@@ -43896,7 +43953,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 10.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": "Rove Reload Granddaddy Purp",
       "strainType": null,
@@ -43926,7 +43983,7 @@
         {
           "id": 9461097,
           "label": "1A403030000012E000229030",
-          "quantity": 10.0,
+          "quantity": 8.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-24"
         }
