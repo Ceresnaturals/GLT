@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T22:00:02.779320+00:00",
+  "generated_at": "2026-12-31T22:10:02.929913+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -5153,7 +5153,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5194,7 +5194,7 @@
         {
           "id": 9331061,
           "label": "1A40303000001F5000482490",
-          "quantity": 8.0,
+          "quantity": 4.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-20"
         }
@@ -25054,7 +25054,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Grams",
       "strainName": "Jack Herer",
       "strainType": null,
@@ -25088,7 +25088,7 @@
         {
           "id": 9462568,
           "label": "1A403030000012D000300746",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-09"
         }
@@ -25170,7 +25170,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 14.0,
+      "quantity": 13.0,
       "unit": "Grams",
       "strainName": "Peach Ozz",
       "strainType": null,
@@ -25202,7 +25202,7 @@
         {
           "id": 9462565,
           "label": "1A403030000012D000300743",
-          "quantity": 14.0,
+          "quantity": 13.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-03"
         }
@@ -29222,7 +29222,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 37.0,
+      "quantity": 36.0,
       "unit": "Each",
       "strainName": "Peach Runtz",
       "strainType": null,
@@ -29257,7 +29257,7 @@
         {
           "id": 9480026,
           "label": "1A40303000000CB000061947",
-          "quantity": 37.0,
+          "quantity": 36.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-12-14"
         }
@@ -33350,67 +33350,6 @@
       "deal": null,
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174127",
       "posCategory": "Cartridges"
-    },
-    {
-      "id": 9408758,
-      "packageCount": 1,
-      "name": "AiroX Disposable Vaporizer | Artisan | Melon Mist - 2g",
-      "brand": null,
-      "producer": "SunMed Growers",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "AiroX Vaporizer",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 82.93,
-        "totalCBD": 0.22,
-        "CBC": 1.3,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 2.65,
-        "CBGA": 0.0,
-        "CBN": 0.23,
-        "THCA": 0.0,
-        "THCV": 1.27
-      },
-      "dose": null,
-      "terpenes": {
-        "humulene": 0.07,
-        "myrcene": 0.18,
-        "alpha-pinene": 2.85,
-        "caryophyllene": 0.38,
-        "beta-pinene": 0.87,
-        "camphene": 0.23,
-        "caryophyllene-oxide": 0.03,
-        "fenchol": 0.02,
-        "limonene": 0.54,
-        "linalool": 0.16,
-        "terpinolene": 0.42
-      },
-      "totalTerps": 5.91,
-      "dominantTerpene": "alpha-pinene",
-      "packages": [
-        {
-          "id": 9408758,
-          "label": "1A40303000001F5000490895",
-          "quantity": 1.0,
-          "packagedDate": "2026-12-11",
-          "expirationDate": "2027-11-11"
-        }
-      ],
-      "price": 85.0,
-      "medPrice": 85.0,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4685633",
-      "posCategory": "Disposables"
     },
     {
       "id": 9408759,
@@ -44678,7 +44617,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Apple Cider Donut",
       "strainType": null,
@@ -44715,7 +44654,7 @@
         {
           "id": 9168811,
           "label": "1A40303000001F5000462135",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-10-21",
           "expirationDate": "2027-10-01"
         }
@@ -45042,65 +44981,6 @@
       "medSalePrice": 14.0,
       "deal": "30% OFF SunMed/Sunnies/Phas3 All Day (Pop-up 10am-12pm)",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4714022",
-      "posCategory": "Cartridges"
-    },
-    {
-      "id": 9361659,
-      "packageCount": 1,
-      "name": "Sunnies - Pink Lemonade Distillate - 0.5g",
-      "brand": "Sunnies",
-      "producer": "SunMed Growers",
-      "category": "Vape",
-      "metrcCategory": "Vape Cart",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": "Pink Lemonade",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 79.99,
-        "totalCBD": 0.2,
-        "CBC": 0.41,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 3.57,
-        "CBGA": 0.0,
-        "CBN": 0.37,
-        "THCA": 0.0,
-        "THCV": 0.21
-      },
-      "dose": null,
-      "terpenes": {
-        "myrcene": 0.04,
-        "alpha-pinene": 0.31,
-        "beta-pinene": 0.68,
-        "camphene": 0.11,
-        "ocimene": 0.02,
-        "fenchol": 0.02,
-        "limonene": 5.47,
-        "linalool": 0.15,
-        "terpinolene": 0.48
-      },
-      "totalTerps": 8.85,
-      "dominantTerpene": "limonene",
-      "packages": [
-        {
-          "id": 9361659,
-          "label": "1A40303000001F5000485222",
-          "quantity": 1.0,
-          "packagedDate": "2026-12-02",
-          "expirationDate": "2027-11-02"
-        }
-      ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 14.0,
-      "medSalePrice": 14.0,
-      "deal": "30% OFF SunMed/Sunnies/Phas3 All Day (Pop-up 10am-12pm)",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4208175",
       "posCategory": "Cartridges"
     },
     {
