@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:20:03.968122+00:00",
+  "generated_at": "2026-12-31T17:30:02.673600+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -7433,7 +7433,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -7472,7 +7472,7 @@
         {
           "id": 9339882,
           "label": "1A403030000012D000286613",
-          "quantity": 13.0,
+          "quantity": 12.0,
           "packagedDate": "2026-11-25",
           "expirationDate": "2027-10-27"
         },
@@ -10329,7 +10329,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10368,7 +10368,7 @@
         {
           "id": 9447651,
           "label": "1A40303000017D5000118831",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-11-16",
           "expirationDate": "2027-11-16"
         }
@@ -11152,7 +11152,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Sativa",
@@ -11191,7 +11191,7 @@
         {
           "id": 9411234,
           "label": "1A40303000017D5000116910",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-09-28",
           "expirationDate": "2027-09-28"
         }
@@ -13526,6 +13526,55 @@
       "posCategory": "Edibles"
     },
     {
+      "id": 9488062,
+      "packageCount": 1,
+      "name": "Incredibles Bites 100mg - Snoozzzeberry (5:1 THC:CBN) - 10mg - 10 Pieces",
+      "brand": "Incredibles",
+      "producer": "Chesapeake Alternatives",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 107.47,
+        "totalCBD": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9488062,
+          "label": "1A40303000003EA000242791",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-12-09"
+        }
+      ],
+      "price": 25.0,
+      "medPrice": 25.0,
+      "salePrice": 18.75,
+      "medSalePrice": 18.75,
+      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
+      "orderUrl": null,
+      "posCategory": "Edibles"
+    },
+    {
       "id": 9130897,
       "packageCount": 1,
       "name": "Incredibles Bites 100mg - Strawberry Crunch - 10mg - 10",
@@ -13588,6 +13637,55 @@
       "medSalePrice": 18.75,
       "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
       "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4564710",
+      "posCategory": "Edibles"
+    },
+    {
+      "id": 9488064,
+      "packageCount": 1,
+      "name": "Incredibles Gummy 100mg - Fast Acting Pineapple Express - 10mg - 10 Pieces",
+      "brand": "Incredibles",
+      "producer": "Chesapeake Alternatives",
+      "category": "Edible",
+      "metrcCategory": "Infused Edible",
+      "locations": [
+        "Vault"
+      ],
+      "quantity": 25.0,
+      "unit": "Each",
+      "strainName": null,
+      "strainType": null,
+      "strainClass": null,
+      "cannabinoids": {
+        "totalTHC": 98.34,
+        "totalCBD": 0.0
+      },
+      "dose": {
+        "servingSize": "1 piece",
+        "totalThcMg": 100.0,
+        "thcMgPerServing": 10.0,
+        "minorsMgPerServing": {
+          "totalCBD": 0.0
+        },
+        "minorsEstimated": true
+      },
+      "terpenes": {},
+      "totalTerps": null,
+      "dominantTerpene": null,
+      "packages": [
+        {
+          "id": 9488064,
+          "label": "1A40303000003EA000242793",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-12-02"
+        }
+      ],
+      "price": 20.0,
+      "medPrice": 20.0,
+      "salePrice": 15.0,
+      "medSalePrice": 15.0,
+      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -14681,7 +14779,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 10.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -14722,7 +14820,7 @@
         {
           "id": 9430152,
           "label": "1A4030300000193000120250",
-          "quantity": 11.0,
+          "quantity": 10.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-08-04"
         }
@@ -15543,7 +15641,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 20.0,
+      "quantity": 19.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15584,7 +15682,7 @@
         {
           "id": 9229963,
           "label": "1A40303000001F5000467395",
-          "quantity": 20.0,
+          "quantity": 19.0,
           "packagedDate": "2026-11-04",
           "expirationDate": "2027-09-28"
         }
@@ -17656,7 +17754,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 84.0,
+      "quantity": 80.5,
       "unit": "Grams",
       "strainName": "MICA",
       "strainType": null,
@@ -17691,7 +17789,7 @@
         {
           "id": 9486902,
           "label": "1A40303000000CD000093525",
-          "quantity": 84.0,
+          "quantity": 80.5,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-11-30"
         }
@@ -22803,7 +22901,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 31.5,
+      "quantity": 28.0,
       "unit": "Grams",
       "strainName": "Motorbreath",
       "strainType": null,
@@ -22837,7 +22935,7 @@
         {
           "id": 9475858,
           "label": "1A4030300003A3C000098736",
-          "quantity": 31.5,
+          "quantity": 28.0,
           "packagedDate": "2026-12-03",
           "expirationDate": "2027-12-03"
         }
@@ -29280,7 +29378,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": "Pineapple Bang 5",
       "strainType": null,
@@ -29313,7 +29411,7 @@
         {
           "id": 9454102,
           "label": "1A40303000000CB000061471",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-21",
           "expirationDate": "2027-12-04"
         }
@@ -37112,7 +37210,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 17.0,
+      "quantity": 16.0,
       "unit": "Each",
       "strainName": "Frosted Passionfruit DV",
       "strainType": null,
@@ -37152,7 +37250,7 @@
         {
           "id": 9304981,
           "label": "1A40303000001F5000480378",
-          "quantity": 17.0,
+          "quantity": 16.0,
           "packagedDate": "2026-11-18",
           "expirationDate": "2027-10-22"
         }
