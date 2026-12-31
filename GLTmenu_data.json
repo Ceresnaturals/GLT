@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T21:40:02.690195+00:00",
+  "generated_at": "2026-12-31T21:50:03.122949+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -4654,7 +4654,7 @@
       "category": "Drink",
       "metrcCategory": "Exempt Liquid Edible Product (Medical Only)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 19.0,
       "unit": "Each",
@@ -9285,7 +9285,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -9326,7 +9326,7 @@
         {
           "id": 9271077,
           "label": "1A4030300000C83000084277",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-10-12"
         }
@@ -10369,7 +10369,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 9.0,
+      "quantity": 8.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -10408,7 +10408,7 @@
         {
           "id": 9447650,
           "label": "1A40303000017D5000118830",
-          "quantity": 9.0,
+          "quantity": 8.0,
           "packagedDate": "2026-10-29",
           "expirationDate": "2027-10-29"
         }
@@ -13623,7 +13623,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 4.0,
+      "quantity": 3.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13664,7 +13664,7 @@
         {
           "id": 9130897,
           "label": "1A40303000003EA000253100",
-          "quantity": 4.0,
+          "quantity": 3.0,
           "packagedDate": "2026-10-14",
           "expirationDate": "2027-07-16"
         }
@@ -15630,7 +15630,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 6.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -15655,7 +15655,7 @@
         {
           "id": 9457680,
           "label": "1A40303000001F5000496231",
-          "quantity": 7.0,
+          "quantity": 6.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-24"
         }
@@ -24881,7 +24881,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 18.0,
+      "quantity": 17.0,
       "unit": "Grams",
       "strainName": "Black Cherry Gelato",
       "strainType": null,
@@ -24916,7 +24916,7 @@
         {
           "id": 9462558,
           "label": "1A403030000012D000300736",
-          "quantity": 18.0,
+          "quantity": 17.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-09"
         }
@@ -24940,7 +24940,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 25.0,
+      "quantity": 24.0,
       "unit": "Grams",
       "strainName": "Cannablitz",
       "strainType": null,
@@ -24974,7 +24974,7 @@
         {
           "id": 9484216,
           "label": "1A403030000012D000296003",
-          "quantity": 25.0,
+          "quantity": 24.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-10-29"
         }
@@ -24998,7 +24998,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 22.0,
+      "quantity": 21.0,
       "unit": "Grams",
       "strainName": "Gush Mints",
       "strainType": null,
@@ -25030,7 +25030,7 @@
         {
           "id": 9483984,
           "label": "1A403030000012D000296007",
-          "quantity": 22.0,
+          "quantity": 21.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-11-11"
         }
@@ -25157,64 +25157,6 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Pre-Rolls"
-    },
-    {
-      "id": 9274616,
-      "packageCount": 1,
-      "name": "Curio Wellness Oreoz Pre-rolls-Usable-2x0.5g",
-      "brand": "Curio Wellness",
-      "producer": "Curio Manufacturing",
-      "category": "Pre-Roll",
-      "metrcCategory": "Buds",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 2.0,
-      "unit": "Grams",
-      "strainName": "Oreoz",
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 22.77,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.65,
-        "CBN": 0.0,
-        "THCA": 25.76,
-        "THCV": 0.94
-      },
-      "dose": null,
-      "terpenes": {
-        "bisabolol": 0.1,
-        "humulene": 0.15,
-        "myrcene": 0.23,
-        "alpha-pinene": 0.04,
-        "caryophyllene": 0.48,
-        "beta-pinene": 0.06,
-        "ocimene": 0.05,
-        "limonene": 0.43,
-        "linalool": 0.1
-      },
-      "totalTerps": 1.79,
-      "dominantTerpene": "caryophyllene",
-      "packages": [
-        {
-          "id": 9274616,
-          "label": "1A403030000012D000279619",
-          "quantity": 2.0,
-          "packagedDate": "2026-11-12",
-          "expirationDate": "2027-04-28"
-        }
-      ],
-      "price": 10.0,
-      "medPrice": 10.0,
-      "salePrice": 7.0,
-      "medSalePrice": 7.0,
-      "deal": "Therapeutic Thursday! 30% off Curio Brands",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4743437",
       "posCategory": "Pre-Rolls"
     },
     {
@@ -27036,7 +26978,7 @@
       "category": "Pre-Roll",
       "metrcCategory": "Concentrate (Each)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 25.0,
       "unit": "Each",
@@ -29221,7 +29163,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 44.0,
+      "quantity": 43.0,
       "unit": "Each",
       "strainName": "Peach Runtz",
       "strainType": null,
@@ -29256,7 +29198,7 @@
         {
           "id": 9480024,
           "label": "1A40303000000CB000061946",
-          "quantity": 44.0,
+          "quantity": 43.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-12-14"
         }
@@ -31976,7 +31918,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 129.71,
+      "quantity": 126.21,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -32014,7 +31956,7 @@
         {
           "id": 9331705,
           "label": "1A40303000001F5000482511",
-          "quantity": 129.71,
+          "quantity": 126.21,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         }
@@ -32038,7 +31980,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 269.79,
+      "quantity": 266.29,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -32077,7 +32019,7 @@
         {
           "id": 9331706,
           "label": "1A40303000001F5000482512",
-          "quantity": 267.09,
+          "quantity": 263.59,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         },
@@ -33179,7 +33121,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 2.0,
+      "quantity": 1.0,
       "unit": "Each",
       "strainName": "Pink Palmer",
       "strainType": null,
@@ -33217,7 +33159,7 @@
         {
           "id": 9331492,
           "label": "1A40303000001F5000482498",
-          "quantity": 2.0,
+          "quantity": 1.0,
           "packagedDate": "2026-11-24",
           "expirationDate": "2027-10-08"
         }
@@ -33359,7 +33301,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Northern Lights",
       "strainType": null,
@@ -33396,7 +33338,7 @@
         {
           "id": 9432867,
           "label": "1A40303000001F5000493226",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-08"
         }
