@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T16:30:02.299269+00:00",
+  "generated_at": "2026-12-31T16:40:03.415037+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -3904,7 +3904,7 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Concentrate"
+      "posCategory": null
     },
     {
       "id": 9226785,
@@ -5521,16 +5521,17 @@
     },
     {
       "id": 9271582,
-      "packageCount": 1,
+      "packageCount": 2,
       "name": "Beboe Gummy 100mg-Sweet Dreams (Raspberry Plum) (5:1 THC:CBN)(Thick)-5mg-20 Pieces",
       "brand": null,
       "producer": "Chesapeake Alternatives",
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 26.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -5574,6 +5575,13 @@
           "quantity": 1.0,
           "packagedDate": "2026-11-12",
           "expirationDate": "2027-10-09"
+        },
+        {
+          "id": 9488063,
+          "label": "1A40303000003EA000242792",
+          "quantity": 25.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-12-08"
         }
       ],
       "price": 25.0,
@@ -10125,13 +10133,13 @@
           "expirationDate": "2027-07-28"
         }
       ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 15.0,
-      "medSalePrice": 15.0,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4174366",
-      "posCategory": "Edibles"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9478434,
@@ -16102,13 +16110,13 @@
           "expirationDate": "2027-09-25"
         }
       ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 15.0,
-      "medSalePrice": 15.0,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4499564",
-      "posCategory": "Edibles"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9329877,
@@ -18055,7 +18063,7 @@
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4751378",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -20867,7 +20875,7 @@
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4750231",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -22082,7 +22090,7 @@
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4752572",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -22200,13 +22208,13 @@
           "expirationDate": "2027-12-04"
         }
       ],
-      "price": 25.0,
-      "medPrice": 25.0,
-      "salePrice": 17.5,
-      "medSalePrice": 17.5,
-      "deal": "30% OFF SunMed/Sunnies/Phas3 All Day (Pop-up 10am-12pm)",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4733003",
-      "posCategory": "Pre-Packed Flower"
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
+      "posCategory": null
     },
     {
       "id": 9458003,
@@ -23950,7 +23958,7 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Pre-Rolls"
+      "posCategory": null
     },
     {
       "id": 9164262,
@@ -31610,7 +31618,7 @@
       "salePrice": 56.25,
       "medSalePrice": 56.25,
       "deal": "25% OFF Fade Co.",
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4752956",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -31667,7 +31675,7 @@
       "salePrice": null,
       "medSalePrice": null,
       "deal": null,
-      "orderUrl": null,
+      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4748210",
       "posCategory": "Pre-Packed Flower"
     },
     {
@@ -31864,7 +31872,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 357.29,
+      "quantity": 315.29,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -31903,7 +31911,7 @@
         {
           "id": 9331706,
           "label": "1A40303000001F5000482512",
-          "quantity": 354.59,
+          "quantity": 312.59,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         },
@@ -41451,7 +41459,7 @@
       "medSalePrice": null,
       "deal": null,
       "orderUrl": null,
-      "posCategory": "Disposables"
+      "posCategory": null
     },
     {
       "id": 9478473,
@@ -45122,7 +45130,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 12.0,
+      "quantity": 11.0,
       "unit": "Each",
       "strainName": "Water 'Yer\" Melon",
       "strainType": null,
@@ -45153,7 +45161,7 @@
         {
           "id": 9478490,
           "label": "1A403030000012E000233062",
-          "quantity": 12.0,
+          "quantity": 11.0,
           "packagedDate": "2026-12-28",
           "expirationDate": "2027-11-20"
         }
@@ -45346,5 +45354,5 @@
     }
   ],
   "priceNote": "Prices shown are estimates. The register has the final price.",
-  "pricesUpdatedAt": "2026-12-31T11:00:24.997355+00:00"
+  "pricesUpdatedAt": "2026-12-31T16:40:03.415690+00:00"
 }
