@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T00:30:02.598760+00:00",
+  "generated_at": "2027-01-01T00:40:02.212420+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -12153,7 +12153,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 5.0,
+      "quantity": 4.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -12194,7 +12194,7 @@
         {
           "id": 9381963,
           "label": "1A4030300002009000123727",
-          "quantity": 5.0,
+          "quantity": 4.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-04-18"
         }
@@ -12273,8 +12273,8 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9381965,
-      "packageCount": 2,
+      "id": 8606613,
+      "packageCount": 1,
       "name": "HiColor RSO Indica Gummies Blue Raspberry|Edible Product|10mg|10ct",
       "brand": "HiColor",
       "producer": "Marymed",
@@ -12283,20 +12283,19 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.23,
-        "totalCBD": 0.0,
+        "totalTHC": 0.219,
         "CBC": 0.0,
         "CBDA": 0.0,
         "CBDV": 0.0,
-        "CBG": 0.0,
+        "CBG": 0.005,
         "CBGA": 0.0,
-        "CBN": 0.0,
+        "CBN": 0.002,
         "THCA": 0.0,
         "THCV": 0.0
       },
@@ -12305,13 +12304,12 @@
         "totalThcMg": 100.0,
         "thcMgPerServing": 10.0,
         "minorsMgPerServing": {
-          "totalCBD": 0.0,
           "CBC": 0.0,
           "CBDA": 0.0,
           "CBDV": 0.0,
-          "CBG": 0.0,
+          "CBG": 0.213,
           "CBGA": 0.0,
-          "CBN": 0.0,
+          "CBN": 0.085,
           "THCA": 0.0,
           "THCV": 0.0
         },
@@ -12322,13 +12320,6 @@
       "dominantTerpene": null,
       "packages": [
         {
-          "id": 9381965,
-          "label": "1A4030300002009000123729",
-          "quantity": 1.0,
-          "packagedDate": "2026-12-07",
-          "expirationDate": "2027-06-01"
-        },
-        {
           "id": 8606613,
           "label": "1A4030300002009000105191",
           "quantity": 2.0,
@@ -12336,12 +12327,12 @@
           "expirationDate": "2027-05-05"
         }
       ],
-      "price": 20.0,
-      "medPrice": 20.0,
-      "salePrice": 15.0,
-      "medSalePrice": 15.0,
-      "deal": "Therapeutic Thursday! 25% off Edibles + Topicals",
-      "orderUrl": "https://www.greenlighttherapeutics.com/our-menu?dtche[poscid]=4591609",
+      "price": null,
+      "medPrice": null,
+      "salePrice": null,
+      "medSalePrice": null,
+      "deal": null,
+      "orderUrl": null,
       "posCategory": "Edibles"
     },
     {
@@ -14897,7 +14888,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 8.0,
+      "quantity": 7.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Indica",
@@ -14936,7 +14927,7 @@
         {
           "id": 9483991,
           "label": "1A403030000012D000296014",
-          "quantity": 8.0,
+          "quantity": 7.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-11-02"
         }
@@ -15275,7 +15266,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 7.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": "Hybrid",
@@ -15314,7 +15305,7 @@
         {
           "id": 9462562,
           "label": "1A403030000012D000300740",
-          "quantity": 7.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-10-20"
         }
@@ -17321,7 +17312,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 24.5,
+      "quantity": 21.0,
       "unit": "Grams",
       "strainName": "DSCT",
       "strainType": null,
@@ -17356,7 +17347,7 @@
         {
           "id": 9312017,
           "label": "1A40303000000CD000090516",
-          "quantity": 24.5,
+          "quantity": 21.0,
           "packagedDate": "2026-11-19",
           "expirationDate": "2027-10-26"
         }
@@ -25405,7 +25396,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 45.0,
+      "quantity": 44.0,
       "unit": "Each",
       "strainName": "Super Boof",
       "strainType": null,
@@ -25439,7 +25430,7 @@
         {
           "id": 9002415,
           "label": "1A4030300004845000044236",
-          "quantity": 45.0,
+          "quantity": 44.0,
           "packagedDate": "2026-08-26",
           "expirationDate": "2027-08-26"
         }
@@ -31511,7 +31502,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 121.23,
+      "quantity": 117.73,
       "unit": "Grams",
       "strainName": "Chem de la Chem TC",
       "strainType": null,
@@ -31550,7 +31541,7 @@
         {
           "id": 9331704,
           "label": "1A40303000001F5000482510",
-          "quantity": 121.23,
+          "quantity": 117.73,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         }
@@ -31694,7 +31685,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 262.79,
+      "quantity": 259.29,
       "unit": "Grams",
       "strainName": "Sunshine #4",
       "strainType": null,
@@ -31733,7 +31724,7 @@
         {
           "id": 9331706,
           "label": "1A40303000001F5000482512",
-          "quantity": 260.09,
+          "quantity": 256.59,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         },
@@ -42609,7 +42600,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 10.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Rove Ready To Use Northern Lights",
       "strainType": null,
@@ -42643,7 +42634,7 @@
         {
           "id": 9461222,
           "label": "1A403030000012E000229039",
-          "quantity": 10.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-12-04"
         }
