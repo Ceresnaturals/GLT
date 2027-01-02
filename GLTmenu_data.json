@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T17:10:02.895060+00:00",
+  "generated_at": "2027-01-02T17:20:04.666149+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -4532,47 +4532,32 @@
       "posCategory": "Tinctures"
     },
     {
-      "id": 9408663,
-      "packageCount": 1,
+      "id": 9488467,
+      "packageCount": 2,
       "name": "Keef - Blue Razz - 10mg - 1",
       "brand": null,
       "producer": "SunMed Growers",
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 7.0,
+      "quantity": 31.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
       "strainClass": null,
       "cannabinoids": {
-        "totalTHC": 0.003,
-        "totalCBD": 0.0,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
+        "totalTHC": 10.5,
+        "totalCBD": 0.0
       },
       "dose": {
         "servingSize": "1 Can",
         "totalThcMg": 10.0,
         "thcMgPerServing": 10.0,
         "minorsMgPerServing": {
-          "totalCBD": 0.0,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
+          "totalCBD": 0.0
         },
         "minorsEstimated": true
       },
@@ -4580,6 +4565,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9488467,
+          "label": "1A40303000001F5000499292",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-11-04"
+        },
         {
           "id": 9408663,
           "label": "1A40303000001F5000490903",
@@ -4597,17 +4589,18 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9365915,
-      "packageCount": 1,
+      "id": 9488468,
+      "packageCount": 2,
       "name": "Keef - Bubba Kush Root Beer - 10mg - 1",
       "brand": null,
       "producer": "SunMed Growers",
       "category": "Drink",
       "metrcCategory": "Infused Liquid Edible",
       "locations": [
-        "Sales Floor"
+        "Sales Floor",
+        "Vault"
       ],
-      "quantity": 1.0,
+      "quantity": 25.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -4629,6 +4622,13 @@
       "totalTerps": null,
       "dominantTerpene": null,
       "packages": [
+        {
+          "id": 9488468,
+          "label": "1A40303000001F5000499293",
+          "quantity": 24.0,
+          "packagedDate": "2026-12-30",
+          "expirationDate": "2027-11-10"
+        },
         {
           "id": 9365915,
           "label": "1A40303000001F5000334302",
@@ -16424,7 +16424,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 66.5,
+      "quantity": 63.0,
       "unit": "Grams",
       "strainName": "Banana Puddintain",
       "strainType": null,
@@ -16453,7 +16453,7 @@
         {
           "id": 9432862,
           "label": "1A40303000001F5000493221",
-          "quantity": 66.5,
+          "quantity": 63.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-07-24"
         }
@@ -23994,7 +23994,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 4.0,
       "unit": "Grams",
       "strainName": "Commerce City Kush",
       "strainType": null,
@@ -24025,7 +24025,7 @@
         {
           "id": 9073208,
           "label": "1A40303000001F5000453100",
-          "quantity": 6.0,
+          "quantity": 4.0,
           "packagedDate": "2026-09-30",
           "expirationDate": "2027-05-20"
         }
@@ -26436,7 +26436,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 16.0,
+      "quantity": 14.0,
       "unit": "Grams",
       "strainName": "Khalifa Kush",
       "strainType": null,
@@ -26469,7 +26469,7 @@
         {
           "id": 9013267,
           "label": "1A40303000000C9000172075",
-          "quantity": 16.0,
+          "quantity": 14.0,
           "packagedDate": "2026-09-17",
           "expirationDate": "2027-08-30"
         }
@@ -28561,7 +28561,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 37.0,
+      "quantity": 36.0,
       "unit": "Each",
       "strainName": "Peach Runtz",
       "strainType": null,
@@ -28596,7 +28596,7 @@
         {
           "id": 9480024,
           "label": "1A40303000000CB000061946",
-          "quantity": 37.0,
+          "quantity": 36.0,
           "packagedDate": "2026-12-29",
           "expirationDate": "2027-12-14"
         }
@@ -31024,7 +31024,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 100.23,
+      "quantity": 79.23,
       "unit": "Grams",
       "strainName": "Chem de la Chem TC",
       "strainType": null,
@@ -31063,7 +31063,7 @@
         {
           "id": 9331704,
           "label": "1A40303000001F5000482510",
-          "quantity": 100.23,
+          "quantity": 79.23,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         }
@@ -31145,7 +31145,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 70.21,
+      "quantity": 49.21,
       "unit": "Grams",
       "strainName": "SDG OG",
       "strainType": null,
@@ -31183,7 +31183,7 @@
         {
           "id": 9331705,
           "label": "1A40303000001F5000482511",
-          "quantity": 70.21,
+          "quantity": 49.21,
           "packagedDate": "2026-11-24",
           "expirationDate": null
         }
@@ -41366,7 +41366,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": "RO BDTCart OGKush H MD",
       "strainType": null,
@@ -41400,7 +41400,7 @@
         {
           "id": 9350736,
           "label": "1A403030000238D000114155",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-11-30",
           "expirationDate": "2027-10-10"
         }
