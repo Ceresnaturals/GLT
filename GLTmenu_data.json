@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T18:00:02.178124+00:00",
+  "generated_at": "2027-01-02T18:10:02.496332+00:00",
   "license": "DA-23-00064",
   "locations": [
     "Sales Floor",
@@ -6603,7 +6603,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 31.0,
+      "quantity": 24.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -6644,7 +6644,7 @@
         {
           "id": 9461959,
           "label": "1A4030300003522000234142",
-          "quantity": 31.0,
+          "quantity": 24.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-11-28"
         }
@@ -8013,8 +8013,7 @@
       "category": "Edible",
       "metrcCategory": "Infused Edible",
       "locations": [
-        "Sales Floor",
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 25.0,
       "unit": "Each",
@@ -10051,71 +10050,6 @@
       "posCategory": "Edibles"
     },
     {
-      "id": 9398806,
-      "packageCount": 1,
-      "name": "Do Drop 2:1 CBD:THC Melon Gummies-5 mg-10",
-      "brand": null,
-      "producer": "Holistic Industries",
-      "category": "Edible",
-      "metrcCategory": "Infused Edible",
-      "locations": [
-        "Sales Floor"
-      ],
-      "quantity": 1.0,
-      "unit": "Each",
-      "strainName": null,
-      "strainType": null,
-      "strainClass": null,
-      "cannabinoids": {
-        "totalTHC": 0.18,
-        "totalCBD": 0.36,
-        "CBC": 0.0,
-        "CBDA": 0.0,
-        "CBDV": 0.0,
-        "CBG": 0.0,
-        "CBGA": 0.0,
-        "CBN": 0.0,
-        "THCA": 0.0,
-        "THCV": 0.0
-      },
-      "dose": {
-        "servingSize": "1 piece",
-        "totalThcMg": 50.0,
-        "thcMgPerServing": 5.0,
-        "minorsMgPerServing": {
-          "totalCBD": 10.8,
-          "CBC": 0.0,
-          "CBDA": 0.0,
-          "CBDV": 0.0,
-          "CBG": 0.0,
-          "CBGA": 0.0,
-          "CBN": 0.0,
-          "THCA": 0.0,
-          "THCV": 0.0
-        },
-        "minorsEstimated": true
-      },
-      "terpenes": {},
-      "totalTerps": null,
-      "dominantTerpene": null,
-      "packages": [
-        {
-          "id": 9398806,
-          "label": "1A403030000012E000225257",
-          "quantity": 1.0,
-          "packagedDate": "2026-12-09",
-          "expirationDate": "2027-07-05"
-        }
-      ],
-      "price": null,
-      "medPrice": null,
-      "salePrice": null,
-      "medSalePrice": null,
-      "deal": null,
-      "orderUrl": null,
-      "posCategory": null
-    },
-    {
       "id": 9478433,
       "packageCount": 1,
       "name": "Do Drop 4:1 CBG:THC Pineapple Ginger Gummies-10mg-10",
@@ -11122,7 +11056,7 @@
       "category": "Edible",
       "metrcCategory": "Exempt Edible Product (Medical Only)",
       "locations": [
-        "Vault"
+        "Sales Floor"
       ],
       "quantity": 20.0,
       "unit": "Each",
@@ -11250,7 +11184,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11291,7 +11225,7 @@
         {
           "id": 9288585,
           "label": "1A40303000017D5000113956",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-10-16",
           "expirationDate": "2027-10-16"
         }
@@ -11378,7 +11312,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 6.0,
+      "quantity": 5.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -11419,7 +11353,7 @@
         {
           "id": 9381863,
           "label": "1A4030300002009000123724",
-          "quantity": 6.0,
+          "quantity": 5.0,
           "packagedDate": "2026-12-07",
           "expirationDate": "2027-05-04"
         }
@@ -13697,7 +13631,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 3.0,
+      "quantity": 2.0,
       "unit": "Each",
       "strainName": null,
       "strainType": null,
@@ -13738,7 +13672,7 @@
         {
           "id": 9396505,
           "label": "1A40303000003EA000281675",
-          "quantity": 3.0,
+          "quantity": 2.0,
           "packagedDate": "2026-12-09",
           "expirationDate": "2027-09-18"
         }
@@ -16477,7 +16411,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 391.07,
+      "quantity": 389.07,
       "unit": "Grams",
       "strainName": "Blue Beach Haze",
       "strainType": null,
@@ -16512,7 +16446,7 @@
         {
           "id": 8604861,
           "label": "1A40303000000C9000130238",
-          "quantity": 391.07,
+          "quantity": 389.07,
           "packagedDate": "2026-06-17",
           "expirationDate": "2027-06-07"
         }
@@ -18119,7 +18053,7 @@
       "locations": [
         "Vault"
       ],
-      "quantity": 45.5,
+      "quantity": 42.0,
       "unit": "Grams",
       "strainName": "Finger Lime Haze",
       "strainType": null,
@@ -18157,7 +18091,7 @@
         {
           "id": 9478436,
           "label": "1A403030000012E000233046",
-          "quantity": 45.5,
+          "quantity": 42.0,
           "packagedDate": "2026-12-28",
           "expirationDate": "2027-12-18"
         }
@@ -21098,7 +21032,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 336.0,
+      "quantity": 308.0,
       "unit": "Grams",
       "strainName": "Lemon Margy",
       "strainType": null,
@@ -21132,7 +21066,7 @@
         {
           "id": 9461841,
           "label": "1A4030300003521000070766",
-          "quantity": 336.0,
+          "quantity": 308.0,
           "packagedDate": "2026-12-22",
           "expirationDate": "2027-12-04"
         }
@@ -29195,7 +29129,7 @@
       "locations": [
         "Sales Floor"
       ],
-      "quantity": 11.0,
+      "quantity": 9.0,
       "unit": "Each",
       "strainName": "Durban Poison",
       "strainType": "Sativa",
@@ -29230,7 +29164,7 @@
         {
           "id": 9429268,
           "label": "1A40303000003EA000248807",
-          "quantity": 11.0,
+          "quantity": 9.0,
           "packagedDate": "2026-12-16",
           "expirationDate": "2027-10-15"
         }
